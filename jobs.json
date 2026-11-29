@@ -2,6 +2,62 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "miq-senior-data-analyst-pds-bengaluru",
+      "company": "MiQ",
+      "role": "Senior Data Analyst - PDS",
+      "jobId": "JR100240",
+      "tags": [
+        "Data Analyst",
+        "Experienced"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "Experienced hiring (not a fresher role)",
+      "eligibility": "Bachelor's degree in engineering or an equivalent quantitative field (Statistics, Mathematics, Economics) with 4+ years of analytics experience",
+      "experience": "4+ years",
+      "location": "Bengaluru",
+      "workMode": "Hybrid",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "Python",
+        "R",
+        "Advanced SQL",
+        "Excel",
+        "Spark",
+        "Databricks",
+        "Data Storytelling"
+      ],
+      "website": "miqdigital.com",
+      "postedOn": "2026-11-13",
+      "applyLink": "https://miqdigital.wd3.myworkdayjobs.com/en-US/MiQ_Careers/job/Bengaluru/Senior-Data-Analyst_JR100240",
+      "summary": "MiQ is hiring a Senior Data Analyst (PDS team) in Bengaluru. 4+ years of analytics experience, advanced SQL, Python/R and Spark or Databricks. Hybrid.",
+      "description": [
+        "MiQ, a global programmatic media partner for marketers and agencies, is hiring a Senior Data Analyst for its PDS team in Bengaluru (job requisition JR100240). It is a full-time role, and the company lists a hybrid work environment as part of its benefits. The posting needs 4+ years of analytics experience, so it is not suitable for freshers.",
+        "You will work as an independent contributor and an analytics expert. The job is to own the full delivery of Campaign Insights designed by the Global Product team, keep improving existing solutions as product needs change, and explain complex data solutions to non-technical stakeholders. You will also bring new analytics ideas, explore new data and APIs, find automation opportunities, and give technical guidance to the team in Python or R, Spark, Databricks and SQL. Mentoring analysts and interns and taking part in hiring and onboarding are also part of the role.",
+        "MiQ asks for a bachelor's degree in engineering or a quantitative field such as Statistics, Mathematics or Economics, working knowledge of Python or R, advanced SQL and Excel or Google Sheets, and experience with large datasets. Data visualisation and storytelling skills are needed, and ad-tech or programmatic media knowledge and Big Data tools such as Qubole, Databricks or Spark are an advantage. The company also says you can still apply if you do not match every point."
+      ],
+      "responsibilities": [
+        "Own the full delivery of Campaign Insights designed by Global Product.",
+        "Continuously improve and optimise existing solutions based on changing product needs.",
+        "Use data storytelling to explain complex data solutions to non-technical stakeholders.",
+        "Suggest recommendations on project-specific data usage and help expand the logic behind insights.",
+        "Explore new data and APIs, measure adoption and impact, and find automation opportunities.",
+        "Give technical help to the team in Python/R, Spark, Databricks and SQL, and promote code best practices.",
+        "Work with tech, product and data management teams to deliver smoothly.",
+        "Mentor analysts and interns, and take part in hiring and onboarding."
+      ],
+      "requirements": [
+        "Bachelor's degree in engineering or an equivalent quantitative field such as Statistics, Mathematics or Economics.",
+        "4+ years of experience in the analytics domain.",
+        "Working knowledge of Python or R.",
+        "Advanced SQL and Excel or Google Sheets.",
+        "Experience handling large datasets and finding insights in them.",
+        "Data visualisation and data storytelling skills.",
+        "Added advantage: programmatic media or ad-tech knowledge, and Big Data tools such as Qubole, Databricks or Spark.",
+        "Clear verbal and written communication, and the ability to mentor analysts."
+      ],
+      "aboutCompany": "MiQ is a global programmatic media partner for marketers and agencies. Its Center of Excellence in Bengaluru builds analytics and technical tools that support the company's global business."
+    },
+    {
       "id": "citi-business-analytics-analyst-bengaluru",
       "company": "Citi",
       "role": "Business Analytics Analyst (AML Data Science)",
