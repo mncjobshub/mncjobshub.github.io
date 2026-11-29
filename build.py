@@ -661,6 +661,37 @@ def clean():
             os.remove(f)
 
 
+def inject_analytics():
+    """Insert the Google tag (Analytics / Tag Manager) right after <head> on every page.
+    The ID comes from src/site.json ("analyticsId"). Safe to run many times."""
+    tag_id = SITE.get("analyticsId", "").strip()
+    if not tag_id:
+        return 0
+    snippet = (
+        '\n  <!-- Google tag -->\n'
+        '  <script async src="https://www.googletagmanager.com/gtm.js?id=%s"></script>\n'
+        '  <script>\n'
+        '    window.dataLayer = window.dataLayer || [];\n'
+        '    function gtag(){dataLayer.push(arguments);}\n'
+        '    gtag(\'js\', new Date());\n'
+        '  </script>' % tag_id
+    )
+    count = 0
+    for root, dirs, files in os.walk("."):
+        dirs[:] = [d for d in dirs if d not in (".git", ".github", "src", "assets")]
+        for f in files:
+            if not f.endswith(".html") or f.startswith("google"):
+                continue
+            path = os.path.join(root, f)
+            text = open(path, encoding="utf-8").read()
+            if tag_id in text or "<head>" not in text:
+                continue
+            text = text.replace("<head>", "<head>" + snippet, 1)
+            open(path, "w", encoding="utf-8").write(text)
+            count += 1
+    return count
+
+
 def main():
     clean()
     for j in JOBS:
@@ -670,6 +701,7 @@ def main():
     build_guides()
     update_root_pages()
     n = build_sitemap()
+    inject_analytics()
     print("Built %d job pages, %d category pages, %d guides, sitemap with %d URLs." % (len(JOBS), len(LIVE_CATS), len(GUIDES), n))
     print("Category pages skipped (no matching jobs): %s" % ", ".join(c["slug"] for c in CATS if not c["jobs"]))
 
