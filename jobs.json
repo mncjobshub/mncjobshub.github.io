@@ -2,6 +2,61 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "citi-business-analytics-analyst-bengaluru",
+      "company": "Citi",
+      "role": "Business Analytics Analyst (AML Data Science)",
+      "jobId": "261005026",
+      "tags": [
+        "Data Analyst",
+        "Experienced"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "Experienced hiring (not a fresher role)",
+      "eligibility": "Master's degree in a numerate subject such as Mathematics, Operational Research, Business Administration or Economics, with 2 to 4 years of experience in financial services or analytics",
+      "experience": "2 - 4 years",
+      "location": "Bengaluru, Karnataka",
+      "workMode": "Hybrid",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "Python",
+        "SQL",
+        "Hive",
+        "Statistics",
+        "Logistic Regression",
+        "MS Excel",
+        "Generative AI"
+      ],
+      "website": "citigroup.com",
+      "postedOn": "2026-11-25",
+      "applyLink": "https://jobs.citi.com/job/bengaluru/business-analytics-analyst/287/103763622736",
+      "summary": "Citi is hiring a Business Analytics Analyst for its AML data science team in Bengaluru. 2-4 years experience, Python, SQL, Hive and statistics. Hybrid.",
+      "description": [
+        "Citi is hiring a Business Analytics Analyst (job ID 261005026) in Bengaluru, Karnataka, on a hybrid, full-time basis. The role sits in Citi's Analytics and Information Management (AIM) team, a global group that turns data into useful insight for business leaders. You will join the Anti Money Laundering (AML) Data Science and Model Management team and report to the VP who leads it. The job was posted on 25 November 2026 and needs 2 to 4 years of experience.",
+        "The main work is threshold tuning for optimisation, building logistic regression models to predict customer behaviour, finding anomalies and outliers in transactions and customer behaviour, grouping customers with clustering, and reviewing model performance. You will validate data, find data quality issues and work with technology teams to fix them, automate data extraction and preparation, and build new transaction monitoring scenarios for emerging financial crime risks. You will also explain results in simple terms to non-technical people and write formal documentation, and you will work closely with partners in other regions such as North America, APAC and Latin America.",
+        "Citi asks for a Master's degree in a numerate subject such as Mathematics, Operational Research, Business Administration or Economics, or a strong track record, plus 2 to 4 years in financial services or analytics. Good knowledge of Python, SQL and Hive, strong statistics, advanced MS Excel, and clear communication are needed. Experience with prompt engineering and generative AI is also listed, and AML or banking knowledge is a plus. This is not a fresher role."
+      ],
+      "responsibilities": [
+        "Work on threshold tuning, logistic regression models, anomaly and outlier detection, and customer segmentation using clustering.",
+        "Apply quantitative and qualitative analysis, and run statistical exploration to support threshold tuning and segmentation.",
+        "Validate data, find data quality issues and work with Technology to fix them.",
+        "Analyse and interpret reports, draw conclusions and make recommendations for business needs.",
+        "Automate data extraction and preprocessing, and run ad hoc analysis.",
+        "Develop new transaction monitoring scenarios based on emerging financial crime risks.",
+        "Document solutions and present results clearly to non-technical audiences.",
+        "Suggest improvements to methods, question assumptions and escalate risks."
+      ],
+      "requirements": [
+        "2 to 4 years of experience in financial services or the analytics industry.",
+        "Master's degree in a numerate subject such as Mathematics, Operational Research, Business Administration or Economics, from a premier institute or with a comparable track record.",
+        "Good knowledge of Python, SQL and Hive.",
+        "Strong statistics and data analytics background, and advanced MS Excel (VBA is a plus).",
+        "Experience with prompt engineering and generative AI.",
+        "Previous experience with financial services companies is preferred; AML knowledge is a plus.",
+        "Clear written and spoken communication, and a team-player attitude."
+      ],
+      "aboutCompany": "Citi is a global bank serving consumers, businesses and governments. Its Analytics and Information Management (AIM) team connects and analyses information to create actionable insight for business leaders."
+    },
+    {
       "id": "deloitte-analyst-gps-industry-solution-bengaluru",
       "company": "Deloitte",
       "role": "Analyst - GPS Industry Solution",
