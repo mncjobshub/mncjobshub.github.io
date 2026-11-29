@@ -662,20 +662,23 @@ def clean():
 
 
 def inject_analytics():
-    """Insert the Google tag (Analytics / Tag Manager) right after <head> on every page.
-    The ID comes from src/site.json ("analyticsId"). Safe to run many times."""
+    """Put the Google Analytics tag (gtag.js) right after <head> on every page.
+    The Measurement ID (G-XXXXXXXXXX) comes from src/site.json ("analyticsId").
+    Any older copy of the tag is replaced, so it is safe to run many times."""
     tag_id = SITE.get("analyticsId", "").strip()
-    if not tag_id:
-        return 0
-    snippet = (
-        '\n  <!-- Google tag -->\n'
-        '  <script async src="https://www.googletagmanager.com/gtm.js?id=%s"></script>\n'
-        '  <script>\n'
-        '    window.dataLayer = window.dataLayer || [];\n'
-        '    function gtag(){dataLayer.push(arguments);}\n'
-        '    gtag(\'js\', new Date());\n'
-        '  </script>' % tag_id
-    )
+    block = re.compile(r"\n  <!-- Google tag -->.*?</script>\n  <script>.*?</script>", re.S)
+    snippet = ""
+    if tag_id:
+        snippet = (
+            '\n  <!-- Google tag -->\n'
+            '  <script async src="https://www.googletagmanager.com/gtag/js?id=%s"></script>\n'
+            '  <script>\n'
+            '    window.dataLayer = window.dataLayer || [];\n'
+            '    function gtag(){dataLayer.push(arguments);}\n'
+            "    gtag('js', new Date());\n"
+            "    gtag('config', '%s');\n"
+            '  </script>' % (tag_id, tag_id)
+        )
     count = 0
     for root, dirs, files in os.walk("."):
         dirs[:] = [d for d in dirs if d not in (".git", ".github", "src", "assets")]
@@ -684,11 +687,14 @@ def inject_analytics():
                 continue
             path = os.path.join(root, f)
             text = open(path, encoding="utf-8").read()
-            if tag_id in text or "<head>" not in text:
+            if "<head>" not in text:
                 continue
-            text = text.replace("<head>", "<head>" + snippet, 1)
-            open(path, "w", encoding="utf-8").write(text)
-            count += 1
+            new_text = block.sub("", text)
+            if snippet:
+                new_text = new_text.replace("<head>", "<head>" + snippet, 1)
+            if new_text != text:
+                open(path, "w", encoding="utf-8").write(new_text)
+                count += 1
     return count
 
 
