@@ -2,6 +2,55 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "deloitte-analyst-gps-industry-solution-bengaluru",
+      "company": "Deloitte",
+      "role": "Analyst - GPS Industry Solution",
+      "tags": [
+        "Analyst",
+        "Experienced"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "Not specified; check the official page",
+      "eligibility": "Bachelor's degree in Design, Engineering, Management, Computer Applications or a related field",
+      "experience": "Not specified (entry-level analyst role; check the official page)",
+      "location": "Bengaluru",
+      "workMode": "Not specified by the company",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "UI/UX Design",
+        "MS PowerPoint",
+        "Excel",
+        "Market Research",
+        "Presentation Skills"
+      ],
+      "website": "deloitte.com",
+      "postedOn": "2026-11-29",
+      "applyLink": "https://southasiacareers.deloitte.com/job/Bengaluru-Analyst-GPS-Bengaluru-Operations%2C-Industry-&-Domain-Solutions-GPS-Industry-Solution/61816844",
+      "summary": "Deloitte India is hiring an Analyst for its GPS Industry Solution team in Bengaluru. UI/UX support, research and presentations for AI-enabled solutions.",
+      "description": [
+        "Deloitte India is hiring an Analyst for the GPS (Operations, Industry and Domain Solutions) Industry Solution team in Bengaluru. The team works on AI-enabled solutions, innovation initiatives, research and business development, and the role supports this fast-paced work.",
+        "The job mixes design, research and coordination work. You will support UI/UX design for AI applications, digital assets and innovation initiatives, help create presentations, pitch decks and client-facing material, and do market, industry and secondary research. You will also help plan workshops and sessions, support project coordination, handle operational and administrative needs of the practice, and work with the team on reports, insights and knowledge assets.",
+        "A bachelor's degree in Design, Engineering, Management, Computer Applications or a related field is needed. The company prefers a basic understanding of UI/UX principles and tools, strong presentation and communication skills, good research and analytical skills, proficiency in MS PowerPoint, Excel and Word, and the ability to manage many tasks in a team. The posting does not state the years of experience or the batch, so check the official page before you apply."
+      ],
+      "responsibilities": [
+        "Support UI/UX design activities for AI applications, digital assets and innovation initiatives.",
+        "Assist in creating presentations, pitch decks and client-facing materials.",
+        "Conduct market, industry and secondary research.",
+        "Support project coordination, workshop planning and session management.",
+        "Contribute to the operational and administrative needs of the practice.",
+        "Work with team members on reports, insights and knowledge assets."
+      ],
+      "requirements": [
+        "Bachelor's degree in Design, Engineering, Management, Computer Applications or a related field.",
+        "Basic understanding of UI/UX design principles and tools.",
+        "Strong presentation and communication skills.",
+        "Good research and analytical skills.",
+        "Proficiency in MS PowerPoint, Excel and Word.",
+        "Ability to manage multiple tasks and work well in a team."
+      ],
+      "aboutCompany": "Deloitte is one of the world's largest professional services firms, offering audit, consulting, tax and advisory services. Deloitte India's GPS team builds industry and domain solutions, including AI-enabled offerings, for clients."
+    },
+    {
       "id": "amazon-sde-i-intern-2027-bengaluru-chennai-hyderabad-delhi-mumbai-pune",
       "company": "Amazon",
       "role": "SDE I Intern (2027 Batch)",
