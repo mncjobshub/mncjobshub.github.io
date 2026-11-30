@@ -139,7 +139,8 @@ def load_jobs():
     for j in jobs:
         if not re.match(r"^[a-z0-9][a-z0-9\-]*$", j["id"]):
             raise SystemExit("Job id must be lowercase letters, numbers and hyphens only: %s" % j["id"])
-    return sorted(jobs, key=lambda j: str(j.get("postedOn", "")), reverse=True)
+    # Keep the order of jobs.json: the first job in the file is shown first everywhere.
+    return jobs
 
 
 JOBS = load_jobs()
