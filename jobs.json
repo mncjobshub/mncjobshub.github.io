@@ -2,6 +2,57 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "genpact-analyst-domain-analytics-scm-hyderabad",
+      "company": "Genpact",
+      "role": "Analyst - Domain Analytics (SCM)",
+      "jobId": "JR10037064",
+      "tags": [
+        "Analyst",
+        "Supply Chain"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "Not specified; check the official page",
+      "eligibility": "Bachelor's in Business Analytics, Computer Science or Statistics, or Master's in Data Science",
+      "experience": "Not specified (check the official page)",
+      "location": "Hyderabad",
+      "workMode": "Work from office",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "Data Analytics",
+        "Microsoft Excel",
+        "VBA Macros",
+        "Lean Six Sigma",
+        "Agile Methodology",
+        "Forecasting"
+      ],
+      "website": "genpact.com",
+      "postedOn": "2026-11-28",
+      "lastDate": "2027-01-31",
+      "applyLink": "https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/Analyst--Domain-Analytics--SCM-5B_JR10037064?locations=faddece16d451000bf3a693d530e0000",
+      "summary": "Genpact is hiring an Analyst for Domain Analytics (Supply Chain) in Hyderabad. Excel, VBA and data analytics skills. Work from office. Last date 31 Jan 2027.",
+      "description": [
+        "Genpact is hiring an Analyst for its Domain Analytics (Supply Chain Management) team in Hyderabad, at the Uppal STPI office (job requisition JR10037064). It is a regular, full-time, work-from-office role with a variable work shift in India. The last date to apply is 31 January 2027. The posting does not state the years of experience, so check the official page before you apply.",
+        "The Supply Chain Management Analyst helps improve supply chain operations and efficiency. The job involves analysing supply chain data to find trends and areas for improvement, building forecasting models to optimise inventory levels, and working with procurement and logistics teams so that goods are delivered on time. You will also track and report key performance indicators, look for cost-saving and process improvement opportunities, and help with supplier relationship management and vendor performance reviews.",
+        "Genpact lists a bachelor's degree in Business Analytics, Computer Science or Statistics, or a master's degree in Data Science. The required skills include data analytics, data literacy, Microsoft Excel, VBA macros, Lean Six Sigma, Agile methodology and collaboration tools, and the posting asks for proficient (C2 level) English. Supply chain certifications such as CSCP, CPP or CPSM are listed as helpful. Strong Excel and VBA skills will help you most in this role."
+      ],
+      "responsibilities": [
+        "Analyse supply chain data to find trends and areas for improvement.",
+        "Build forecasting models to optimise inventory levels.",
+        "Work with procurement and logistics teams to ensure timely delivery of goods.",
+        "Monitor and report key performance indicators for supply chain operations.",
+        "Find cost-saving opportunities and process efficiencies in the supply chain.",
+        "Support supplier relationship management and vendor performance evaluations."
+      ],
+      "requirements": [
+        "Bachelor's degree in Business Analytics, Computer Science or Statistics, or a Master's degree in Data Science.",
+        "Skills in data analytics, data literacy, Microsoft Excel, VBA macros and Microsoft Word.",
+        "Knowledge of Lean Six Sigma, Agile methodology and collaboration tools.",
+        "English proficiency at C2 (proficient) level.",
+        "Helpful certifications: CSCP (APICS), CPP, CPSM or a CSCP from IIM Trichy."
+      ],
+      "aboutCompany": "Genpact (NYSE: G) describes itself as an agentic and advanced technology solutions company that uses process intelligence and artificial intelligence to deliver measurable outcomes for global enterprises."
+    },
+    {
       "id": "miq-senior-data-analyst-pds-bengaluru",
       "company": "MiQ",
       "role": "Senior Data Analyst - PDS",
