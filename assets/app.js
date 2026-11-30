@@ -132,8 +132,8 @@
       .then(function (data) {
         var list = Array.isArray(data) ? data : (data.jobs || []);
         return list
-          .filter(function (j) { return j && j.id && j.role && j.company; })
-          .sort(function (a, b) { return String(b.postedOn || "").localeCompare(String(a.postedOn || "")); });
+          .filter(function (j) { return j && j.id && j.role && j.company; });
+        // Keep the order of jobs.json: the first job in the file is shown first.
       });
   }
   function loadError(el) {
