@@ -2,59 +2,6 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
-      "id": "cognizant-ai-first-business-data-analyst-chicago-teaneck-usa",
-      "company": "Cognizant",
-      "role": "AI-First Business & Data Analyst",
-      "jobId": "47775",
-      "country": "US",
-      "tags": [
-        "Business Analyst",
-        "USA"
-      ],
-      "employmentType": "FULL_TIME",
-      "batch": "Recent graduates welcome",
-      "eligibility": "Bachelor's degree in Business Analytics, Computer Science, Information Systems, Data Science, Finance or a related field. Must already be authorised to work in the United States (no visa sponsorship).",
-      "experience": "Recent graduates welcome",
-      "location": "Chicago, IL or Teaneck, NJ (United States)",
-      "workMode": "Work from office",
-      "salary": "$80,000 per year plus discretionary annual incentive",
-      "skills": [
-        "Excel",
-        "Power BI",
-        "SQL",
-        "AI Tools",
-        "Prompt Writing",
-        "Business Analysis"
-      ],
-      "website": "cognizant.com",
-      "postedOn": "2026-09-10",
-      "applyLink": "https://careers.cognizant.com/global-en/jobs/47775/ai-first-business-data-analyst/",
-      "summary": "Cognizant is hiring an AI-First Business & Data Analyst (recent graduates welcome) in Chicago or Teaneck, USA. US work authorisation required, no sponsorship. $80,000 per year.",
-      "description": [
-        "Cognizant is hiring an AI-First Business & Data Analyst for its Intuitive Operations and Automation (IOA) practice, an AI-powered business process and intelligent automation team. This job is based in the United States, in Chicago (Illinois) or Teaneck (New Jersey), and is a full-time, work-from-office role. Important for readers in India: Cognizant states that it cannot provide US work authorisation or visa sponsorship, and applicants must already be authorised to work in the United States. Please apply only if this applies to you.",
-        "The analyst will study business processes, requirements and operational data to find improvements and support decisions. You will use AI tools such as Microsoft Copilot, Claude, Gemini, ChatGPT and Codex every day for research, analysis and documentation, and build better prompts to keep the quality of AI-assisted work consistent. You will analyse data with Excel, Power BI and SQL, help design and adopt agentic AI solutions by finding use cases and documenting requirements, and prepare executive-ready presentations, reports and process maps. The company promises hands-on training in AI-powered business analysis and mentoring from senior consultants.",
-        "A bachelor's degree in Business Analytics, Computer Science, Information Systems, Data Science, Finance or a related field is needed, and recent graduates are welcome. Familiarity with Excel is required, and exposure to Power BI or SQL is a plus. Python, Copilot Studio or automation tools are nice to have, as is hands-on use of AI tools in school or projects. New hires start in October or November 2026, or in January or February 2027, and must be willing to relocate to Chicago or Teaneck. The listed salary is $80,000 per year, with a discretionary annual incentive."
-      ],
-      "responsibilities": [
-        "Analyse business processes, requirements and operational data to find improvement opportunities.",
-        "Use AI tools such as Microsoft Copilot, Claude, Gemini, ChatGPT and Codex daily for research, analysis and documentation.",
-        "Analyse data with Excel, Power BI, SQL and other tools to produce business insights.",
-        "Write and refine prompts to improve the quality and consistency of AI-assisted work.",
-        "Support the design and adoption of agentic AI solutions by finding use cases and documenting requirements.",
-        "Prepare executive-ready presentations, reports, process maps and recommendations."
-      ],
-      "requirements": [
-        "Bachelor's degree in Business Analytics, Computer Science, Information Systems, Data Science, Finance or a related field (recent graduates welcome).",
-        "Familiarity with Excel; exposure to Power BI or SQL is a plus.",
-        "Nice to have: Python, Copilot Studio or automation tools.",
-        "Hands-on use of AI tools such as ChatGPT, Copilot, Claude or Gemini for projects.",
-        "Good written and verbal communication, teamwork and a strong interest in technology.",
-        "Must be currently authorised to work in the United States; no sponsorship is offered, including CPT/OPT.",
-        "Willing to relocate to Chicago, IL or Teaneck, NJ."
-      ],
-      "aboutCompany": "Cognizant (Nasdaq: CTSH) is an AI builder and technology services provider that builds full-stack AI solutions for global enterprises."
-    },
-    {
       "id": "genpact-analyst-domain-analytics-scm-hyderabad",
       "company": "Genpact",
       "role": "Analyst - Domain Analytics (SCM)",
@@ -160,6 +107,59 @@
         "Clear verbal and written communication, and the ability to mentor analysts."
       ],
       "aboutCompany": "MiQ is a global programmatic media partner for marketers and agencies. Its Center of Excellence in Bengaluru builds analytics and technical tools that support the company's global business."
+    },
+    {
+      "id": "cognizant-ai-first-business-data-analyst-chicago-teaneck-usa",
+      "company": "Cognizant",
+      "role": "AI-First Business & Data Analyst",
+      "jobId": "47775",
+      "country": "US",
+      "tags": [
+        "Business Analyst",
+        "USA"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "Recent graduates welcome",
+      "eligibility": "Bachelor's degree in Business Analytics, Computer Science, Information Systems, Data Science, Finance or a related field. Must already be authorised to work in the United States (no visa sponsorship).",
+      "experience": "Recent graduates welcome",
+      "location": "Chicago, IL or Teaneck, NJ (United States)",
+      "workMode": "Work from office",
+      "salary": "$80,000 per year plus discretionary annual incentive",
+      "skills": [
+        "Excel",
+        "Power BI",
+        "SQL",
+        "AI Tools",
+        "Prompt Writing",
+        "Business Analysis"
+      ],
+      "website": "cognizant.com",
+      "postedOn": "2026-09-10",
+      "applyLink": "https://careers.cognizant.com/global-en/jobs/47775/ai-first-business-data-analyst/",
+      "summary": "Cognizant is hiring an AI-First Business & Data Analyst (recent graduates welcome) in Chicago or Teaneck, USA. US work authorisation required, no sponsorship. $80,000 per year.",
+      "description": [
+        "Cognizant is hiring an AI-First Business & Data Analyst for its Intuitive Operations and Automation (IOA) practice, an AI-powered business process and intelligent automation team. This job is based in the United States, in Chicago (Illinois) or Teaneck (New Jersey), and is a full-time, work-from-office role. Important for readers in India: Cognizant states that it cannot provide US work authorisation or visa sponsorship, and applicants must already be authorised to work in the United States. Please apply only if this applies to you.",
+        "The analyst will study business processes, requirements and operational data to find improvements and support decisions. You will use AI tools such as Microsoft Copilot, Claude, Gemini, ChatGPT and Codex every day for research, analysis and documentation, and build better prompts to keep the quality of AI-assisted work consistent. You will analyse data with Excel, Power BI and SQL, help design and adopt agentic AI solutions by finding use cases and documenting requirements, and prepare executive-ready presentations, reports and process maps. The company promises hands-on training in AI-powered business analysis and mentoring from senior consultants.",
+        "A bachelor's degree in Business Analytics, Computer Science, Information Systems, Data Science, Finance or a related field is needed, and recent graduates are welcome. Familiarity with Excel is required, and exposure to Power BI or SQL is a plus. Python, Copilot Studio or automation tools are nice to have, as is hands-on use of AI tools in school or projects. New hires start in October or November 2026, or in January or February 2027, and must be willing to relocate to Chicago or Teaneck. The listed salary is $80,000 per year, with a discretionary annual incentive."
+      ],
+      "responsibilities": [
+        "Analyse business processes, requirements and operational data to find improvement opportunities.",
+        "Use AI tools such as Microsoft Copilot, Claude, Gemini, ChatGPT and Codex daily for research, analysis and documentation.",
+        "Analyse data with Excel, Power BI, SQL and other tools to produce business insights.",
+        "Write and refine prompts to improve the quality and consistency of AI-assisted work.",
+        "Support the design and adoption of agentic AI solutions by finding use cases and documenting requirements.",
+        "Prepare executive-ready presentations, reports, process maps and recommendations."
+      ],
+      "requirements": [
+        "Bachelor's degree in Business Analytics, Computer Science, Information Systems, Data Science, Finance or a related field (recent graduates welcome).",
+        "Familiarity with Excel; exposure to Power BI or SQL is a plus.",
+        "Nice to have: Python, Copilot Studio or automation tools.",
+        "Hands-on use of AI tools such as ChatGPT, Copilot, Claude or Gemini for projects.",
+        "Good written and verbal communication, teamwork and a strong interest in technology.",
+        "Must be currently authorised to work in the United States; no sponsorship is offered, including CPT/OPT.",
+        "Willing to relocate to Chicago, IL or Teaneck, NJ."
+      ],
+      "aboutCompany": "Cognizant (Nasdaq: CTSH) is an AI builder and technology services provider that builds full-stack AI solutions for global enterprises."
     },
     {
       "id": "citi-business-analytics-analyst-bengaluru",
