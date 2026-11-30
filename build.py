@@ -147,6 +147,9 @@ CATS = read_json(P("src", "categories.json"))
 
 
 def cat_matches(cat, j):
+    # Category and city pages are India-focused: jobs outside India (optional "country" field) are left out.
+    if str(j.get("country", "IN")).upper() != "IN":
+        return False
     m = cat.get("match", {})
     if any(t in j.get("tags", []) for t in m.get("tags", [])):
         return True
@@ -375,7 +378,7 @@ def job_ld(j):
         "employmentType": j.get("employmentType", "FULL_TIME"),
         "hiringOrganization": org,
         "jobLocation": {"@type": "Place", "address": {"@type": "PostalAddress", "addressLocality": loc,
-                                                        "addressCountry": "IN"}},
+                                                        "addressCountry": str(j.get("country", "IN")).upper()}},
         "directApply": False,
     }
     if j.get("lastDate"):
