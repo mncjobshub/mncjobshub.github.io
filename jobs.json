@@ -2,6 +2,56 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "wipro-analyst-portfolio-risk-compliance-gurugram",
+      "company": "Wipro",
+      "role": "Analyst - Portfolio Risk & Compliance",
+      "tags": [
+        "Analyst",
+        "Finance"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "Not specified; check the official page",
+      "eligibility": "Master's degree in Finance (progress towards CFA or FRM preferred)",
+      "experience": "Not specified (check the official page)",
+      "location": "Gurugram",
+      "workMode": "Work from office",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "Compliance Reporting",
+        "Portfolio Reporting",
+        "Microsoft Office",
+        "Structured Credit",
+        "Attention to Detail"
+      ],
+      "website": "wipro.com",
+      "postedOn": "2025-10-24",
+      "applyLink": "https://careers.wipro.com/job/Analyst/19047-en_US",
+      "summary": "Wipro is hiring an Analyst for portfolio risk and compliance (US/Euro CLOs) in Gurugram. Master's in Finance preferred. Shift 2 pm to 11:30 pm.",
+      "description": [
+        "Wipro is hiring an Analyst for a portfolio risk and compliance team that supports a broad portfolio of US and European CLOs (collateralised loan obligations). The job description gives the location as Gurgaon, India, while the page header lists Bengaluru, so please confirm the city on the official page. The shift runs from 2 pm to 11:30 pm and the company says candidates should be flexible for night shifts. The posting start date is 24 October 2025, so check that the opening is still active before you apply.",
+        "The analyst will help with compliance and portfolio reporting. Main tasks include monitoring compliance with investment restrictions through post-trade and hypothetical testing, working with portfolio managers and the legal team to resolve compliance issues, and preparing compliance and risk reports. You will shadow trustees on the monthly investor reports, prepare and review quarterly waterfalls with trustees and accountants, resolve data breaks and exceptions with other teams, track borrowings and capital contributions for warehouses, write up new deals and handle ad hoc requests from the portfolio management team.",
+        "Wipro asks for a master's degree in Finance, with progress towards CFA or FRM preferred. Exposure to structured credit such as CLO, ABS or CMBS is desirable but not mandatory. Good skills in the Microsoft Office suite, clear written and spoken communication, and strong attention to detail in a fast-paced, high-pressure environment are needed. The posting does not state the years of experience."
+      ],
+      "responsibilities": [
+        "Check compliance with investment restrictions through post-trade and hypothetical testing.",
+        "Prepare compliance and risk reports and work with portfolio managers and legal teams on compliance issues.",
+        "Shadow trustees on comprehensive monthly investor reporting and check compliance with indentures.",
+        "Prepare and review quarterly waterfalls with trustees and accountants.",
+        "Resolve data breaks and exceptions with other teams and with collateral or fund administrators.",
+        "Track borrowings, capital contributions and equity projections for warehouses and new deals.",
+        "Write up deals, review investment guidelines for new CLOs, and handle ad hoc requests from the PM team."
+      ],
+      "requirements": [
+        "Master's degree in Finance; progress towards CFA or FRM preferred.",
+        "Exposure to structured credit (CLO, ABS, CMBS) is desirable but not mandatory.",
+        "Good skills in the Microsoft Office suite.",
+        "Excellent written and verbal communication skills.",
+        "Careful attention to detail and the ability to handle many tasks in a fast-paced environment.",
+        "Flexible for the 2 pm to 11:30 pm shift, including night shifts."
+      ],
+      "aboutCompany": "Wipro Limited (NYSE: WIT, BSE: 507685, NSE: WIPRO) is a leading technology services and consulting company with over 230,000 employees and business partners across 65 countries."
+    },
+    {
       "id": "genpact-analyst-domain-analytics-scm-hyderabad",
       "company": "Genpact",
       "role": "Analyst - Domain Analytics (SCM)",
