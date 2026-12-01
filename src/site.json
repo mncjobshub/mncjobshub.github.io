@@ -20,5 +20,62 @@
       "sponsored": false
     }
   ],
-  "analyticsId": "G-W50DR486N6"
+  "analyticsId": "G-W50DR486N6",
+  "product": {
+    "slug": "sql-interview-questions-pdf",
+    "name": "332 SQL Interview Questions with Answers (PDF)",
+    "short": "SQL Interview Questions PDF",
+    "price": "99",
+    "buyUrl": "https://mncjobshub-official.myinstamojo.com/product/332-sql-interview-questions-with-answers-pdf/",
+    "pages": 147,
+    "questions": 332,
+    "topics": [
+      [
+        "Filtering & Data Cleaning",
+        6
+      ],
+      [
+        "Joins",
+        37
+      ],
+      [
+        "Aggregation & Grouping",
+        81
+      ],
+      [
+        "Subqueries & Set Operations",
+        54
+      ],
+      [
+        "Window Functions",
+        71
+      ],
+      [
+        "Dates & Time",
+        33
+      ],
+      [
+        "Pivot & Conditional Logic",
+        11
+      ],
+      [
+        "CTEs & Recursive Queries",
+        12
+      ],
+      [
+        "Business & Analytics Cases",
+        27
+      ]
+    ],
+    "showOnCategories": [
+      "sql-jobs",
+      "data-analyst-jobs",
+      "power-bi-jobs",
+      "data-engineer-jobs"
+    ],
+    "showOnGuides": [
+      "sql-interview-questions-for-data-analyst-freshers",
+      "power-bi-interview-questions-for-freshers"
+    ]
+  }
 }
