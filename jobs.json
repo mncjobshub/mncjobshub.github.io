@@ -2,6 +2,59 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "phenom-data-analyst-ii-india",
+      "company": "Phenom",
+      "role": "Data Analyst II",
+      "jobId": "P-104867",
+      "tags": [
+        "Data Analyst",
+        "Experienced"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "Experienced hiring (not a fresher role)",
+      "eligibility": "Bachelor's degree with 3 to 6 years of experience in Data Analytics, Data Engineering, Business Intelligence or a related field",
+      "experience": "3 - 6 years",
+      "location": "India",
+      "workMode": "Not specified by the company",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "SQL",
+        "Python",
+        "Snowflake",
+        "Looker",
+        "Data Modelling",
+        "Data Quality"
+      ],
+      "website": "phenom.com",
+      "postedOn": "2026-12-01",
+      "applyLink": "https://careers.phenom.com/global/en/job/P-104867/Data-Analyst-II",
+      "summary": "Phenom is hiring a Data Analyst II for its Data & AI team in India. 3-6 years of experience with SQL, Python and Snowflake. Looker is preferred.",
+      "description": [
+        "Phenom is hiring a Data Analyst II (job ID P-104867) for its Data & AI Team in India. The posting is a full-time role in the Product category, and it does not name a city, so check the official page for the location. The company needs 3 to 6 years of experience, which means it is not suitable for freshers.",
+        "In this role you will work closely with the Data Science, Product and Engineering teams to analyse, scale and improve data products for clients. Your tasks include using SQL to study business problems and test ideas, building and maintaining datasets, tables, views and transformation workflows in Snowflake with SQL and Python, and developing and unit testing analytical data models. You will own the full life cycle of the data products assigned to you, supporting analytics, dashboards and AI or ML use cases, and you will check data quality, look into discrepancies and write clear documentation for other teams. You are expected to work with little supervision and to explain complex findings clearly to both technical and non-technical people.",
+        "Phenom asks for a bachelor's degree and 3 to 6 years of experience in data analytics, data engineering, business intelligence or a related field. Hands-on experience with Snowflake and strong Python and SQL skills are the core needs. Experience with Looker for dashboards is preferred, and familiarity with data products for AI use cases is a strong plus. The company also lists benefits, growth opportunities and a commitment to diversity, equity and inclusion."
+      ],
+      "responsibilities": [
+        "Work with Product Owners and Customer Managers so deliverables match product requirements and development standards.",
+        "Use SQL to analyse complex business problems, test hypotheses and find growth opportunities.",
+        "Build, refine and maintain datasets, tables, views and transformation workflows in Snowflake using SQL and Python.",
+        "Develop and unit test analytical data models and curated datasets.",
+        "Write reusable, well-structured code that follows the established architecture patterns and naming conventions.",
+        "Own the full life cycle of assigned data products, supporting analytics, dashboards and AI/ML use cases.",
+        "Ensure data accuracy through validation, quality checks, root-cause analysis and clear documentation.",
+        "Work independently and explain technical insights clearly to technical and non-technical stakeholders."
+      ],
+      "requirements": [
+        "Bachelor's degree with 3 to 6 years of relevant experience in Data Analytics, Data Engineering or Business Intelligence.",
+        "Hands-on experience with Snowflake for data engineering and analytics.",
+        "Good skills in Python and SQL.",
+        "Preferred: experience with Looker for visualisation and dashboards.",
+        "Plus: familiarity with data products for AI use cases or AI in business reporting tools.",
+        "Strong analytical thinking, problem solving and attention to detail."
+      ],
+      "aboutCompany": "Phenom is a technology company that builds talent experience and HR technology products. This role sits in its Data & AI team in India."
+    },
+    {
       "id": "capgemini-software-engineer-mumbai",
       "company": "Capgemini",
       "role": "Software Engineer",
