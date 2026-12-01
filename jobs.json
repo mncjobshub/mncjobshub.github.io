@@ -2,6 +2,54 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "capgemini-software-engineer-mumbai",
+      "company": "Capgemini",
+      "role": "Software Engineer",
+      "jobId": "142559",
+      "tags": [
+        "Software Developer",
+        "Experienced"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "Experienced professionals (not a fresher role)",
+      "eligibility": "Experienced professionals with more than 1 year of relevant software engineering experience",
+      "experience": "More than 1 year",
+      "location": "Mumbai",
+      "workMode": "Not specified by the company",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "Software Engineering",
+        "Programming Concepts",
+        "Software Design",
+        "Verbal Communication"
+      ],
+      "website": "capgemini.com",
+      "postedOn": "2026-12-01",
+      "applyLink": "https://careers.capgemini.com/job/Mumbai-Software-Engineer/1204734401/",
+      "summary": "Capgemini is hiring a Software Engineer in Mumbai. More than 1 year of experience, permanent role in the Software Engineering community.",
+      "description": [
+        "Capgemini is hiring a Software Engineer in Mumbai (reference code 142559). The role is permanent and sits in Capgemini's Software Engineering professional community. The company lists it for experienced professionals and states that the person should have more than a year of relevant work experience, so it is not a fresher role. The original posting date on Capgemini's page is 8 November 2026.",
+        "A software engineer at Capgemini works on the development, maintenance and optimisation of software solutions and applications. The role asks you to use scientific methods to analyse and solve software engineering problems, and to apply software engineering practice and knowledge across research, design, development and maintenance. The work needs original thought and judgement, and the ability to guide the technical and administrative work of other software engineers. You are expected to keep building your skills in line with Capgemini's professional community standards, and to work as a team player with other engineers and stakeholders.",
+        "For this grade, Capgemini expects a solid understanding of programming concepts, software design and software development principles. You should be able to work with minimal supervision, produce accurate and reliable results, and handle a range of tasks and problems. You should plan your own time to deliver tasks set by others over a mid-term horizon, work well with others, and make decisions based on your understanding of the situation, not just the rules. Verbal communication is the listed skill. The posting does not name a specific programming language or tool, so check the official page for any extra details."
+      ],
+      "responsibilities": [
+        "Develop, maintain and optimise software solutions and applications.",
+        "Use scientific methods to analyse and solve software engineering problems.",
+        "Apply software engineering practice and knowledge in research, design, development and maintenance.",
+        "Use original thought and judgement, and guide the technical and administrative work of other software engineers.",
+        "Keep building software engineering skills to the standards of Capgemini's professional community.",
+        "Work as a team player with other software engineers and stakeholders."
+      ],
+      "requirements": [
+        "More than 1 year of relevant work experience.",
+        "Solid understanding of programming concepts, software design and software development principles.",
+        "Ability to work with minimal supervision and produce accurate, reliable results.",
+        "Ability to plan your own time and deliver tasks over a mid-term horizon.",
+        "Good verbal communication and teamwork."
+      ],
+      "aboutCompany": "Capgemini is a global technology and consulting company that helps organisations with software engineering, digital transformation and business services."
+    },
+    {
       "id": "wipro-analyst-portfolio-risk-compliance-gurugram",
       "company": "Wipro",
       "role": "Analyst - Portfolio Risk & Compliance",
