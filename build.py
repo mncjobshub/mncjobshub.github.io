@@ -284,6 +284,152 @@ def build_company_page(g):
     write(P(path), page)
 
 
+# ------------------------------------------------------------------ paid PDF product (optional: "product" in src/site.json)
+PRODUCT = SITE.get("product")
+SAMPLES = read_json(P("src", "sql-sample.json")) if (PRODUCT and os.path.exists(P("src", "sql-sample.json"))) else []
+
+
+def product_url(prefix):
+    return "%s%s.html" % (prefix, PRODUCT["slug"])
+
+
+def promo_box(prefix):
+    if not PRODUCT:
+        return ""
+    return ('<div class="promo-box"><div><strong>%s</strong><p>%d questions, %d pages, tested answers with explanations. Instant download for '
+            '&#8377;%s.</p></div><a class="btn btn-primary" href="%s">See what is inside</a></div>') % (
+        esc(PRODUCT["name"]), PRODUCT["questions"], PRODUCT["pages"], esc(PRODUCT["price"]), product_url(prefix))
+
+
+def build_product_page():
+    if not PRODUCT:
+        return
+    prefix = ""
+    pr = PRODUCT
+    path = pr["slug"] + ".html"
+    title = "SQL Interview Questions PDF - %d Questions with Answers" % pr["questions"]
+    title = short_title(title)
+    desc = ("Download %d SQL interview questions with tested answers and explanations (%d-page PDF) for data analyst and data engineer "
+            "interviews. Beginner to advanced. Instant download, Rs %s.") % (pr["questions"], pr["pages"], pr["price"])
+    topics = "".join("<tr><td>%s</td><td>%d questions</td></tr>" % (esc(t), n) for t, n in pr["topics"])
+    samples = "".join(
+        '<details class="faq"><summary>Free sample %d: %s</summary><p><span class="tag">%s</span> <span class="tag">%s</span></p>'
+        '<pre><code>%s</code></pre><p><strong>Why it works.</strong> %s</p></details>' % (
+            i, esc(s_["q"]), esc(s_["topic"]), esc(s_["level"]), esc(s_["sql"]), esc(s_["why"]))
+        for i, s_ in enumerate(SAMPLES, 1))
+    faq_items = [
+        ("How do I get the PDF after paying?", "Payment is handled by Instamojo. After a successful payment you can download the PDF right away from the confirmation page."),
+        ("Which SQL database do the answers use?", "The answers use standard PostgreSQL-style SQL, and most also run on MySQL 8, SQL Server and Oracle. A Tip box shows where the syntax differs."),
+        ("Were the answers tested?", "Yes. Every answer was run on a sample database and the results were checked. The book lists the sample tables so you can practise on your own system."),
+        ("Is this for freshers?", "Yes. The book goes from beginner to advanced, so it suits freshers as well as people preparing for experienced roles."),
+        ("Can I get a refund?", "Please read the Refund and Terms page. In short, a refund is given only if the file cannot be downloaded or is damaged."),
+        ("Can I share the PDF with friends?", "No. The PDF is for your personal use only. Please do not share, resell or upload it."),
+    ]
+    faq = "".join('<details class="faq"><summary>%s</summary><p>%s</p></details>' % (esc(q), esc(a)) for q, a in faq_items)
+    faq_ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq_items]}
+    prod_ld = {"@context": "https://schema.org", "@type": "Product", "name": pr["name"], "description": desc,
+               "image": BASE + "/assets/og-image.png", "brand": {"@type": "Brand", "name": NAME},
+               "offers": {"@type": "Offer", "url": BASE + "/" + path, "priceCurrency": "INR", "price": pr["price"],
+                          "availability": "https://schema.org/InStock"}}
+    crumbs_ld = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": BASE + "/"},
+        {"@type": "ListItem", "position": 2, "name": pr["short"], "item": BASE + "/" + path}]}
+    buy = ('<a class="btn btn-primary btn-lg buy-btn" href="%s" target="_blank" rel="noopener nofollow">Buy now for &#8377;%s</a>' % (
+        esc(pr["buyUrl"]), esc(pr["price"])))
+    main = """  <main id="main">
+    <section class="page-hero"><div class="container"><h1>{name}</h1><p>Practice-ready SQL for data analyst and data engineer interviews. Instant download after payment.</p></div></section>
+    <div class="container section">
+      <div class="breadcrumb" style="margin-top:0"><a href="index.html">Home</a> &rsaquo; {short}</div>
+      <div class="pdf-layout">
+        <div class="pdf-main">
+          <div class="panel prose" style="max-width:none">
+            <h2>What you get</h2>
+            <ul>
+              <li><strong>{q} questions</strong> with working answers, from beginner to advanced, in a {pages}-page PDF.</li>
+              <li>A short <strong>"Why it works"</strong> explanation for every answer, so you can explain your thinking in an interview.</li>
+              <li>Answers <strong>tested on a sample database</strong>. The sample tables are listed in the book so you can practise.</li>
+              <li>Tips where MySQL or SQL Server syntax is different.</li>
+            </ul>
+            <h2>What is inside</h2>
+            <table class="tbl-simple"><tbody>{topics}</tbody></table>
+            <h2>Try before you buy: 10 free questions</h2>
+            <p>Open any question below to see the full answer and explanation. The paid PDF has {q} questions like these.</p>
+            {samples}
+            <h2>Who is this for?</h2>
+            <p>Freshers and job seekers preparing for data analyst, business analyst and data engineer interviews, and anyone who wants to practise SQL with real interview-style questions. The PDF is a study aid and does not guarantee any interview call or job.</p>
+            <h2>Frequently asked questions</h2>
+            {faq}
+          </div>
+        </div>
+        <aside class="pdf-side">
+          <div class="panel buy-card">
+            <div class="price">&#8377;{price}</div>
+            <p class="muted">One-time payment. Instant PDF download.</p>
+            <ul class="tick">
+              <li>{q} questions with answers</li>
+              <li>{pages} pages, beginner to advanced</li>
+              <li>Every answer explained and tested</li>
+            </ul>
+            {buy}
+            <p class="muted small">Secure checkout by Instamojo. Please read the <a href="refund-policy.html">Refund and Terms</a> before buying.</p>
+            <p class="muted small">Questions? <a data-email href="mailto:{email}">{email}</a></p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+""".format(name=esc(pr["name"]), short=esc(pr["short"]), q=pr["questions"], pages=pr["pages"], price=esc(pr["price"]),
+           topics=topics, samples=samples, faq=faq, buy=buy, email=esc(SITE["email"]))
+    page = head(prefix, title, desc, path, "website", ld(prod_ld) + "\n  " + ld(faq_ld) + "\n  " + ld(crumbs_ld)) + "<body>\n" + header(prefix) + main + footer(prefix)
+    write(P(path), page)
+
+
+def build_policy_page():
+    if not PRODUCT:
+        return
+    prefix = ""
+    pr = PRODUCT
+    path = "refund-policy.html"
+    title = short_title("Refund Policy and Terms of Sale")
+    desc = "Refund policy, delivery details and terms of sale for the %s sold on %s." % (pr["short"], NAME)
+    crumbs_ld = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": BASE + "/"},
+        {"@type": "ListItem", "position": 2, "name": "Refund and Terms", "item": BASE + "/" + path}]}
+    main = """  <main id="main">
+    <section class="page-hero"><div class="container"><h1>Refund Policy &amp; Terms of Sale</h1><p>Please read this before you buy a digital product from {n}.</p></div></section>
+    <div class="container section">
+      <article class="prose panel">
+        <p class="updated">Last updated: December 1, 2026</p>
+        <h2>1. What we sell</h2>
+        <p>We sell the digital product <a href="{purl}">{pname}</a>. It is a PDF file for personal study. It is not a physical product, and nothing is shipped.</p>
+        <h2>2. Price and payment</h2>
+        <p>The price shown on the product page ({rs}{price}) is the price of the product. Payment is processed securely by Instamojo. We do not see or store your card, UPI or bank details.</p>
+        <h2>3. Delivery</h2>
+        <p>After a successful payment, you can download the PDF from the payment confirmation page. Please save the file on your device. If you cannot download it, write to us at <a data-email href="mailto:{em}">{em}</a> with your payment details and we will help you.</p>
+        <h2>4. Refund policy</h2>
+        <p>Because this is a digital product that you can download immediately, <strong>we do not give refunds after the file has been downloaded successfully</strong>, or if you simply change your mind. We give a refund in these cases:</p>
+        <ul>
+          <li>The file could not be downloaded and we were not able to fix the problem.</li>
+          <li>The file is damaged or does not open, and we were not able to send you a working copy.</li>
+          <li>You were charged more than once for the same product.</li>
+        </ul>
+        <p>To ask for a refund, email <a data-email href="mailto:{em}">{em}</a> within <strong>7 days</strong> of your payment with your name, the email or phone used for payment, and a short description of the problem. We reply within 2 working days. Approved refunds are sent to the original payment method, and the time taken depends on your bank or payment provider.</p>
+        <h2>5. Personal use only</h2>
+        <p>The PDF is for your personal learning. Please do not share, resell, copy or upload it to any website, group or channel. Copyright of the PDF belongs to {n}.</p>
+        <h2>6. No guarantee</h2>
+        <p>The PDF is a study aid. We do not guarantee any interview call, selection or job. The company names mentioned describe the kind of interviews this practice is meant for, and {n} is not affiliated with any company named.</p>
+        <h2>7. Support and changes</h2>
+        <p>For any question, <a href="contact.html">contact us</a>. We may update this page from time to time, and the date above will change.</p>
+        <p>See also our <a href="privacy-policy.html">Privacy Policy &amp; Disclaimer</a>.</p>
+      </article>
+    </div>
+  </main>
+""".format(n=esc(NAME), purl=product_url(prefix), pname=esc(pr["name"]), rs="&#8377;", price=esc(pr["price"]), em=esc(SITE["email"]))
+    page = head(prefix, title, desc, path, "website", ld(crumbs_ld)) + "<body>\n" + header(prefix) + main + footer(prefix)
+    write(P(path), page)
+
+
 # ------------------------------------------------------------------ guides
 def load_guides():
     guides = []
@@ -407,7 +553,7 @@ def footer(prefix):
             <li><a href="{p}guides/index.html">Guides</a></li>
             <li><a href="{p}about.html">About Us</a></li>
             <li><a href="{p}contact.html">Contact Us</a></li>
-            <li><a href="{p}privacy-policy.html">Privacy Policy &amp; Disclaimer</a></li>
+            <li><a href="{p}privacy-policy.html">Privacy Policy &amp; Disclaimer</a></li>{refund}
           </ul>
         </div>
         <div>
@@ -432,7 +578,7 @@ def footer(prefix):
   <script src="{p}assets/app.js" defer></script>
 </body>
 </html>
-""".format(p=prefix, pop=popular_links(prefix), tg=esc(SITE["telegram"]), ig=esc(SITE["instagram"]),
+""".format(p=prefix, pop=popular_links(prefix), refund=('\n            <li><a href="%srefund-policy.html">Refund &amp; Terms</a></li>' % prefix) if SITE.get("product") else "", tg=esc(SITE["telegram"]), ig=esc(SITE["instagram"]),
            yt=esc(SITE["youtube"]), em=esc(SITE["email"]), year=TODAY.year, name=esc(NAME))
 
 
@@ -634,6 +780,7 @@ def build_category_page(c):
       <div class="section-head"><h2>Latest openings</h2><span class="count">{n} {word}</span></div>
       <div class="jobs-grid">{cards}</div>
       {ad}
+      {promo}
       <div class="panel prose" style="max-width:none">
         {intro}
         <h2>Frequently asked questions</h2>
@@ -646,7 +793,8 @@ def build_category_page(c):
     </div>
   </main>
 """.format(h1=esc(c["h1"]), hero=esc(c.get("hero", "")), n=len(c["jobs"]), word="job found" if len(c["jobs"]) == 1 else "jobs found",
-           cards=cards, ad=AD % "category middle", intro=intro, faq=faq, chips=chips, guides=guides)
+           cards=cards, ad=AD % "category middle", intro=intro, faq=faq, chips=chips, guides=guides,
+           promo=promo_box(prefix) if (PRODUCT and c["slug"] in PRODUCT.get("showOnCategories", [])) else "")
     page = head(prefix, title, c["description"], path, "website", ld(crumbs_ld)) + "<body>\n" + header(prefix) + main + footer(prefix)
     write(P(path), page)
 
@@ -688,6 +836,7 @@ def build_guides():
       <div class="breadcrumb" style="margin-top:0"><a href="../index.html">Home</a> &rsaquo; <a href="index.html">Guides</a></div>
       <article class="prose panel">
         {body}
+        {promo}
         {ad}
         <div class="cta-band" style="margin-top:24px"><div><h2>Get new job alerts daily</h2><p>Join our community to hear about new openings first.</p></div>
         <div class="cta-actions"><a class="btn btn-tg" data-telegram href="{tg}" target="_blank" rel="noopener">Join Telegram</a>
@@ -698,6 +847,7 @@ def build_guides():
     </div>
   </main>
 """.format(t=esc(g["title"]), d=esc(fmt(g.get("date"))), n=esc(NAME), body=g["body"], ad=AD % "guide middle",
+           promo=promo_box(prefix) if (PRODUCT and g["slug"] in PRODUCT.get("showOnGuides", [])) else "",
            tg=esc(SITE["telegram"]), yt=esc(SITE["youtube"]), more=more)
         write(P(path), head(prefix, title, g["description"], path, "article", ld(art) + "\n  " + ld(crumbs)) +
               "<body>\n" + header(prefix, "guides") + main + footer(prefix))
@@ -731,6 +881,9 @@ def update_root_pages():
             continue
         s = open(path, encoding="utf-8").read()
         s = replace_block(s, "POPULAR", popular_links(""))
+        if PRODUCT and "refund-policy.html" not in s:
+            s = s.replace('<li><a href="privacy-policy.html">Privacy Policy &amp; Disclaimer</a></li>',
+                          '<li><a href="privacy-policy.html">Privacy Policy &amp; Disclaimer</a></li>\n            <li><a href="refund-policy.html">Refund &amp; Terms</a></li>', 1)
         if name == "index.html":
             s = replace_block(s, "JOBS", "".join(card(j, "") for j in JOBS[:12]))
             cat_links = "".join('<a class="chip" href="%s.html">%s <span class="muted">(%d)</span></a>' % (
@@ -739,6 +892,7 @@ def update_root_pages():
             comp_links = "".join('<a class="chip" href="%s.html">%s Jobs <span class="muted">(%d)</span></a>' % (
                 g["slug"], esc(g["name"]), len(g["jobs"])) for g in COMPANIES)
             s = replace_block(s, "COMPANIES", comp_links)
+            s = replace_block(s, "PROMO", promo_box(""))
             g_links = "".join('<article class="feature"><h3><a href="guides/%s.html">%s</a></h3><p>%s</p></article>' % (
                 g["slug"], esc(g["title"]), esc(g["description"])) for g in GUIDES[:3])
             s = replace_block(s, "GUIDES", g_links)
@@ -752,6 +906,8 @@ def build_sitemap():
             ("/privacy-policy.html", None, None, "0.3"), ("/guides/index.html", today, "weekly", "0.7")]
     rows += [("/%s.html" % c["slug"], today, "daily", "0.8") for c in LIVE_CATS]
     rows += [("/%s.html" % g["slug"], today, "daily", "0.8") for g in COMPANIES]
+    if PRODUCT:
+        rows += [("/%s.html" % PRODUCT["slug"], today, "weekly", "0.8"), ("/refund-policy.html", None, None, "0.3")]
     rows += [("/guides/%s.html" % g["slug"], g.get("date"), "monthly", "0.6") for g in GUIDES]
     rows += [("/jobs/%s.html" % j["id"], j.get("postedOn"), None, "0.7") for j in JOBS]
     out = ['<?xml version="1.0" encoding="UTF-8"?>',
@@ -835,6 +991,8 @@ def main():
         build_category_page(c)
     for g in COMPANIES:
         build_company_page(g)
+    build_product_page()
+    build_policy_page()
     build_guides()
     update_root_pages()
     n = build_sitemap()
