@@ -301,6 +301,17 @@ def promo_box(prefix):
         esc(PRODUCT["name"]), PRODUCT["questions"], PRODUCT["pages"], esc(PRODUCT["price"]), product_url(prefix))
 
 
+def hero_shop(prefix):
+    if not PRODUCT:
+        return ""
+    return ('<aside class="hero-shop" aria-label="Secure PDF shop"><span class="shop-badge">&#128274; Secure checkout</span>'
+            '<h2>%s</h2><p>%d questions &middot; %d pages &middot; tested answers</p>'
+            '<div class="shop-price">&#8377;%s <small>one-time</small></div>'
+            '<a class="btn btn-primary btn-lg" href="%s">See inside &amp; buy</a>'
+            '<p class="shop-note">10 free samples &middot; Instant download &middot; Payment by Instamojo</p></aside>') % (
+        esc(PRODUCT["short"]), PRODUCT["questions"], PRODUCT["pages"], esc(PRODUCT["price"]), product_url(prefix))
+
+
 def build_product_page():
     if not PRODUCT:
         return
@@ -892,7 +903,7 @@ def update_root_pages():
             comp_links = "".join('<a class="chip" href="%s.html">%s Jobs <span class="muted">(%d)</span></a>' % (
                 g["slug"], esc(g["name"]), len(g["jobs"])) for g in COMPANIES)
             s = replace_block(s, "COMPANIES", comp_links)
-            s = replace_block(s, "PROMO", promo_box(""))
+            s = replace_block(s, "HEROSHOP", hero_shop(""))
             g_links = "".join('<article class="feature"><h3><a href="guides/%s.html">%s</a></h3><p>%s</p></article>' % (
                 g["slug"], esc(g["title"]), esc(g["description"])) for g in GUIDES[:3])
             s = replace_block(s, "GUIDES", g_links)
