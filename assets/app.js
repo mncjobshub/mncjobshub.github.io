@@ -418,10 +418,32 @@
     });
   }
 
+
+  /* Small dismissible slide-in promo for the PDF (not on job pages, product or refund pages). Shown once per 7 days. */
+  function initPromo() {
+    var path = location.pathname;
+    if (/\/jobs\//.test(path) || /sql-interview-questions-pdf|refund-policy|contact|privacy/.test(path)) return;
+    var KEY = "mnc_promo_seen";
+    try { var t = parseInt(localStorage.getItem(KEY) || "0", 10); if (t && Date.now() - t < 7 * 86400000) return; } catch (e) {}
+    var inGuides = /\/guides\//.test(path);
+    var url = (inGuides ? "../" : "") + "sql-interview-questions-pdf.html";
+    setTimeout(function () {
+      var box = document.createElement("div");
+      box.className = "promo-pop";
+      box.setAttribute("role", "complementary");
+      box.innerHTML = '<button class="x" type="button" aria-label="Close">&times;</button><strong>332 SQL Interview Questions (PDF)</strong><p>Tested answers with explanations. 10 free samples inside. Only \u20B999.</p><a class="btn btn-primary" href="' + url + '">See what is inside</a>';
+      function close() { try { localStorage.setItem(KEY, String(Date.now())); } catch (e) {} if (box.parentNode) box.parentNode.removeChild(box); }
+      box.querySelector(".x").addEventListener("click", close);
+      box.querySelector("a").addEventListener("click", close);
+      document.body.appendChild(box);
+    }, 12000);
+  }
+
   document.addEventListener("DOMContentLoaded", function () {
     initCommon();
     initHome();
     initDetails();
     initContact();
+    initPromo();
   });
 })();
