@@ -301,10 +301,13 @@ def promo_box(prefix):
         esc(PRODUCT["name"]), PRODUCT["questions"], PRODUCT["pages"], esc(PRODUCT["price"]), product_url(prefix))
 
 
+HERO_CSS = '.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:28px;align-items:start}.hero-shop{background:#fff;color:var(--ink);border-radius:var(--radius);padding:18px 20px;box-shadow:0 12px 32px rgba(0,0,0,.25);border-top:5px solid var(--orange)}.hero-shop h2{font-size:1.15rem;margin:10px 0 4px;color:var(--blue-900)}.hero-shop p{color:var(--muted);font-size:.9rem;margin:0}.hero-shop .shop-badge{display:inline-block;background:#dcfce7;color:#166534;border-radius:999px;padding:3px 10px;font-size:.78rem;font-weight:700}.hero-shop .shop-price{font-size:2rem;font-weight:800;color:var(--blue-900);margin:10px 0}.hero-shop .shop-price small{font-size:.8rem;font-weight:500;color:var(--muted)}.hero-shop .btn{display:block;text-align:center}.hero-shop .shop-note{font-size:.78rem;margin-top:10px}@media(max-width:820px){.hero-grid{grid-template-columns:1fr}}'
+
+
 def hero_shop(prefix):
     if not PRODUCT:
         return ""
-    return ('<aside class="hero-shop" aria-label="Secure PDF shop"><span class="shop-badge">&#128274; Secure checkout</span>'
+    return ('<style>%s</style>' % HERO_CSS) + ('<aside class="hero-shop" aria-label="Secure PDF shop"><span class="shop-badge">&#128274; Secure checkout</span>'
             '<h2>%s</h2><p>%d questions &middot; %d pages &middot; tested answers</p>'
             '<div class="shop-price">&#8377;%s <small>one-time</small></div>'
             '<a class="btn btn-primary btn-lg" href="%s">See inside &amp; buy</a>'
