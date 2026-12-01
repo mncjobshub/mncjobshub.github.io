@@ -2,6 +2,63 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "emerson-financial-analyst-fpa-pune",
+      "company": "Emerson",
+      "role": "Financial Analyst (FP&A)",
+      "jobId": "26014349",
+      "tags": [
+        "Finance",
+        "Analyst",
+        "Experienced"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "Experienced hiring (not a fresher role)",
+      "eligibility": "MBA Finance, CMA or Chartered Accountant with 2 to 3 years of experience",
+      "experience": "2 to 3 years",
+      "location": "Pune",
+      "workMode": "Hybrid",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "FP&A",
+        "Financial Reporting",
+        "Oracle",
+        "Hyperion (HFM)",
+        "Power BI",
+        "US GAAP",
+        "MS Office"
+      ],
+      "website": "emerson.com",
+      "postedOn": "2026-11-25",
+      "applyLink": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014349/?utm_medium=career+site&utm_source=job+alert",
+      "summary": "Emerson is hiring a Financial Analyst (FP&A) in Pune (hybrid). MBA Finance, CMA or CA with 2 to 3 years of experience. Monthly reporting, P&L dashboards and balance sheet analysis.",
+      "description": [
+        "Emerson is hiring a Financial Analyst for its FP&A work in the COE Financial Services Group at Pune, Maharashtra (job ID 26014349). It is a full-time, hybrid role in the Finance function, posted on 25 November 2026. The company needs 2 to 3 years of experience, so this is not a fresher job.",
+        "You will support the monthly reporting process and make sure financial information reaches site, business unit and other internal stakeholders on time and with accuracy. You will review cost centres and write comments on major deviations, prepare the monthly backlog summary and reconciliations, publish monthly business unit P&L and regional profitability dashboards, and prepare and analyze balance sheet schedules. You will also support a new finance transformation project, AR commercial automation, statutory audits, centralized GL reports, site headcount review and ad-hoc analysis.",
+        "Emerson asks for an MBA in Finance, CMA or Chartered Accountant qualification, with a basic understanding of accounting principles and US GAAP. You should learn quickly in ERP, MS Office and Power BI or similar presentation tools, and know Oracle and Hyperion Financial Management. Good communication and analytical thinking are needed. You must also be flexible to work to Gulf and African site timelines, especially at month end. Emerson says it does not accept calls or agency applications, and it offers medical and insurance cover and a hybrid work policy."
+      ],
+      "responsibilities": [
+        "Support the monthly reporting process with timely and accurate financial information.",
+        "Review cost centres and comment on major deviations in the standard cost centre summary.",
+        "Prepare and publish the monthly backlog summary and reconciliations.",
+        "Prepare and publish monthly business unit P&L and regional profitability dashboards.",
+        "Prepare and analyze balance sheet schedules with supporting documents.",
+        "Support the finance transformation project and AR commercial automation, with data validation.",
+        "Support statutory audits and run centralized GL reports every month.",
+        "Review site headcount and handle ad-hoc analysis requests."
+      ],
+      "requirements": [
+        "MBA Finance, CMA or Chartered Accountant.",
+        "2 to 3 years of experience.",
+        "Analytical thinking and good teamwork.",
+        "Ability to learn quickly in ERP, MS Office and Power BI or similar tools.",
+        "System knowledge of Oracle and Hyperion Financial Management.",
+        "Basic understanding of accounting principles and US GAAP.",
+        "Flexible to work to Gulf and African site timelines, especially at month end.",
+        "Excellent written and verbal communication."
+      ],
+      "aboutCompany": "Emerson is a global leader in automation technology and software. It helps customers in industries such as life sciences, energy, power and renewables, chemicals and advanced factory automation to operate more sustainably and productively."
+    },
+    {
       "id": "caterpillar-material-availability-analyst-bengaluru",
       "company": "Caterpillar",
       "role": "Material Availability Analyst",
