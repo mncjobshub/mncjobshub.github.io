@@ -2,6 +2,61 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "cigna-it-service-associate-analyst-bengaluru",
+      "company": "Cigna",
+      "role": "IT Service Associate Analyst",
+      "jobId": "26014134",
+      "tags": [
+        "Cloud & Infrastructure",
+        "Experienced"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "Experienced hiring (not a fresher role)",
+      "eligibility": "Bachelor's degree in Computer Science with a minimum of 2 years of experience working with international clients",
+      "experience": "Minimum 2 years",
+      "location": "Bengaluru",
+      "workMode": "Work from office (night or rotational shifts)",
+      "salary": "Not disclosed (shift allowance is offered)",
+      "skills": [
+        "System Administration",
+        "Networking (LAN/WAN)",
+        "Patch Management",
+        "ServiceNow",
+        "Troubleshooting",
+        "Data Backup and Recovery"
+      ],
+      "website": "cigna.com",
+      "postedOn": "2026-11-19",
+      "applyLink": "https://cigna.phenompro.com/us/en/job/26014134/IT-Service-Associate-Analyst",
+      "summary": "Cigna is hiring an IT Service Associate Analyst (system administration) in Bengaluru. 2+ years with international clients, 24/7 shifts, work from office.",
+      "description": [
+        "Cigna Healthcare, part of The Cigna Group, is hiring an IT Service Associate Analyst (job ID 26014134) in Bengaluru. It is a full-time role in the Technology category, and it was posted on 19 November 2026. The company asks for at least 2 years of experience dealing with international clients, so this is not a fresher job.",
+        "The role works like a system administrator job. You will install and configure software and hardware, manage networks, servers and technology tools, set up accounts and workstations, monitor performance, fix issues and outages, and upgrade systems to new releases. You will also build skills so you can train staff on new technologies, and you must resolve ServiceNow tickets within the agreed service level (SLA). The aim is to keep the technology infrastructure running smoothly and efficiently.",
+        "Cigna asks for a bachelor's degree in computer science, proven system administrator experience, and experience with hardware, LAN and WAN networks and patch management. Knowledge of system security, data backup and recovery, and different operating systems is needed. Strong written and spoken communication is a must. The job runs in a 24/7 operation, so you must be flexible to work any shift including night shifts and be ready to work from the office. The posting also mentions a shift allowance and says the work location can change with business needs."
+      ],
+      "responsibilities": [
+        "Install and configure software and hardware.",
+        "Manage networks, servers and technology tools.",
+        "Set up accounts and workstations.",
+        "Monitor performance and maintain systems as required.",
+        "Troubleshoot issues and outages.",
+        "Upgrade systems with new releases and models.",
+        "Build expertise to train staff on new technologies.",
+        "Resolve ServiceNow tickets within the SLA."
+      ],
+      "requirements": [
+        "Bachelor's degree in computer science.",
+        "Minimum 2 years of experience dealing with international clients and with teams in English-speaking countries.",
+        "Proven experience as a system administrator.",
+        "Experience with hardware, networks (LAN, WAN) and patch management.",
+        "Knowledge of system security, data backup and recovery, and various operating systems.",
+        "Strong written and verbal communication skills (must have).",
+        "Flexible to work any shift in a 24/7 operation, including night shifts.",
+        "Willing to work from the office and, if needed, move to another location."
+      ],
+      "aboutCompany": "The Cigna Group's Cigna Healthcare division works to improve health through every stage of life by guiding customers through the health care system with the information they need to make good choices."
+    },
+    {
       "id": "phenom-data-analyst-ii-india",
       "company": "Phenom",
       "role": "Data Analyst II",
