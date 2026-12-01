@@ -2,6 +2,58 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "caterpillar-material-availability-analyst-bengaluru",
+      "company": "Caterpillar",
+      "role": "Material Availability Analyst",
+      "jobId": "R0000407015",
+      "tags": [
+        "Supply Chain",
+        "Analyst",
+        "Experienced"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "0 to 3 years of experience (check the official page)",
+      "eligibility": "Degree or equivalent experience desired; 0 to 3 years of experience",
+      "experience": "0 to 3 years",
+      "location": "Bengaluru",
+      "workMode": "Work from office (5 days a week, all shifts: US, UK, AP)",
+      "salary": "Not disclosed (variable bonus and day-one benefits offered)",
+      "skills": [
+        "Supply Chain",
+        "Inventory Management",
+        "Supplier Follow-up",
+        "Distribution Requirements Planning",
+        "Attention to Detail",
+        "Problem Solving"
+      ],
+      "website": "caterpillar.com",
+      "postedOn": "2026-11-25",
+      "applyLink": "https://careers.caterpillar.com/en/jobs/r0000407015/material-availability-analyst/",
+      "summary": "Caterpillar is hiring a Material Availability Analyst in Bengaluru. 0 to 3 years of experience, supply chain and logistics, onsite 5 days a week, all shifts. Apply by 1 December 2026.",
+      "description": [
+        "Caterpillar is hiring a Material Availability Analyst (requisition ID R0000407015) in Bengaluru, Karnataka. It is a full-time, regular role in the Supply Chain and Logistics career area, posted on 25 November 2026. The company lists 1 December 2026 as the apply-by date, so please apply as early as you can.",
+        "The job is about making sure the inventory for your assigned products is available on time. You will act as the focal point for suppliers, follow up on requirements to reduce past-due schedules, expedite orders and give promise dates for critical emergency orders. You will also review schedule releases, follow up so that shipments arrive on time, and work with global purchasing buyers and purchasing analysts on problem parts.",
+        "Caterpillar asks for a degree or equivalent experience and 0 to 3 years of experience. The skills it lists are accuracy and attention to detail, collaboration, problem solving, distribution requirements planning (DRP), logistics, manufacturing application systems, materials handling and supplier management. You must be willing to work in all shifts (US, UK and AP) and work onsite five days a week. Visa sponsorship is not available for this position.",
+        "The company offers a total rewards package with day-one benefits and a possible variable bonus. Other benefits include paid annual leave, flexi leave, and medical and insurance cover (prorated from the hire date). Apply with an English version of your CV and check the email you used for the application, including the spam folder."
+      ],
+      "responsibilities": [
+        "Act as the focal point for suppliers and follow up on requirements to minimize past-due schedules.",
+        "Expedite orders and provide promise dates for critical emergency orders.",
+        "Review and act on schedule releases and follow up for on-time shipments.",
+        "Work with global purchasing buyers and purchasing analysts on problem parts."
+      ],
+      "requirements": [
+        "Degree or equivalent experience desired.",
+        "0 to 3 years of experience.",
+        "Accuracy and attention to detail.",
+        "Collaboration and problem-solving skills.",
+        "Knowledge of distribution requirements planning (DRP), logistics and supplier management.",
+        "Willing to work in all shifts (US, UK, AP) and onsite five days a week.",
+        "English version of the CV is required to apply."
+      ],
+      "aboutCompany": "Caterpillar Inc. is the world's leading maker of construction and mining equipment, off-highway diesel and natural gas engines, industrial gas turbines and diesel-electric locomotives. It has been serving customers for nearly 100 years through a global dealer network."
+    },
+    {
       "id": "cigna-it-service-associate-analyst-bengaluru",
       "company": "Cigna",
       "role": "IT Service Associate Analyst",
