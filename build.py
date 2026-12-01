@@ -173,6 +173,117 @@ def cats_for(j):
     return [c for c in LIVE_CATS if j in c["jobs"]]
 
 
+# ------------------------------------------------------------------ company pages
+def slugify(text):
+    t = text.lower().replace("&", " and ")
+    return re.sub(r"[^a-z0-9]+", "-", t).strip("-")
+
+
+def build_companies():
+    """Group India jobs by company, in the order of jobs.json (newest company first)."""
+    groups, order = {}, []
+    for j in JOBS:
+        if str(j.get("country", "IN")).upper() != "IN":
+            continue
+        key = j["company"].strip().lower()
+        if key not in groups:
+            groups[key] = {"name": j["company"].strip(), "jobs": []}
+            order.append(key)
+        groups[key]["jobs"].append(j)
+    cat_slugs = {c["slug"] for c in CATS}
+    out = []
+    for k in order:
+        g = groups[k]
+        g["slug"] = slugify(g["name"]) + "-jobs"
+        if g["slug"] in cat_slugs or not slugify(g["name"]):
+            continue
+        out.append(g)
+    return out
+
+
+COMPANIES = build_companies()
+COMPANY_BY_NAME = {g["name"].lower(): g for g in COMPANIES}
+
+
+def company_of(j):
+    return COMPANY_BY_NAME.get(j["company"].strip().lower())
+
+
+def build_company_page(g):
+    prefix = ""
+    name = g["name"]
+    jobs = g["jobs"]
+    n = len(jobs)
+    fresh = [j for j in jobs if "Fresher" in j.get("tags", []) or "Internship" in j.get("tags", [])]
+    path = g["slug"] + ".html"
+    base_title = "%s Jobs in India for Freshers & Experienced" % name if fresh else "%s Jobs in India - Openings & Apply Links" % name
+    title = short_title(base_title)
+    if len(title) > 65:
+        title = short_title("%s Jobs in India - Apply Links" % name)
+    roles = []
+    for j in jobs:
+        if j["role"] not in roles:
+            roles.append(j["role"])
+    cities = []
+    for j in jobs:
+        for c in str(j.get("location", "")).split(","):
+            c = c.strip()
+            if c and c not in cities and len(c) < 40:
+                cities.append(c)
+    desc = "%s jobs in India: %d current opening%s including %s. Check eligibility, location and official apply links on %s." % (
+        name, n, "" if n == 1 else "s", ", ".join(roles[:2]), NAME)
+    desc = desc if len(desc) <= 158 else desc[:155].rstrip() + "..."
+    about = next((j["aboutCompany"] for j in jobs if j.get("aboutCompany")), "")
+    p1 = "%s currently has %d job opening%s listed on %s. Roles include %s." % (
+        name, n, "" if n == 1 else "s", NAME, ", ".join(roles[:6]))
+    if cities:
+        p1 += " Locations: %s." % ", ".join(cities[:8])
+    p2 = about
+    p3 = ("%d of these openings are open to freshers or interns; the others ask for work experience. " % len(fresh) if fresh
+          else "These openings ask for work experience. ") + "Every job page links to the official application page, and we never charge any fee."
+    intro = "".join("<p>%s</p>" % esc(p) for p in (p1, p2, p3) if p)
+    if fresh:
+        fa = "Yes. Current fresher or intern openings: %s. Check the batch and eligibility on each job page before applying." % "; ".join(
+            "%s (%s)" % (j["role"], str(j.get("location", "India"))) for j in fresh[:4])
+    else:
+        fa = "We do not list a fresher-specific %s opening right now. The roles above ask for experience. Join our Telegram channel to get new %s fresher openings as soon as they are posted." % (name, name)
+    faq_items = [
+        ("Is %s hiring freshers?" % name, fa),
+        ("Where are the %s jobs located?" % name, ("Current openings are in %s." % ", ".join(cities[:8])) if cities else "Locations are shown on each job page."),
+        ("How do I apply for %s jobs?" % name, "Open the job page, read the eligibility, and use the Apply button, which goes to the official application page. Never pay money to anyone for a job."),
+    ]
+    faq = "".join('<details class="faq"><summary>%s</summary><p>%s</p></details>' % (esc(q), esc(a)) for q, a in faq_items)
+    others = [o for o in COMPANIES if o is not g][:12]
+    chips = "".join('<a class="chip" href="%s.html">%s Jobs</a>' % (o["slug"], esc(o["name"])) for o in others)
+    cards = "".join(card(j, prefix) for j in jobs)
+    h1 = "%s Jobs in India" % name
+    crumbs_ld = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": BASE + "/"},
+        {"@type": "ListItem", "position": 2, "name": h1, "item": BASE + "/" + path}]}
+    hero = "%d open role%s%s. Official apply links, eligibility and location." % (
+        n, "" if n == 1 else "s", (", %d for freshers/interns" % len(fresh)) if fresh else "")
+    main = """  <main id="main">
+    <section class="page-hero"><div class="container"><h1>{h1}</h1><p>{hero}</p></div></section>
+    <div class="container section">
+      <div class="breadcrumb" style="margin-top:0"><a href="index.html">Home</a> &rsaquo; {h1}</div>
+      <div class="section-head"><h2>Latest {name} openings</h2><span class="count">{n} {word}</span></div>
+      <div class="jobs-grid">{cards}</div>
+      {ad}
+      <div class="panel prose" style="max-width:none">
+        {intro}
+        <h2>Frequently asked questions</h2>
+        {faq}
+        <h2>Jobs at other companies</h2>
+        <div class="filters">{chips}</div>
+      </div>
+    </div>
+  </main>
+""".format(h1=esc(h1), hero=esc(hero), name=esc(name), n=n, word="job found" if n == 1 else "jobs found",
+           cards=cards, ad=AD % "company middle", intro=intro, faq=faq, chips=chips)
+    page = head(prefix, title, desc, path, "website", ld(crumbs_ld)) + "<body>\n" + header(prefix) + main + footer(prefix)
+    write(P(path), page)
+
+
 # ------------------------------------------------------------------ guides
 def load_guides():
     guides = []
@@ -411,7 +522,8 @@ def resources_html():
 def build_job_page(j):
     prefix = "../"
     city = str(j.get("location", "India")).split(",")[0]
-    title = short_title("%s %s Job in %s" % (j["company"], j["role"], city))
+    fresher_word = " Fresher" if ("Fresher" in j.get("tags", []) and "fresher" not in j["role"].lower()) else ""
+    title = short_title("%s %s%s Job in %s" % (j["company"], j["role"], fresher_word, city))
     desc = j.get("summary") or "%s job at %s in %s. Check eligibility, salary and apply link." % (j["role"], j["company"], city)
     path = "jobs/%s.html" % j["id"]
     url = BASE + "/" + path
@@ -424,7 +536,9 @@ def build_job_page(j):
         t0 = (j.get("tags") or [None])[0]
         first = next((c for c in mine_cats if t0 and t0 in c.get("match", {}).get("tags", [])), mine_cats[0])
     crumb_mid = ('<a href="../%s.html">%s</a>' % (first["slug"], esc(first["h1"]))) if first else "Jobs"
-    breadcrumb = '<div class="breadcrumb"><a href="../index.html">Home</a> &rsaquo; %s &rsaquo; %s</div>' % (crumb_mid, esc(j["company"]))
+    comp = company_of(j)
+    comp_name = ('<a href="../%s.html">%s</a>' % (comp["slug"], esc(j["company"]))) if comp else esc(j["company"])
+    breadcrumb = '<div class="breadcrumb"><a href="../index.html">Home</a> &rsaquo; %s &rsaquo; %s</div>' % (crumb_mid, comp_name)
 
     rows = [("Company", j.get("company")), ("Role", j.get("role")), ("Batch / Eligibility", j.get("batch")),
             ("Location", j.get("location")), ("Work Mode", j.get("workMode")), ("Salary / CTC", j.get("salary")),
@@ -481,6 +595,9 @@ def build_job_page(j):
     rel = related_jobs(j)
     related = ('<section class="related"><div class="section-head"><h2>More jobs you may like</h2></div><div class="jobs-grid">%s</div></section>' %
                "".join(card(r, prefix) for r in rel)) if rel else ""
+    if comp:
+        related += ('<p style="margin:14px 0 0"><a href="../%s.html">See all %d %s job%s in India &rarr;</a></p>' % (
+            comp["slug"], len(comp["jobs"]), esc(j["company"]), "" if len(comp["jobs"]) == 1 else "s"))
 
     crumbs_ld = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": BASE + "/"},
@@ -619,6 +736,9 @@ def update_root_pages():
             cat_links = "".join('<a class="chip" href="%s.html">%s <span class="muted">(%d)</span></a>' % (
                 c["slug"], esc(c["h1"]), len(c["jobs"])) for c in LIVE_CATS)
             s = replace_block(s, "CATS", cat_links)
+            comp_links = "".join('<a class="chip" href="%s.html">%s Jobs <span class="muted">(%d)</span></a>' % (
+                g["slug"], esc(g["name"]), len(g["jobs"])) for g in COMPANIES)
+            s = replace_block(s, "COMPANIES", comp_links)
             g_links = "".join('<article class="feature"><h3><a href="guides/%s.html">%s</a></h3><p>%s</p></article>' % (
                 g["slug"], esc(g["title"]), esc(g["description"])) for g in GUIDES[:3])
             s = replace_block(s, "GUIDES", g_links)
@@ -631,6 +751,7 @@ def build_sitemap():
     rows = [("/", today, "daily", "1.0"), ("/about.html", None, None, "0.5"), ("/contact.html", None, None, "0.5"),
             ("/privacy-policy.html", None, None, "0.3"), ("/guides/index.html", today, "weekly", "0.7")]
     rows += [("/%s.html" % c["slug"], today, "daily", "0.8") for c in LIVE_CATS]
+    rows += [("/%s.html" % g["slug"], today, "daily", "0.8") for g in COMPANIES]
     rows += [("/guides/%s.html" % g["slug"], g.get("date"), "monthly", "0.6") for g in GUIDES]
     rows += [("/jobs/%s.html" % j["id"], j.get("postedOn"), None, "0.7") for j in JOBS]
     out = ['<?xml version="1.0" encoding="UTF-8"?>',
@@ -658,6 +779,10 @@ def clean():
     for c in CATS:
         f = P(c["slug"] + ".html")
         if not c["jobs"] and os.path.exists(f):
+            os.remove(f)
+    live = {c["slug"] + ".html" for c in CATS} | {g["slug"] + ".html" for g in COMPANIES}
+    for f in glob.glob(P("*-jobs.html")):
+        if os.path.basename(f) not in live:
             os.remove(f)
     keep_g = {g["slug"] + ".html" for g in GUIDES} | {"index.html"}
     for f in glob.glob(P("guides", "*.html")):
@@ -708,11 +833,13 @@ def main():
         build_job_page(j)
     for c in LIVE_CATS:
         build_category_page(c)
+    for g in COMPANIES:
+        build_company_page(g)
     build_guides()
     update_root_pages()
     n = build_sitemap()
     inject_analytics()
-    print("Built %d job pages, %d category pages, %d guides, sitemap with %d URLs." % (len(JOBS), len(LIVE_CATS), len(GUIDES), n))
+    print("Built %d job pages, %d category pages, %d company pages, %d guides, sitemap with %d URLs." % (len(JOBS), len(LIVE_CATS), len(COMPANIES), len(GUIDES), n))
     print("Category pages skipped (no matching jobs): %s" % ", ".join(c["slug"] for c in CATS if not c["jobs"]))
 
 
