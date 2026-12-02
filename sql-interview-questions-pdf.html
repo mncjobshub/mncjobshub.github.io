@@ -78,7 +78,7 @@
 FROM employees
 WHERE department_id IS NULL;</code></pre><p><strong>Why it works.</strong> NULL cannot be tested with = ; you must use IS NULL.</p></details><details class="faq"><summary>Free sample 2: List employees whose first name starts and ends with the same letter, ignoring case.</summary><p><span class="tag">Filtering &amp; Data Cleaning</span> <span class="tag">Beginner</span></p><pre><code>SELECT id, name
 FROM employees
-WHERE LOWER(SUBSTRING(name, 1, 1)) = LOWER(SUBSTRING(name, LENGTH(name), 1));</code></pre><p><strong>Why it works.</strong> Compare the first and last character after lower-casing both so that case differences do not matter. SUBSTRING with LENGTH works on every major database.</p></details><details class="faq"><summary>Free sample 3: Using a self-join on employees, list the employees whose salary is strictly higher than their manager&#x27;s salary, showing both salaries.</summary><p><span class="tag">Joins</span> <span class="tag">Beginner</span></p><pre><code>SELECT emp.name AS employee,
+WHERE LOWER(SUBSTRING(name, 1, 1)) = LOWER(SUBSTRING(name, LENGTH(name), 1));</code></pre><p><strong>Why it works.</strong> Compare the first and last character after lower-casing both so that case differences do not matter. This is written for PostgreSQL and MySQL; in SQL Server use LEN instead of LENGTH.</p></details><details class="faq"><summary>Free sample 3: Using a self-join on employees, list the employees whose salary is strictly higher than their manager&#x27;s salary, showing both salaries.</summary><p><span class="tag">Joins</span> <span class="tag">Beginner</span></p><pre><code>SELECT emp.name AS employee,
        emp.salary AS employee_salary,
        mgr.name AS manager,
        mgr.salary AS manager_salary
@@ -113,7 +113,7 @@ WHERE salary IS NOT NULL
 ORDER BY salary_rank, name;</code></pre><p><strong>Why it works.</strong> RANK gives ties the same number and leaves a gap afterwards; DENSE_RANK would not leave gaps and ROW_NUMBER would break ties arbitrarily. Know which one the question wants.</p></details><details class="faq"><summary>Free sample 10: Return all employees from the employees table who were hired within the last 6 months.</summary><p><span class="tag">Dates &amp; Time</span> <span class="tag">Beginner</span></p><pre><code>SELECT id, name, hire_date
 FROM employees
 WHERE hire_date &gt;= CURRENT_DATE - INTERVAL &#x27;6 months&#x27;
-ORDER BY hire_date DESC;</code></pre><p><strong>Why it works.</strong> Compare hire_date to today&#x27;s date minus an interval, which keeps the filter index-friendly because the column is not wrapped in a function.</p></details>
+ORDER BY hire_date DESC;</code></pre><p><strong>Why it works.</strong> Compare hire_date to today&#x27;s date minus an interval, which keeps the filter index-friendly because the column is not wrapped in a function. This is PostgreSQL syntax; MySQL uses DATE_SUB(CURDATE(), INTERVAL 6 MONTH) and SQL Server uses DATEADD(month, -6, GETDATE()).</p></details>
             <h2>Who is this for?</h2>
             <p>Freshers and job seekers preparing for data analyst, business analyst and data engineer interviews, and anyone who wants to practise SQL with real interview-style questions. The PDF is a study aid and does not guarantee any interview call or job.</p>
             <h2>Frequently asked questions</h2>
