@@ -333,7 +333,7 @@ def build_product_page():
         for i, s_ in enumerate(SAMPLES, 1))
     faq_items = [
         ("How do I get the PDF after paying?", "Payment is handled by Instamojo. After a successful payment you can download the PDF right away from the confirmation page."),
-        ("Which SQL database do the answers use?", "The answers use standard PostgreSQL-style SQL, and most also run on MySQL 8, SQL Server and Oracle. A Tip box shows where the syntax differs."),
+        ("Which SQL database do the answers use?", "The answers are written in PostgreSQL-style SQL. Many of them also work on MySQL 8, SQL Server and Oracle, but some functions (dates and strings, for example) need small changes on other databases."),
         ("Were the answers tested?", "Yes. Every answer was run on a sample database and the results were checked. The book lists the sample tables so you can practise on your own system."),
         ("Is this for freshers?", "Yes. The book goes from beginner to advanced, so it suits freshers as well as people preparing for experienced roles."),
         ("Can I get a refund?", "Please read the Refund and Terms page. In short, a refund is given only if the file cannot be downloaded or is damaged."),
