@@ -2,6 +2,62 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "advanced-energy-senior-data-analyst-pune",
+      "company": "Advanced Energy",
+      "role": "Senior Data Analyst",
+      "jobId": "1410412800",
+      "tags": [
+        "Data Analyst",
+        "Experienced"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "Experienced hiring (not a fresher role)",
+      "eligibility": "5 to 7 years of SAP Data and Analytics experience, including SAP S/4HANA and SAP Analytics Cloud",
+      "experience": "5 to 7 years",
+      "location": "Pune",
+      "workMode": "Work from office (standard office environment)",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "SAP S/4HANA",
+        "SAP BW/eBW",
+        "SAP CDS Views",
+        "SAP Analytics Cloud",
+        "Data Mapping",
+        "Databricks",
+        "SQL",
+        "Power BI"
+      ],
+      "website": "advancedenergy.com",
+      "postedOn": "2026-12-02",
+      "applyLink": "https://jobs.advanced-energy.com/job/Pune-Senior-Data-Analyst-MH-411005/1410412800/?feedId=351600",
+      "summary": "Advanced Energy is hiring a Senior Data Analyst in Pune. 5 to 7 years of SAP data and analytics experience (S/4HANA, BW, CDS views, SAC). Not a fresher role.",
+      "description": [
+        "Advanced Energy Industries (NASDAQ: AEIS) is hiring a Senior Data Analyst at its Pune office in India (job ID 1410412800). The company supplies precision power and control technology to semiconductor and industrial customers. The role needs 5 to 7 years of SAP data and analytics experience, so it is not a fresher job.",
+        "The job focuses on SAP data modeling, data analysis, reporting requirements, data mapping and CDS view development across business functions. You will design and support standard and custom CDS views, support SAP BW/eBW, S/4HANA Embedded Analytics, SAP Analytics Cloud (SAC) and Group Reporting, and lead requirements and data discovery workshops. You will work with data architects, data engineers and BI developers, and you will own data quality checks, validation, reconciliation and documentation of data lineage and business rules.",
+        "The company asks for strong knowledge of SAP business processes, SAP core tables and relationships, hands-on SAP BW/eBW and CDS view experience, and source-to-target data mapping. Experience in at least one end-to-end SAP implementation or major transformation, preferably S/4HANA, is needed. Knowledge of Databricks, SQL, Delta Lake, Azure data services and Power BI is also listed. The role may need work with global teams outside standard hours, some weekend or overtime work, and domestic and international travel."
+      ],
+      "responsibilities": [
+        "Design, analyze and support standard and custom CDS views for analytics and reporting.",
+        "Support SAP BW/eBW, S/4HANA Embedded Analytics, SAP Analytics Cloud and Group Reporting.",
+        "Lead requirements gathering, data discovery and technical workshops.",
+        "Work with data architects, data engineers and BI developers to turn business needs into technical solutions.",
+        "Build and maintain source-to-target data mappings.",
+        "Perform data profiling, validation, reconciliation and root-cause analysis.",
+        "Document data lineage, business rules, data definitions and technical mappings."
+      ],
+      "requirements": [
+        "5 to 7 years of SAP data and analytics experience, including S/4HANA and SAP Analytics Cloud.",
+        "Strong SAP business process knowledge and knowledge of SAP core tables and relationships.",
+        "Hands-on SAP BW/eBW and SAP CDS view experience.",
+        "Working knowledge of SAP Group Reporting.",
+        "Strong source-to-target data mapping experience.",
+        "Experience in at least one end-to-end SAP implementation or major transformation, preferably S/4HANA.",
+        "Knowledge of Databricks, SQL, Delta Lake, Azure data services and Power BI.",
+        "Willing to work outside standard hours with global teams and to travel when needed."
+      ],
+      "aboutCompany": "Advanced Energy Industries, Inc. (NASDAQ: AEIS) provides precision power and control technologies for semiconductor and industrial manufacturing customers worldwide."
+    },
+    {
       "id": "pg-data-engineer-databricks-hyderabad",
       "company": "P&G",
       "role": "Data Engineer (Databricks)",
