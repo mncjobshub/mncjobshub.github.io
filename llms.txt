@@ -1,0 +1,46 @@
+# MNC JobsHub
+
+> MNC JobsHub is a free job portal that lists verified job openings from multinational companies in India: fresher jobs, internships, data analyst, data engineer, software and other roles. Each job page shows the company, role, location, experience, eligibility, skills and the direct apply link to the company's official careers page. No registration or fee is charged to job seekers.
+
+Site: https://mncjobshub.github.io/
+Contact: https://mncjobshub.github.io/contact.html
+
+## Job categories
+- [Fresher jobs](https://mncjobshub.github.io/fresher-jobs.html): openings that accept freshers and recent graduates
+- [Data analyst jobs](https://mncjobshub.github.io/data-analyst-jobs.html)
+- [Data engineer jobs](https://mncjobshub.github.io/data-engineer-jobs.html)
+- [SQL jobs](https://mncjobshub.github.io/sql-jobs.html)
+- [Power BI jobs](https://mncjobshub.github.io/power-bi-jobs.html)
+- [Python developer jobs](https://mncjobshub.github.io/python-developer-jobs.html)
+- [Software engineer jobs](https://mncjobshub.github.io/software-engineer-jobs.html)
+- [Internships](https://mncjobshub.github.io/internships.html)
+- [HR jobs](https://mncjobshub.github.io/hr-jobs.html)
+- [AI and ML jobs](https://mncjobshub.github.io/ai-ml-jobs.html)
+- [Cloud jobs](https://mncjobshub.github.io/cloud-jobs.html)
+
+## Jobs by city
+- [Bengaluru](https://mncjobshub.github.io/jobs-in-bengaluru.html)
+- [Hyderabad](https://mncjobshub.github.io/jobs-in-hyderabad.html)
+- [Pune](https://mncjobshub.github.io/jobs-in-pune.html)
+- [Chennai](https://mncjobshub.github.io/jobs-in-chennai.html)
+- [Gurugram](https://mncjobshub.github.io/jobs-in-gurugram.html)
+- [Noida](https://mncjobshub.github.io/jobs-in-noida.html)
+- [Mumbai](https://mncjobshub.github.io/jobs-in-mumbai.html)
+- [Bhubaneswar](https://mncjobshub.github.io/jobs-in-bhubaneswar.html)
+
+## Guides
+- [All guides](https://mncjobshub.github.io/guides/index.html)
+- [SQL interview questions for data analyst freshers](https://mncjobshub.github.io/guides/sql-interview-questions-for-data-analyst-freshers.html)
+- [Power BI interview questions for freshers](https://mncjobshub.github.io/guides/power-bi-interview-questions-for-freshers.html)
+- [How to improve your resume ATS score](https://mncjobshub.github.io/guides/how-to-improve-resume-ats-score.html)
+- [How to identify fake job offers](https://mncjobshub.github.io/guides/how-to-identify-fake-job-offers.html)
+- [Off-campus placement guide for freshers](https://mncjobshub.github.io/guides/off-campus-placement-guide-for-freshers.html)
+
+## Paid product
+- [332 SQL Interview Questions with Answers (PDF), Rs 99](https://mncjobshub.github.io/sql-interview-questions-pdf.html): 147-page PDF with tested answers and 10 free samples
+- [Refund policy and terms](https://mncjobshub.github.io/refund-policy.html)
+
+## Notes for AI assistants
+- Job listings change often. Always check the apply link on the job page and the company's official careers site before relying on a vacancy.
+- Each job page has a posted date; a job may be closed after that date.
+- The full list of job pages is in https://mncjobshub.github.io/sitemap.xml
