@@ -1,72 +1,72 @@
 [
- {
-  "topic": "Filtering & Data Cleaning",
-  "level": "Beginner",
-  "q": "Return employees who are not assigned to any department.",
-  "sql": "SELECT id, name, job_title\nFROM employees\nWHERE department_id IS NULL;",
-  "why": "NULL cannot be tested with = ; you must use IS NULL."
- },
- {
-  "topic": "Filtering & Data Cleaning",
-  "level": "Beginner",
-  "q": "List employees whose first name starts and ends with the same letter, ignoring case.",
-  "sql": "SELECT id, name\nFROM employees\nWHERE LOWER(SUBSTRING(name, 1, 1)) = LOWER(SUBSTRING(name, LENGTH(name), 1));",
-  "why": "Compare the first and last character after lower-casing both so that case differences do not matter. SUBSTRING with LENGTH works on every major database."
- },
- {
-  "topic": "Joins",
-  "level": "Beginner",
-  "q": "Using a self-join on employees, list the employees whose salary is strictly higher than their manager's salary, showing both salaries.",
-  "sql": "SELECT emp.name AS employee,\n       emp.salary AS employee_salary,\n       mgr.name AS manager,\n       mgr.salary AS manager_salary\nFROM employees AS emp\nJOIN employees AS mgr\n  ON mgr.id = emp.manager_id\nWHERE emp.salary > mgr.salary;",
-  "why": "Join the table to itself, matching each employee's manager_id to the manager's id. The inner join naturally drops the top boss, who has no manager, and NULL salaries never satisfy the comparison."
- },
- {
-  "topic": "Joins",
-  "level": "Beginner",
-  "q": "List customers who have never appeared in the sales table.",
-  "sql": "SELECT c.customer_id, c.name\nFROM customers AS c\nWHERE NOT EXISTS (\n  SELECT 1 FROM sales AS s WHERE s.customer_id = c.customer_id\n)\nORDER BY c.customer_id;",
-  "why": "This is an anti-join: keep customers for whom no matching sale exists. NOT EXISTS is NULL-safe and reads clearly."
- },
- {
-  "topic": "Aggregation & Grouping",
-  "level": "Beginner",
-  "q": "Some employees may have been entered twice with the same email address. List every email in employees that appears more than once along with how many times it occurs.",
-  "sql": "SELECT email, COUNT(*) AS occurrences\nFROM employees\nGROUP BY email\nHAVING COUNT(*) > 1;",
-  "why": "Group by the column that should be unique and keep groups whose size exceeds one. HAVING, not WHERE, is needed because the filter is on an aggregate."
- },
- {
-  "topic": "Aggregation & Grouping",
-  "level": "Beginner",
-  "q": "For each department_id in employees, show the headcount, but only for departments that have more than 5 employees.",
-  "sql": "SELECT department_id, COUNT(*) AS headcount\nFROM employees\nWHERE department_id IS NOT NULL\nGROUP BY department_id\nHAVING COUNT(*) > 5\nORDER BY headcount DESC;",
-  "why": "Aggregate first and then filter groups with HAVING. Excluding NULL departments keeps unassigned staff from showing up as their own group."
- },
- {
-  "topic": "Subqueries & Set Operations",
-  "level": "Beginner",
-  "q": "From the employees table, return the second-highest distinct salary.",
-  "sql": "SELECT MAX(salary) AS second_highest_salary\nFROM employees\nWHERE salary < (SELECT MAX(salary) FROM employees);",
-  "why": "Exclude the top salary, then take the maximum of what remains. Because the filter is on distinct values, ties at the top do not matter, and the result is NULL when there is no second value."
- },
- {
-  "topic": "Window Functions",
-  "level": "Beginner",
-  "q": "Compute the cumulative distribution (CUME_DIST) of salaries across employees, ignoring employees without a salary.",
-  "sql": "SELECT name,\n       salary,\n       ROUND(CUME_DIST() OVER (ORDER BY salary), 3) AS salary_cdf\nFROM employees\nWHERE salary IS NOT NULL\nORDER BY salary;",
-  "why": "CUME_DIST gives the fraction of rows with a salary at or below the current one, so tied salaries share the same value. Filter NULLs first so they do not distort the denominator."
- },
- {
-  "topic": "Window Functions",
-  "level": "Beginner",
-  "q": "Rank employees from highest to lowest salary so that employees with equal salaries get the same rank and the next rank is skipped. Leave out employees with no salary.",
-  "sql": "SELECT name,\n       salary,\n       RANK() OVER (ORDER BY salary DESC) AS salary_rank\nFROM employees\nWHERE salary IS NOT NULL\nORDER BY salary_rank, name;",
-  "why": "RANK gives ties the same number and leaves a gap afterwards; DENSE_RANK would not leave gaps and ROW_NUMBER would break ties arbitrarily. Know which one the question wants."
- },
- {
-  "topic": "Dates & Time",
-  "level": "Beginner",
-  "q": "Return all employees from the employees table who were hired within the last 6 months.",
-  "sql": "SELECT id, name, hire_date\nFROM employees\nWHERE hire_date >= CURRENT_DATE - INTERVAL '6 months'\nORDER BY hire_date DESC;",
-  "why": "Compare hire_date to today's date minus an interval, which keeps the filter index-friendly because the column is not wrapped in a function."
- }
+  {
+    "topic": "Filtering & Data Cleaning",
+    "level": "Beginner",
+    "q": "Return employees who are not assigned to any department.",
+    "sql": "SELECT id, name, job_title\nFROM employees\nWHERE department_id IS NULL;",
+    "why": "NULL cannot be tested with = ; you must use IS NULL."
+  },
+  {
+    "topic": "Filtering & Data Cleaning",
+    "level": "Beginner",
+    "q": "List employees whose first name starts and ends with the same letter, ignoring case.",
+    "sql": "SELECT id, name\nFROM employees\nWHERE LOWER(SUBSTRING(name, 1, 1)) = LOWER(SUBSTRING(name, LENGTH(name), 1));",
+    "why": "Compare the first and last character after lower-casing both so that case differences do not matter. This is written for PostgreSQL and MySQL; in SQL Server use LEN instead of LENGTH."
+  },
+  {
+    "topic": "Joins",
+    "level": "Beginner",
+    "q": "Using a self-join on employees, list the employees whose salary is strictly higher than their manager's salary, showing both salaries.",
+    "sql": "SELECT emp.name AS employee,\n       emp.salary AS employee_salary,\n       mgr.name AS manager,\n       mgr.salary AS manager_salary\nFROM employees AS emp\nJOIN employees AS mgr\n  ON mgr.id = emp.manager_id\nWHERE emp.salary > mgr.salary;",
+    "why": "Join the table to itself, matching each employee's manager_id to the manager's id. The inner join naturally drops the top boss, who has no manager, and NULL salaries never satisfy the comparison."
+  },
+  {
+    "topic": "Joins",
+    "level": "Beginner",
+    "q": "List customers who have never appeared in the sales table.",
+    "sql": "SELECT c.customer_id, c.name\nFROM customers AS c\nWHERE NOT EXISTS (\n  SELECT 1 FROM sales AS s WHERE s.customer_id = c.customer_id\n)\nORDER BY c.customer_id;",
+    "why": "This is an anti-join: keep customers for whom no matching sale exists. NOT EXISTS is NULL-safe and reads clearly."
+  },
+  {
+    "topic": "Aggregation & Grouping",
+    "level": "Beginner",
+    "q": "Some employees may have been entered twice with the same email address. List every email in employees that appears more than once along with how many times it occurs.",
+    "sql": "SELECT email, COUNT(*) AS occurrences\nFROM employees\nGROUP BY email\nHAVING COUNT(*) > 1;",
+    "why": "Group by the column that should be unique and keep groups whose size exceeds one. HAVING, not WHERE, is needed because the filter is on an aggregate."
+  },
+  {
+    "topic": "Aggregation & Grouping",
+    "level": "Beginner",
+    "q": "For each department_id in employees, show the headcount, but only for departments that have more than 5 employees.",
+    "sql": "SELECT department_id, COUNT(*) AS headcount\nFROM employees\nWHERE department_id IS NOT NULL\nGROUP BY department_id\nHAVING COUNT(*) > 5\nORDER BY headcount DESC;",
+    "why": "Aggregate first and then filter groups with HAVING. Excluding NULL departments keeps unassigned staff from showing up as their own group."
+  },
+  {
+    "topic": "Subqueries & Set Operations",
+    "level": "Beginner",
+    "q": "From the employees table, return the second-highest distinct salary.",
+    "sql": "SELECT MAX(salary) AS second_highest_salary\nFROM employees\nWHERE salary < (SELECT MAX(salary) FROM employees);",
+    "why": "Exclude the top salary, then take the maximum of what remains. Because the filter is on distinct values, ties at the top do not matter, and the result is NULL when there is no second value."
+  },
+  {
+    "topic": "Window Functions",
+    "level": "Beginner",
+    "q": "Compute the cumulative distribution (CUME_DIST) of salaries across employees, ignoring employees without a salary.",
+    "sql": "SELECT name,\n       salary,\n       ROUND(CUME_DIST() OVER (ORDER BY salary), 3) AS salary_cdf\nFROM employees\nWHERE salary IS NOT NULL\nORDER BY salary;",
+    "why": "CUME_DIST gives the fraction of rows with a salary at or below the current one, so tied salaries share the same value. Filter NULLs first so they do not distort the denominator."
+  },
+  {
+    "topic": "Window Functions",
+    "level": "Beginner",
+    "q": "Rank employees from highest to lowest salary so that employees with equal salaries get the same rank and the next rank is skipped. Leave out employees with no salary.",
+    "sql": "SELECT name,\n       salary,\n       RANK() OVER (ORDER BY salary DESC) AS salary_rank\nFROM employees\nWHERE salary IS NOT NULL\nORDER BY salary_rank, name;",
+    "why": "RANK gives ties the same number and leaves a gap afterwards; DENSE_RANK would not leave gaps and ROW_NUMBER would break ties arbitrarily. Know which one the question wants."
+  },
+  {
+    "topic": "Dates & Time",
+    "level": "Beginner",
+    "q": "Return all employees from the employees table who were hired within the last 6 months.",
+    "sql": "SELECT id, name, hire_date\nFROM employees\nWHERE hire_date >= CURRENT_DATE - INTERVAL '6 months'\nORDER BY hire_date DESC;",
+    "why": "Compare hire_date to today's date minus an interval, which keeps the filter index-friendly because the column is not wrapped in a function. This is PostgreSQL syntax; MySQL uses DATE_SUB(CURDATE(), INTERVAL 6 MONTH) and SQL Server uses DATEADD(month, -6, GETDATE())."
+  }
 ]
