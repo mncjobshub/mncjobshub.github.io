@@ -2,6 +2,63 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "capgemini-data-analyst-bengaluru",
+      "company": "Capgemini",
+      "role": "Data Analyst",
+      "jobId": "581564",
+      "tags": [
+        "Data Analyst",
+        "Data Engineer",
+        "Experienced"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "Experienced hiring (not a fresher role)",
+      "eligibility": "Experienced professionals with strong SQL, Python, PySpark, ETL and cloud (Azure, AWS or GCP) skills",
+      "experience": "Experienced professional (years not stated)",
+      "location": "Bengaluru",
+      "workMode": "Not specified (check the official page)",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "SQL",
+        "Python",
+        "PySpark",
+        "ETL",
+        "Azure Data Factory",
+        "Databricks",
+        "CI/CD",
+        "Machine Learning"
+      ],
+      "website": "capgemini.com",
+      "postedOn": "2026-12-01",
+      "applyLink": "https://careers.capgemini.com/job/Bangalore-Data-Analyst/1462118533/",
+      "summary": "Capgemini is hiring a Data Analyst in Bengaluru. Experienced role with SQL, Python, PySpark, ETL and Azure, AWS or GCP. Not a fresher role.",
+      "description": [
+        "Capgemini is hiring a Data Analyst in Bengaluru (reference code 581564). It is a permanent role in the Software Engineering community for experienced professionals, posted on 1 December 2026. The number of years of experience is not stated, but it is not a fresher job.",
+        "You will design scalable data solutions, build data pipelines, run advanced analytics and support cloud-based data platforms. The work includes writing and tuning complex SQL queries and stored procedures, building ETL/ELT pipelines for structured and unstructured data, and using Python and PySpark for data transformation. You will also do data validation, profiling and reconciliation, work on data science use cases such as predictive analytics and machine learning, and monitor pipelines and fix production issues.",
+        "Capgemini lists SQL, Python, PySpark, data analysis, data science, ETL, Azure services, CI/CD and cloud platforms (AWS, Azure or GCP). You will use tools such as Azure Data Factory, Databricks, Synapse Analytics, Glue and Dataflow, and automate deployments with Azure DevOps, GitHub Actions or Jenkins. You will gather requirements from business stakeholders and follow security and data governance standards. The company offers wellness benefits such as health checks, telemedicine and insurance with top-ups, plus different career paths inside the group."
+      ],
+      "responsibilities": [
+        "Design, develop and optimize complex SQL queries, stored procedures and database solutions.",
+        "Build and maintain scalable ETL/ELT pipelines for structured and unstructured data.",
+        "Develop data transformation solutions using Python and PySpark.",
+        "Perform data analysis, validation, profiling and reconciliation to keep data quality high.",
+        "Work on data science use cases such as predictive analytics and machine learning models.",
+        "Build cloud-native data solutions on Azure, AWS or GCP, using tools such as Data Factory, Databricks, Synapse and Glue.",
+        "Automate deployments with CI/CD tools such as Azure DevOps, GitHub Actions or Jenkins.",
+        "Gather requirements from stakeholders, monitor pipelines and troubleshoot production issues."
+      ],
+      "requirements": [
+        "Strong SQL skills, including stored procedures.",
+        "Python and PySpark for data processing.",
+        "Experience with ETL/ELT pipelines and data analysis.",
+        "Hands-on experience with a cloud platform (Azure, AWS or GCP).",
+        "Knowledge of CI/CD pipelines.",
+        "Understanding of data science and machine learning use cases.",
+        "Awareness of security, governance and data management standards."
+      ],
+      "aboutCompany": "Capgemini is a global business and technology transformation partner with about 420,000 team members in more than 50 countries. It offers services across strategy, technology, design, engineering and business operations."
+    },
+    {
       "id": "advanced-energy-senior-data-analyst-pune",
       "company": "Advanced Energy",
       "role": "Senior Data Analyst",
