@@ -2,6 +2,61 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "pg-data-engineer-databricks-hyderabad",
+      "company": "P&G",
+      "role": "Data Engineer (Databricks)",
+      "jobId": "R000162190",
+      "tags": [
+        "Data Engineer",
+        "Experienced"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "Experienced hiring (not a fresher role)",
+      "eligibility": "Experienced professionals with strong Python, PySpark, SQL, Azure and Databricks skills",
+      "experience": "Experienced professional (years not stated)",
+      "location": "Hyderabad",
+      "workMode": "Hybrid (work from home 2 days a week, as per the company's hybrid policy)",
+      "salary": "14,700 - 22,100 per month (as shown on the careers page; currency not stated)",
+      "skills": [
+        "Databricks",
+        "PySpark",
+        "Python",
+        "SQL",
+        "Azure Data Factory",
+        "Azure Data Lake",
+        "Data Modeling",
+        "CI/CD"
+      ],
+      "website": "pg.com",
+      "postedOn": "2026-12-02",
+      "applyLink": "https://tinyurl.com/3hshyjxw",
+      "summary": "P&G is hiring a Data Engineer (Databricks) in Hyderabad. Experienced role with Python, PySpark, SQL, Azure and data modeling. Hybrid work.",
+      "description": [
+        "Procter & Gamble (P&G) is hiring a Data Engineer (Databricks) at its Hyderabad office (job ID R000162190). It is a full-time role in the Information Technology category for experienced professionals, so it is not a fresher job.",
+        "The Trade Promotion & Analytics (TP&A) team is building one unified data foundation from many enterprise data sources. You will design and build automated data pipelines and ETL/ELT processes on Azure and Databricks, write production-ready Python and PySpark code, tune complex SQL queries and keep data quality high. You will also help design a harmonized relational and analytical data model, work with data analysts and business stakeholders, and act as the technical contact who reviews code and pull requests from external vendor developers.",
+        "P&G asks for expert-level SQL, data modeling and data warehousing knowledge (star and snowflake schemas), advanced Python and hands-on PySpark, and practical experience with the Azure data stack (Data Lake Storage, Data Factory, Synapse) and Databricks. Code review experience, clear communication and a strong problem-solving mindset are also needed. The company lists a health care plan, P&G stock, saving plans, training and certification paths, and regular salary reviews.",
+        "Please note: the description on the careers page was copied from a Warsaw posting. It mentions Warsaw and a Polish employment contract, but the job location on the page is Hyderabad. Please confirm the location and terms on the official page before applying."
+      ],
+      "responsibilities": [
+        "Design, build, test and deploy automated data pipelines and ETL/ELT processes on Azure and Databricks.",
+        "Write clean, production-ready Python and PySpark code for transformations and aggregations.",
+        "Develop and tune complex SQL queries for good performance.",
+        "Ensure data quality, consistency and reliability across production data flows.",
+        "Help design a harmonized relational and analytical data model.",
+        "Work with data analysts and business stakeholders to turn needs into scalable data structures.",
+        "Review code and pull requests from external vendor engineers and promote CI/CD best practices."
+      ],
+      "requirements": [
+        "Expert-level SQL, including performance tuning.",
+        "Relational data modeling and data warehousing knowledge (star and snowflake schemas).",
+        "Advanced Python (Pandas) and hands-on PySpark experience.",
+        "Practical experience with Azure Data Lake Storage, Data Factory, Synapse and Databricks.",
+        "Experience in code reviews and technical guidance for junior or vendor developers.",
+        "Strong analytical, problem-solving and communication skills."
+      ],
+      "aboutCompany": "Procter & Gamble (P&G) is the world's largest consumer goods company and the home of many well-known household brands."
+    },
+    {
       "id": "emerson-financial-analyst-fpa-pune",
       "company": "Emerson",
       "role": "Financial Analyst (FP&A)",
