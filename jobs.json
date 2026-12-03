@@ -2,6 +2,60 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "capgemini-dem-data-analyst-nexthink-bengaluru-mumbai",
+      "company": "Capgemini",
+      "role": "Digital Experience Monitoring (DEM) Data Analyst - Nexthink",
+      "jobId": "602458",
+      "tags": [
+        "Data Analyst",
+        "Data Engineer",
+        "Experienced"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "Experienced hiring (not a fresher role)",
+      "eligibility": "5 to 8 years in data analytics, data engineering or digital experience monitoring, with 3+ years of hands-on Nexthink",
+      "experience": "5 to 8 years",
+      "location": "Bengaluru, Mumbai",
+      "workMode": "Not specified (check the official page)",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "Nexthink",
+        "Digital Employee Experience (DEX)",
+        "SQL",
+        "ETL",
+        "Data Governance",
+        "Power BI",
+        "Tableau",
+        "Data Modeling"
+      ],
+      "website": "capgemini.com",
+      "postedOn": "2026-12-01",
+      "applyLink": "https://careers.capgemini.com/job/Bangalore-Digital-Experience-Monitoring-%28DEM%29-Data-Analyst-Nexthink/1462323033/",
+      "summary": "Capgemini is hiring a DEM Data Analyst (Nexthink) in Bengaluru and Mumbai. 5 to 8 years of experience, 3+ years of Nexthink, SQL, ETL and Power BI. Not a fresher role.",
+      "description": [
+        "Capgemini is hiring a Digital Experience Monitoring (DEM) Data Analyst / Data Engineer for the Nexthink platform in Bengaluru and Mumbai (reference code 602458). It is a permanent role in the Workplace Management community for experienced professionals, posted on 1 December 2026. It is not a fresher job.",
+        "You will collect, transform, integrate and analyze large volumes of digital employee experience and endpoint data using Nexthink and other enterprise platforms. You will build and maintain data pipelines, ETL processes and data integration frameworks, keep data quality, governance and integrity high across many sources, and deliver insights that improve employee productivity, endpoint performance and user experience. You will work with business, engineering and operations teams and build dashboards and performance reports.",
+        "Capgemini asks for a minimum of 5 to 8 years in data analytics, data engineering, digital experience monitoring or employee experience platforms, and at least 3 years of hands-on Nexthink experience (DEX monitoring, endpoint analytics, experience management and user sentiment analysis). Other needs are strong data analysis, profiling, data quality, data governance and master data management, ETL and data validation experience, strong SQL with data warehousing and data modeling, and dashboard and KPI reporting with Power BI, Tableau, Qlik Sense and advanced Excel."
+      ],
+      "responsibilities": [
+        "Collect, transform, integrate and analyze digital employee experience and endpoint data using Nexthink.",
+        "Build and maintain data pipelines, ETL processes and data integration frameworks.",
+        "Keep data quality, governance and integrity across multiple data sources.",
+        "Deliver insights that improve employee productivity, endpoint performance and user experience.",
+        "Build dashboards, KPI and SLA reports and predictive analytics models.",
+        "Work with business, engineering and operations teams to support data-driven decisions."
+      ],
+      "requirements": [
+        "5 to 8 years of experience in data analytics, data engineering, DEM or employee experience platforms.",
+        "3+ years of hands-on Nexthink experience.",
+        "Strong data analysis, profiling, data quality and governance skills.",
+        "Experience with ETL, data mapping, validation, cleansing and reconciliation.",
+        "Strong SQL with data warehousing, data modeling and data lakes.",
+        "Dashboard and reporting skills in Power BI, Tableau, Qlik Sense and advanced Excel."
+      ],
+      "aboutCompany": "Capgemini is a global business and technology transformation partner with about 420,000 team members in more than 50 countries. It offers services across strategy, technology, design, engineering and business operations."
+    },
+    {
       "id": "capgemini-data-analyst-bengaluru",
       "company": "Capgemini",
       "role": "Data Analyst",
