@@ -685,6 +685,8 @@ def build_job_page(j):
     fresher_word = " Fresher" if ("Fresher" in j.get("tags", []) and "fresher" not in j["role"].lower()) else ""
     title = short_title("%s %s%s Job in %s" % (j["company"], j["role"], fresher_word, city))
     desc = j.get("summary") or "%s job at %s in %s. Check eligibility, salary and apply link." % (j["role"], j["company"], city)
+    if j.get("jobId") and str(j["jobId"]) not in desc:
+        desc = desc.rstrip() + " Job ID: %s." % j["jobId"]
     path = "jobs/%s.html" % j["id"]
     url = BASE + "/" + path
     expired = is_expired(j)
