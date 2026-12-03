@@ -2,6 +2,62 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "deloitte-specialist-assistant-manager-ai-data-ml-analytics-engineer-hyderabad-bengaluru",
+      "company": "Deloitte",
+      "role": "Specialist Assistant Manager - AI Data & ML Analytics Engineer",
+      "jobId": "376873",
+      "tags": [
+        "Data Engineer",
+        "AI & ML",
+        "Experienced"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "Experienced hiring (not a fresher role)",
+      "eligibility": "6+ years of experience in data or analytics engineering, with strong SQL, BigQuery and Python",
+      "experience": "6+ years",
+      "location": "Hyderabad, Bengaluru",
+      "workMode": "Work from office (commute daily if required); shift 2 PM to 11 PM",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "SQL",
+        "BigQuery",
+        "Python",
+        "Data Modeling",
+        "Data Governance",
+        "Marketing Analytics",
+        "ML Models",
+        "dbt"
+      ],
+      "website": "deloitte.com",
+      "postedOn": "2026-12-03",
+      "applyLink": "https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH27-CS-G-BM-C-L40-Specialist-Assistant-Manager-AI-Data-ML-Analytics-Engineer/376873",
+      "summary": "Deloitte is hiring a Specialist Assistant Manager - AI Data & ML Analytics Engineer in Hyderabad or Bengaluru. 6+ years of experience, SQL, BigQuery and Python. Shift 2 PM to 11 PM.",
+      "description": [
+        "Deloitte is hiring a Specialist Assistant Manager - AI Data & ML Analytics Engineer (requisition code 376873) for its Brand, Marketing & Communications team in Hyderabad or Bengaluru. The shift is 2 PM to 11 PM. The role needs 6+ years of experience, so it is not a fresher job.",
+        "You will build the data layer behind Deloitte's agentic AI platform for marketing. First you will capture performance baselines for the three to five workflows that agents will change first. Then you will clean and model priority marketing data (campaign, ad and creative performance) in BigQuery with privacy and governance rules, track usage, adoption and agent performance, and build ROI and impact reports for leadership. You will work with the AI Technical Architect so that agents use modeled data. In a second phase you may build or support models for performance forecasting, channel-mix recommendations and copy and creative scoring.",
+        "Deloitte asks for 6+ years in data or analytics engineering, strong SQL and BigQuery data modeling, experience cleaning multi-source data, and Python. You should know marketing performance data, have built baselines and ROI reports, explain findings to non-technical leaders and understand data governance and privacy. Preferred skills are BigQuery ML or Vertex AI, dbt, embeddings and retrieval for LLM apps, marketing mix modeling and Adobe Analytics or Looker. You must live within commuting distance of your assigned office."
+      ],
+      "responsibilities": [
+        "Capture performance baselines for the first workflows that AI agents will change.",
+        "Clean and model campaign, ad and creative performance data in BigQuery with privacy and governance rules.",
+        "Track usage, adoption and agent performance, and build ROI and impact reports for leadership.",
+        "Work with the AI Technical Architect and pod leads so agents use modeled data and shared metric definitions.",
+        "In phase two, build or support models for performance forecasting, channel-mix recommendations and creative scoring.",
+        "Route source data issues back to data owners and work with risk teams on privacy review and model monitoring."
+      ],
+      "requirements": [
+        "6+ years of experience in data or analytics engineering.",
+        "Strong SQL and BigQuery data modeling experience.",
+        "Experience cleaning and standardizing multi-source data.",
+        "Python for data work.",
+        "Familiarity with marketing performance data such as campaign, channel and audience metrics.",
+        "Experience with baselines and ROI or measurement reporting.",
+        "Understanding of data governance and privacy for marketing data.",
+        "Must live within commuting distance of the assigned office."
+      ],
+      "aboutCompany": "Deloitte is a global professional services firm. In India its teams work on audit, consulting, technology and marketing support for clients and for Deloitte itself."
+    },
+    {
       "id": "microsoft-principal-applied-scientist-india",
       "company": "Microsoft",
       "role": "Principal Applied Scientist",
