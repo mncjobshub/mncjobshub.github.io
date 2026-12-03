@@ -2,6 +2,61 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "microsoft-principal-applied-scientist-india",
+      "company": "Microsoft",
+      "role": "Principal Applied Scientist",
+      "jobId": "200068937",
+      "tags": [
+        "AI & ML",
+        "Data Scientist",
+        "Experienced"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "Experienced hiring (not a fresher role)",
+      "eligibility": "Bachelor's with 6+ years, Master's with 4+ years or Doctorate with 3+ years of related experience (statistics, predictive analytics, research)",
+      "experience": "3 to 6+ years, depending on degree",
+      "location": "India",
+      "workMode": "Hybrid (3 days a week in office)",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "Machine Learning",
+        "NLP",
+        "Language Models",
+        "Information Retrieval",
+        "Python",
+        "Experimentation",
+        "Causal Inference",
+        "Retrieval-Augmented Generation"
+      ],
+      "website": "microsoft.com",
+      "postedOn": "2026-12-01",
+      "applyLink": "https://apply.careers.microsoft.com/careers/job/1970393557099764",
+      "summary": "Microsoft is hiring a Principal Applied Scientist for Microsoft 365 Copilot Chat. Language models, retrieval, experimentation and Python. 3 to 6+ years of experience. Hybrid, 3 days a week in office.",
+      "description": [
+        "Microsoft is hiring a Principal Applied Scientist (job number 200068937) to improve the quality and repeat use of Microsoft 365 Copilot Chat. The role is full-time, an individual contributor position in Research, Applied & Data Sciences, and it was posted on 1 December 2026. It is a senior role, so it is not for freshers.",
+        "You will set the applied-science plan for Chat quality problems such as intent understanding, retrieval, grounding, response usefulness and tool-use success. You will build and improve models using retrieval and ranking, embeddings, prompting, fine-tuning and agentic methods, define how quality is measured, design controlled online experiments, and work with engineers to ship and monitor improvements while handling latency, cost, privacy and enterprise permission limits. You will also mentor others and build AI-assisted research workflows.",
+        "The minimum qualification is a Bachelor's degree in statistics, econometrics, computer science, electrical or computer engineering or a related field with 6+ years of related experience, or a Master's degree with 4+ years, or a Doctorate with 3+ years, or equivalent experience. The role needs a Microsoft Cloud background check on hire and every two years after. Preferred skills are applied ML, NLP and information retrieval work that has shipped in real products, Python, language-model systems, online experimentation and causal inference. Travel is under 25 percent. The posting does not show the city in the text we received, so please check the location on the official page before you apply."
+      ],
+      "responsibilities": [
+        "Set the applied-science agenda for Copilot Chat quality and engagement problems.",
+        "Develop and improve models using retrieval and ranking, embeddings, prompting, fine-tuning and agentic methods.",
+        "Define and measure quality with evaluation sets, failure taxonomies, human feedback and model-based evaluation.",
+        "Run controlled online experiments and connect offline gains to customer outcomes.",
+        "Work with Product and Design to improve activation, task completion and meaningful repeat use.",
+        "Work with engineers to ship improvements while handling latency, cost, privacy and permissions.",
+        "Mentor others and raise scientific standards across engineering, research and product teams."
+      ],
+      "requirements": [
+        "Bachelor's degree with 6+ years, Master's with 4+ years or Doctorate with 3+ years of related experience, or equivalent experience.",
+        "Degree in statistics, econometrics, computer science, electrical or computer engineering or a related field.",
+        "Ability to pass the Microsoft Cloud background check.",
+        "Preferred: applied ML, NLP or information retrieval work shipped into real products.",
+        "Preferred: Python, ML tooling and reproducible evaluation pipelines.",
+        "Preferred: experience with language-model systems, RAG, agents and online experimentation."
+      ],
+      "aboutCompany": "Microsoft's mission is to empower every person and every organization on the planet to achieve more. It builds software, cloud and AI products used worldwide."
+    },
+    {
       "id": "capgemini-dem-data-analyst-nexthink-bengaluru-mumbai",
       "company": "Capgemini",
       "role": "Digital Experience Monitoring (DEM) Data Analyst - Nexthink",
