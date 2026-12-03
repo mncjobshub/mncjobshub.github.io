@@ -9,7 +9,7 @@
     siteName: "MNC JobsHub",
     siteUrl: "https://mncjobshub.github.io",              // set this after connecting your custom domain (no trailing slash)
     telegramUrl: "https://t.me/datajobsArbaz",
-    instagramUrl: "https://www.instagram.com/sqlwitharbaz",
+    instagramUrl: "https://www.instagram.com/mnc_jobs_update_",
     youtubeUrl: "https://www.youtube.com/channel/UCoLkZOFxtKFdpJcBpXyAyhg",
     email: "mncjobshub.official@gmail.com",
     jobsFile: "jobs.json",                              // relative path (GitHub Pages friendly)
