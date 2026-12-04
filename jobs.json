@@ -2,6 +2,62 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "american-express-analyst-risk-management-gurugram-bengaluru",
+      "company": "American Express",
+      "role": "Analyst - Risk Management",
+      "jobId": "26017299",
+      "tags": [
+        "Data Analyst",
+        "Analyst",
+        "Finance",
+        "Fresher"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "Freshers and up to 30 months of experience",
+      "eligibility": "MBA or Master's degree in Economics, Statistics, Computer Science or a related field, with 0 to 30 months of analytics experience",
+      "experience": "0 to 30 months",
+      "location": "Gurugram, Bengaluru",
+      "workMode": "Hybrid (day shift)",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "Analytics",
+        "Credit Risk",
+        "Fraud Risk",
+        "Data Analysis",
+        "Machine Learning",
+        "Business Insights",
+        "Communication"
+      ],
+      "website": "americanexpress.com",
+      "postedOn": "2026-12-01",
+      "lastDate": "2026-12-14",
+      "applyLink": "https://careers.americanexpress.com/en/sites/CX_1/job/26017299",
+      "summary": "American Express is hiring an Analyst - Risk Management in Gurugram and Bengaluru. MBA or Master's degree with 0 to 30 months of analytics experience. Hybrid. Apply by 14 December 2026.",
+      "description": [
+        "American Express is hiring an Analyst - Risk Management (job ID 26017299) for its Credit and Fraud Risk (CFR) Analytics & Data Science team, in Gurugram and Bengaluru. It is a full-time, hybrid, day-shift role in the Analytics & Risk Management career area, posted on 1 December 2026. The company lists 14 December 2026 as the apply-before date.",
+        "The CFR team uses data and analytics to guide decisions across the customer journey, from choosing which customers to target and underwriting them to managing their experience after onboarding. As an analyst you will help develop, review and run analytical solutions that drive profitable credit decisions. You will study large amounts of data to find business insights, use the Amex network data to make decisions more relevant, build new approaches with big data and machine learning, and explain your findings clearly to leaders and partners.",
+        "American Express asks for an MBA or a Master's degree in Economics, Statistics, Computer Science or a related field, with 0 to 30 months of analytics experience, so freshers with a Master's or MBA can apply. You should be able to drive project deliverables, work well in a team, communicate clearly, solve unstructured problems on your own and work with business partners across the world."
+      ],
+      "responsibilities": [
+        "Understand the core business of American Express and the levers behind its decisions.",
+        "Analyze large amounts of data to find business insights and create new solutions.",
+        "Use the closed-loop Amex network data to make decisions more intelligent and relevant.",
+        "Develop better approaches using big data and machine learning.",
+        "Explain business findings across prospect and customer areas to leaders and key partners.",
+        "Keep an external view of developments in finance, payments and analytics."
+      ],
+      "requirements": [
+        "MBA or Master's degree in Economics, Statistics, Computer Science or a related field.",
+        "0 to 30 months of experience in analytics.",
+        "Ability to drive project deliverables and achieve business results.",
+        "Ability to work well in a team.",
+        "Strong communication and interpersonal skills.",
+        "Innovative problem solver who learns quickly and works independently on unstructured projects.",
+        "Ability to work with cross-functional business partners worldwide."
+      ],
+      "aboutCompany": "American Express is a global payments and financial services company. Its Credit and Fraud Risk team uses analytics and data science to manage credit and fraud risk for millions of customers."
+    },
+    {
       "id": "deloitte-specialist-assistant-manager-ai-data-ml-analytics-engineer-hyderabad-bengaluru",
       "company": "Deloitte",
       "role": "Specialist Assistant Manager - AI Data & ML Analytics Engineer",
