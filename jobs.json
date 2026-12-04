@@ -2,6 +2,55 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "amazon-associate-retail-process-cmt-tamil-nadu",
+      "company": "Amazon",
+      "role": "Associate - Retail Process, CMT",
+      "jobId": "10575487",
+      "tags": [
+        "Analyst",
+        "Fresher"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "Bachelor's degree graduates (no experience requirement listed)",
+      "eligibility": "Bachelor's degree, fluent English and Microsoft Office skills; advanced Excel preferred",
+      "experience": "No experience requirement listed",
+      "location": "Tamil Nadu",
+      "workMode": "Not specified (check the official page)",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "Excel",
+        "Microsoft Office",
+        "Auditing",
+        "Process Improvement",
+        "Attention to Detail",
+        "English Communication"
+      ],
+      "website": "amazon.com",
+      "postedOn": "2026-12-04",
+      "applyLink": "https://www.amazon.jobs/en/jobs/10575487/associate-retail-process-cmt",
+      "summary": "Amazon is hiring an Associate - Retail Process (CMT) in Tamil Nadu. Bachelor's degree, English and Excel skills. Pricing audits and process improvement.",
+      "description": [
+        "Amazon is hiring an Associate - Retail Process, CMT (job ID 10575487) at its Amazon Development Centre India (ADCI) site in Tamil Nadu. The role is in the pricing analytics and operations area. The posting lists only a Bachelor's degree as the basic qualification and does not ask for years of experience, so freshers with a degree can look at it. Please read the official page for the exact city and details.",
+        "You will check and keep the accuracy of the pricing analytics and operations team's work through audits and process improvement. This means auditing the outputs of operations teams and systems, suggesting and putting in place process and system improvements, and spotting new trends in process performance. You will track and maintain quality metrics for your assigned processes and work with business, automation and technology teams to improve operations and systems.",
+        "Amazon asks for a Bachelor's degree, fluent spoken and written English, and experience with Microsoft Office. Advanced Excel knowledge is preferred. The company looks for people who pay close attention to detail, can work at all levels and follow Amazon's core values in their daily work."
+      ],
+      "responsibilities": [
+        "Audit the outputs of operations teams and systems for accuracy.",
+        "Track and maintain quality metrics for the assigned processes.",
+        "Suggest and put in place process and system improvements.",
+        "Spot new trends in process performance.",
+        "Work with business, automation and technology teams to improve operations and systems."
+      ],
+      "requirements": [
+        "Bachelor's degree.",
+        "Fluent English: speaking, writing and reading.",
+        "Experience with Microsoft Office products and applications.",
+        "Preferred: advanced Excel knowledge.",
+        "Strong attention to detail."
+      ],
+      "aboutCompany": "Amazon is one of the world's largest online retail and technology companies. In India its development centres support retail, operations and technology work."
+    },
+    {
       "id": "american-express-analyst-risk-management-gurugram-bengaluru",
       "company": "American Express",
       "role": "Analyst - Risk Management",
