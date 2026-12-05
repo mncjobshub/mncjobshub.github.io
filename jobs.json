@@ -2,6 +2,61 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "phonepe-business-analyst-merchant-bengaluru",
+      "company": "PhonePe",
+      "role": "Business Analyst (1 to 3 Years) - Merchant",
+      "jobId": "1000000000004633",
+      "tags": [
+        "Data Analyst",
+        "Business Analyst",
+        "Experienced"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "Experienced hiring (1 to 3 years, not a fresher role)",
+      "eligibility": "Minimum 1 year of analytics experience, with strong SQL, Excel and a visualization tool (Power BI, Tableau or QlikView)",
+      "experience": "1 to 3 years",
+      "location": "Bengaluru",
+      "workMode": "Work from office (Bellandur, Bengaluru)",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "SQL",
+        "Excel",
+        "Power BI",
+        "Tableau",
+        "QlikView",
+        "Python",
+        "R",
+        "Statistics",
+        "Dashboards"
+      ],
+      "website": "phonepe.com",
+      "postedOn": "2026-12-04",
+      "applyLink": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000004633-business-analyst-1-to-3-years-merchant",
+      "summary": "PhonePe is hiring a Business Analyst (1 to 3 years) for the Merchant team in Bengaluru. SQL, Excel, Power BI or Tableau, and Python or R. Not a fresher role.",
+      "description": [
+        "PhonePe is hiring a Business Analyst (1 to 3 years) for its Merchant business, in the Analytics department at its Bellandur office in Bengaluru. It is a full-time role and needs at least 1 year of analytics experience, so it is not a fresher job. PhonePe is a digital payments company with over 70 crore registered users and a merchant network of more than 5 crore merchants.",
+        "You will be part of the pod strategy, define the key metrics, watch performance trends and suggest actions based on them. You will work with the business and product teams to turn business problems into clear analytical questions, do deep analysis to give unbiased answers backed by data, and present your findings. You will also act as the analytics and visualization expert for the team and build dashboards that the pod can use easily.",
+        "PhonePe asks for at least 1 year of analytics experience, strong problem-solving, and the ability to write complex SQL queries that combine many data sources for dashboards and analysis. You should know Excel and a visualization tool such as Power BI, Tableau or QlikView, and understand a data language such as R or Python and basic statistics. Machine learning model experience is good to have but not required. Clear written and spoken communication and the ability to explain the story behind your analysis are important."
+      ],
+      "responsibilities": [
+        "Be part of the pod strategy, define critical metrics and watch performance trends.",
+        "Work with business and product teams to turn business problems into analytical questions.",
+        "Own the insight work: deep analysis that gives unbiased, data-backed answers.",
+        "Suggest ideas to improve the pod's critical metrics and test them with data.",
+        "Act as the analytics and visualization expert and build easy-to-use dashboards."
+      ],
+      "requirements": [
+        "Minimum 1 year of analytics experience.",
+        "Strong problem-solving and analytical skills.",
+        "Ability to write complex SQL queries to combine multiple data sources.",
+        "Strong working knowledge of Excel and Power BI, Tableau or QlikView.",
+        "Understanding of R or Python and core statistical concepts.",
+        "Machine learning experience is good to have, not required.",
+        "Clear written and verbal communication."
+      ],
+      "aboutCompany": "PhonePe is an Indian technology company that builds digital platforms for payments, digital distribution and financial services. Its app launched in 2016 and serves over 70 crore registered users and more than 5 crore merchants."
+    },
+    {
       "id": "amazon-associate-retail-process-cmt-tamil-nadu",
       "company": "Amazon",
       "role": "Associate - Retail Process, CMT",
