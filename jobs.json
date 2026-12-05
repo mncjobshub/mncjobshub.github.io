@@ -2,6 +2,63 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "jpmorgan-chase-analytics-solutions-associate-mumbai",
+      "company": "JPMorgan Chase",
+      "role": "Analytics Solutions Associate",
+      "jobId": "210813250",
+      "tags": [
+        "Data Scientist",
+        "AI & ML",
+        "Experienced"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "Experienced hiring (years not stated, not a fresher role)",
+      "eligibility": "Degree in mathematics, statistics, computer science, physics, engineering, economics or a related field, with hands-on Python, machine learning and LLM application experience",
+      "experience": "Experienced professional (years not stated)",
+      "location": "Mumbai",
+      "workMode": "Not specified (check the official page)",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "Python",
+        "Machine Learning",
+        "LLM Applications",
+        "Agentic AI",
+        "Risk Analytics",
+        "SQL",
+        "Git",
+        "Data Analysis"
+      ],
+      "website": "jpmorganchase.com",
+      "postedOn": "2026-12-03",
+      "lastDate": "2026-12-21",
+      "applyLink": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813250",
+      "summary": "JPMorganChase is hiring an Analytics Solutions Associate in Capital Risk Analytics, Mumbai. Python, machine learning and agentic AI. No financial services experience needed. Apply by 21 December 2026.",
+      "description": [
+        "JPMorganChase is hiring an Analytics Solutions Associate (job ID 210813250) for its Capital Risk Analytics team at Nirlon Knowledge Park, Goregaon East, Mumbai. It is a full-time role in the Corporate Sector, posted on 3 December 2026, and the company lists 21 December 2026 as the apply-before date. The number of years of experience is not stated, but the role asks for hands-on skills and is not an entry-level fresher job.",
+        "You will run independent, end-to-end analysis to understand and manage capital risk, clean and study large datasets, and build and validate quantitative and machine learning models in Python. You will also design and test agentic AI workflows for risk work, such as automated analysis, commentary and controls, and work with the technology team to take them from prototype to production under the firm's security and model governance rules. You will explain results to technical and non-technical people, work with teams in the United States, Europe and Asia, and write down your methods and assumptions.",
+        "The company asks for the ability to structure analytical problems, Python skills, hands-on machine learning experience, experience building apps with large language models (prompt design, tool calling, retrieval or agent orchestration), good communication and attention to data quality and model validation. A degree in mathematics, statistics, computer science, physics, engineering, economics or a related quantitative field is needed. SQL, Git, agent frameworks such as LangGraph and a postgraduate degree are preferred. JPMorganChase says that no prior financial services experience is required."
+      ],
+      "responsibilities": [
+        "Run independent, end-to-end analysis to assess capital risk.",
+        "Explore, clean and analyze large datasets to find patterns, anomalies and data quality issues.",
+        "Design, build and validate quantitative and machine learning models in Python.",
+        "Design, prototype and test agentic AI workflows for risk use cases.",
+        "Work with Technology to take AI solutions from prototype to production.",
+        "Explain results to technical and non-technical audiences and present to stakeholders.",
+        "Document methods, assumptions and limitations, and improve analytical tools and code."
+      ],
+      "requirements": [
+        "Ability to structure analytical problems and draw evidence-based conclusions from large datasets.",
+        "Python for data exploration, preparation and analysis.",
+        "Hands-on experience building and evaluating machine learning models.",
+        "Experience building applications with large language models.",
+        "Clear written and verbal communication.",
+        "Degree in mathematics, statistics, computer science, physics, engineering, economics or a related field.",
+        "Preferred: SQL, Git, agent frameworks, production AI delivery and a postgraduate degree."
+      ],
+      "aboutCompany": "JPMorganChase is a leading global financial institution with a history of over 200 years. It offers investment banking, consumer and small business banking, commercial banking, payments and asset management services under the J.P. Morgan and Chase brands."
+    },
+    {
       "id": "phonepe-business-analyst-merchant-bengaluru",
       "company": "PhonePe",
       "role": "Business Analyst (1 to 3 Years) - Merchant",
