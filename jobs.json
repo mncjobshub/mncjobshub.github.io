@@ -2,6 +2,61 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "vodafone-idea-manager-core-ops-jaipur",
+      "company": "Vodafone Idea",
+      "role": "Manager - Core Ops",
+      "jobId": "51358",
+      "tags": [
+        "Cloud & Infrastructure",
+        "Experienced"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "Experienced hiring (years not stated, not a fresher role)",
+      "eligibility": "Experience in telecom packet core operations (MME, SPGW, PCRF, EPDG, DNS, firewall, CGNAT) and cloud infrastructure",
+      "experience": "Experienced professional (years not stated)",
+      "location": "Jaipur",
+      "workMode": "Work from office with field visits (MTX sites)",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "Packet Core",
+        "MME",
+        "SPGW",
+        "PCRF",
+        "KPI Analysis",
+        "Telecom Operations",
+        "Cloud Infrastructure",
+        "Troubleshooting"
+      ],
+      "website": "vodafoneidea.com",
+      "postedOn": "2026-12-05",
+      "applyLink": "https://careers.vodafoneidea.com/job/Jaipur-Manager-Core-Ops-Raja/1463397533/",
+      "summary": "Vodafone Idea is hiring a Manager - Core Ops in Jaipur. Packet core operations (MME, SPGW, PCRF), KPI analysis and field support. Not a fresher role.",
+      "description": [
+        "Vodafone Idea Limited (VIL), an Aditya Birla Group and Vodafone Group partnership, is hiring a Manager - Core Ops (job requisition ID 51358) in Jaipur, Rajasthan. The role is in the Technology / IoT / Cloud function. The posting does not state the years of experience, but it is a manager-level technical job and not for freshers.",
+        "You will own the availability and reliability of the packet core platforms (MME, SPGW, EPDG, PCRF, DNS, firewall, CGF/CGNAT and the related cloud infrastructure), including emergency handling, preventive maintenance, disaster recovery preparation and fixing hardware and software faults. You will work with the planning, SNOC and central operations teams on change requests, impact analysis, scheduling and pre and post testing, and give field support for software upgrades, patches, feature activation, licensing and capacity expansion.",
+        "You will also track and analyze data customer-experience KPIs for the circle, handle customer, enterprise and VIP complaints, and work on KPI degradation with other teams and vendors using monitoring tools such as Anritsu and Ribbon. The job includes field readiness for new node deployment, cloud transformation and traffic migration, analysis of revenue leakage cases, spare inventory and backup control, audit and security compliance, and routine visits to MTX sites to check risks such as power, earthing, cooling and fire safety. You are also expected to share knowledge and learn new technologies."
+      ],
+      "responsibilities": [
+        "Own availability and reliability of packet core platforms (MME, SPGW, EPDG, PCRF, DNS, firewall, CGF/CGNAT) and handle emergencies.",
+        "Carry out preventive maintenance, disaster recovery preparation and backups, and fix hardware and software faults.",
+        "Work with planning, SNOC and central operations on change requests, impact analysis, scheduling and testing.",
+        "Give field support for software upgrades, patches, feature activation, licensing and capacity expansion.",
+        "Analyze customer-experience KPIs, handle complaints and work on KPI degradation with vendors and teams.",
+        "Support new node deployment, modernization, cloud transformation and traffic migration.",
+        "Analyze revenue leakage cases and take action.",
+        "Maintain spare inventory, audit compliance and security, and check MTX sites for risks such as power, earthing, cooling and fire."
+      ],
+      "requirements": [
+        "Knowledge of packet core platforms such as MME, SPGW, EPDG, PCRF, DNS, firewall and CGNAT.",
+        "Experience in telecom network operations and troubleshooting.",
+        "Ability to analyze KPIs and find the cause of degradation.",
+        "Familiarity with KPI monitoring tools such as Anritsu and Ribbon.",
+        "Understanding of cloud infrastructure and software upgrades.",
+        "Willingness to do field visits and give on-site support."
+      ],
+      "aboutCompany": "Vodafone Idea Limited is one of India's leading telecom service providers and an Aditya Birla Group and Vodafone Group partnership. It offers voice and data services across India and is listed on the NSE and BSE."
+    },
+    {
       "id": "jpmorgan-chase-analytics-solutions-associate-mumbai",
       "company": "JPMorgan Chase",
       "role": "Analytics Solutions Associate",
