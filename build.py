@@ -740,7 +740,7 @@ def build_job_page(j):
             'Read <a href="../guides/how-to-identify-fake-job-offers.html">how to identify fake job offers</a>.</div>')
 
     share_text = "%s at %s - %sApply here: " % (j["role"], j["company"], (j["batch"] + " batch. ") if j.get("batch") else "")
-    side = ('<aside class="side"><div class="panel"><h3>Share this job</h3><div class="share">'
+    side = ('<aside class="side"><div class="sub-slot"></div><div class="panel"><h3>Share this job</h3><div class="share">'
             '<a class="btn btn-outline btn-sm" target="_blank" rel="noopener" href="https://wa.me/?text=%s">WhatsApp</a>'
             '<a class="btn btn-outline btn-sm" target="_blank" rel="noopener" href="https://t.me/share/url?url=%s&amp;text=%s">Telegram</a>'
             '<button class="btn btn-outline btn-sm" type="button" id="copy-link">Copy link</button></div></div>') % (
