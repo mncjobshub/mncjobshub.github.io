@@ -6,6 +6,9 @@
   "use strict";
 
   var CONFIG = {
+    // Optional email job alerts. Leave action empty to keep the feature off.
+    // Fill it with the form URL from your email service (Brevo / MailerLite / Mailchimp ...).
+    emailAlerts: { action: "", emailField: "EMAIL", extra: {} },
     siteName: "MNC JobsHub",
     siteUrl: "https://mncjobshub.github.io",              // set this after connecting your custom domain (no trailing slash)
     telegramUrl: "https://t.me/datajobsArbaz",
@@ -419,8 +422,96 @@
   }
 
 
+
+  /* ---------- Analytics events: apply, social, buy and subscribe clicks ---------- */
+  function track(name, params) {
+    try { if (typeof window.gtag === "function") window.gtag("event", name, params || {}); } catch (e) {}
+  }
+  function initTracking() {
+    document.addEventListener("click", function (ev) {
+      var a = ev.target && ev.target.closest ? ev.target.closest("a") : null;
+      if (!a) return;
+      try {
+        if (a.closest(".apply-box") && a.classList.contains("btn-primary")) {
+          var c = document.querySelector(".job-head .company");
+          var h = document.querySelector("h1");
+          var jid = document.querySelector(".info-grid .info:last-child strong");
+          track("apply_click", { company: c ? c.textContent.trim() : "", role: h ? h.textContent.trim() : "", job_id: jid ? jid.textContent.trim() : "", page_path: location.pathname });
+        } else if (a.hasAttribute("data-telegram") || a.hasAttribute("data-instagram") || a.hasAttribute("data-youtube")) {
+          track("social_click", { network: a.hasAttribute("data-telegram") ? "telegram" : a.hasAttribute("data-instagram") ? "instagram" : "youtube", page_path: location.pathname });
+        } else if (a.classList.contains("buy-btn") || a.closest(".hero-shop") || a.closest(".promo-box") || a.closest(".promo-pop")) {
+          track("buy_click", { place: a.closest(".hero-shop") ? "home_card" : a.closest(".promo-pop") ? "popup" : a.closest(".promo-box") ? "promo_box" : "product_page", page_path: location.pathname });
+        }
+      } catch (e) {}
+    });
+  }
+
+  /* ---------- Optional email job alerts (form, slots and slide-in) ---------- */
+  function subOn() { return !!(CONFIG.emailAlerts && CONFIG.emailAlerts.action); }
+  function isSubscribed() { try { return localStorage.getItem("mnc_subscribed") === "1"; } catch (e) { return false; } }
+  function subFormHtml(compact) {
+    return '<form class="sub-form" novalidate>' +
+      '<input class="sub-email" type="email" required autocomplete="email" placeholder="Your email address" aria-label="Email address">' +
+      '<input class="sub-hp" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">' +
+      '<label class="sub-consent"><input type="checkbox" required> I agree to get job alert emails from ' + CONFIG.siteName + '. I can unsubscribe any time.</label>' +
+      '<button class="btn btn-primary" type="submit">Get job alerts</button>' +
+      '<p class="sub-msg" role="status" aria-live="polite"></p></form>';
+  }
+  function bindSubForm(form) {
+    form.addEventListener("submit", function (ev) {
+      ev.preventDefault();
+      var msg = form.querySelector(".sub-msg");
+      var email = form.querySelector(".sub-email").value.trim();
+      var ok = form.querySelector(".sub-consent input").checked;
+      if (form.querySelector(".sub-hp").value) return;
+      if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) { msg.textContent = "Please enter a valid email address."; return; }
+      if (!ok) { msg.textContent = "Please tick the box to agree."; return; }
+      var c = CONFIG.emailAlerts, fd = new FormData();
+      fd.append(c.emailField || "EMAIL", email);
+      Object.keys(c.extra || {}).forEach(function (k) { fd.append(k, c.extra[k]); });
+      msg.textContent = "Please wait...";
+      fetch(c.action, { method: "POST", mode: "no-cors", body: fd }).then(function () {
+        msg.textContent = "Thank you! Please check your email and confirm your subscription (also check the spam folder).";
+        form.querySelector(".sub-email").value = "";
+        try { localStorage.setItem("mnc_subscribed", "1"); } catch (e) {}
+        track("generate_lead", { method: "email_alerts", page_path: location.pathname });
+        var pop = document.querySelector(".sub-pop"); if (pop) setTimeout(function () { if (pop.parentNode) pop.parentNode.removeChild(pop); }, 6000);
+      }).catch(function () { msg.textContent = "Sorry, something went wrong. Please try again later."; });
+    });
+  }
+  function initSubscribe() {
+    if (!subOn()) return;
+    var slots = document.querySelectorAll(".sub-slot");
+    for (var i = 0; i < slots.length; i++) {
+      if (isSubscribed()) { slots[i].style.display = "none"; continue; }
+      slots[i].innerHTML = '<div class="sub-box"><strong>Get new MNC job alerts on email</strong><p>Free. No spam. One email when new jobs are posted.</p>' + subFormHtml() + '</div>';
+      bindSubForm(slots[i].querySelector("form"));
+    }
+  }
+  /* returns true if the email slide-in was scheduled (so the PDF popup is skipped) */
+  function initSubPopup() {
+    if (!subOn() || isSubscribed()) return false;
+    var path = location.pathname;
+    if (/sql-interview-questions-pdf|refund-policy|contact|privacy/.test(path)) return false;
+    var KEY = "mnc_subpop_seen";
+    try { var t = parseInt(localStorage.getItem(KEY) || "0", 10); if (t && Date.now() - t < 7 * 86400000) return false; } catch (e) {}
+    setTimeout(function () {
+      if (isSubscribed()) return;
+      var box = document.createElement("div");
+      box.className = "promo-pop sub-pop";
+      box.setAttribute("role", "complementary");
+      box.innerHTML = '<button class="x" type="button" aria-label="Close">&times;</button><strong>Get free job alerts on email</strong><p>New MNC fresher jobs in your inbox. Optional, unsubscribe any time.</p>' + subFormHtml();
+      function close() { try { localStorage.setItem(KEY, String(Date.now())); } catch (e) {} if (box.parentNode) box.parentNode.removeChild(box); }
+      document.body.appendChild(box);
+      box.querySelector(".x").addEventListener("click", close);
+      bindSubForm(box.querySelector("form"));
+    }, 15000);
+    return true;
+  }
+
   /* Small dismissible slide-in promo for the PDF (not on job pages, product or refund pages). Shown once per 7 days. */
   function initPromo() {
+    if (initSubPopup()) return;
     var path = location.pathname;
     if (/\/jobs\//.test(path) || /sql-interview-questions-pdf|refund-policy|contact|privacy/.test(path)) return;
     var KEY = "mnc_promo_seen";
@@ -444,6 +535,8 @@
     initHome();
     initDetails();
     initContact();
+    initTracking();
+    initSubscribe();
     initPromo();
   });
 })();
