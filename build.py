@@ -444,6 +444,70 @@ def build_policy_page():
     write(P(path), page)
 
 
+# ------------------------------------------------------------------ resume builder
+def build_resume_page():
+    prefix = ""
+    path = "resume-builder.html"
+    title = "Free ATS Resume Builder: 25 Templates, PDF Download"
+    desc = "Build an ATS-friendly resume free with 25 single-column templates for freshers and experienced candidates. No signup. Your data stays in your browser. Download as PDF."
+    faqs = [
+        ("What makes a resume ATS-friendly?", "A single column, standard headings (Summary, Skills, Work Experience, Education), real selectable text, common fonts and no tables, images or icons. All templates here follow these rules."),
+        ("Is this resume builder free?", "Yes. It is free, with no signup and no watermark."),
+        ("Is my data safe?", "Your details are processed in your browser only. We do not upload or store your resume on any server. It is saved on your own device so you can come back later."),
+        ("How do I download the PDF?", "Click Download PDF, then choose Save as PDF as the printer in the print window. Turn off headers and footers for a clean file. The text in the PDF stays selectable, so applicant tracking systems can read it."),
+        ("Which template should a fresher use?", "Choose a Fresher template. They put Education before Experience and keep projects and skills prominent. Keep it to one page."),
+        ("Can I use this resume for jobs listed on this site?", "Yes. Use the same keywords that appear in the job description, such as tools and skills, in your Skills and Experience sections."),
+    ]
+    ld_obj = [{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": BASE + "/"},
+        {"@type": "ListItem", "position": 2, "name": "Resume Builder", "item": BASE + "/" + path}]},
+        {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs]},
+        {"@context": "https://schema.org", "@type": "WebApplication", "name": "Free ATS Resume Builder", "url": BASE + "/" + path,
+         "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR"}}]
+    extra = '<link rel="stylesheet" href="assets/resume.css">\n  <script src="assets/resume.js" defer></script>\n  ' + "\n  ".join(ld(o) for o in ld_obj)
+    faq_html = "".join("<details><summary>%s</summary><p>%s</p></details>" % (esc(q), esc(a)) for q, a in faqs)
+    main = """  <main id="main">
+    <section class="page-hero"><div class="container"><h1>Free ATS Resume Builder</h1><p>Pick one of 25 ATS-friendly templates, fill in your details and download a clean PDF. No signup. Your data stays in your browser.</p></div></section>
+    <div class="container section">
+      <h2>1. Choose a template</h2>
+      <div id="tpl-bar" class="tpl-bar"></div>
+      <div id="tpl-grid" class="tpl-grid"></div>
+      <h2 style="margin-top:28px">2. Fill in your details</h2>
+      <div class="rb-wrap">
+        <div id="rb-form" class="rb-form"></div>
+        <aside class="rb-side">
+          <div class="rb-bar">
+            <button type="button" id="rb-pdf" class="btn btn-primary">Download PDF</button>
+            <button type="button" id="rb-copy" class="btn">Copy as plain text</button>
+            <button type="button" id="rb-sample" class="btn">Reset sample</button>
+            <button type="button" id="rb-clear" class="btn">Clear all</button>
+          </div>
+          <div id="rb-stage" class="rb-stage"><div id="rb-paper" class="rb-paper"></div></div>
+          <p class="muted small">Tip: in the print window choose &quot;Save as PDF&quot; and switch off &quot;Headers and footers&quot;.</p>
+        </aside>
+      </div>
+      <article class="prose panel" style="margin-top:28px">
+        <h2>ATS resume checklist</h2>
+        <ul>
+          <li>Use one column and standard headings. Applicant tracking systems read top to bottom.</li>
+          <li>Copy keywords from the job description into your Skills and Experience.</li>
+          <li>Write results with numbers, for example &quot;cut report time by 40 percent&quot;.</li>
+          <li>Keep a fresher resume to one page. Put Education first if you have little experience.</li>
+          <li>Save as PDF with a simple file name like <em>Your-Name-Resume.pdf</em>.</li>
+          <li>Skip photos, icons, tables and text boxes. They can scramble the text when parsed.</li>
+        </ul>
+        <p>Read our guide: <a href="guides/how-to-improve-resume-ats-score.html">How to improve your resume ATS score</a>. Then find a role on the <a href="index.html">latest jobs</a> page.</p>
+        <h2>Frequently asked questions</h2>
+        <div class="faq">{faq}</div>
+      </article>
+    </div>
+  </main>
+""".replace("{faq}", faq_html)
+    page = head(prefix, title, desc, path, "website", extra) + "<body>\n" + header(prefix) + main + footer(prefix)
+    write(P(path), page)
+
+
 # ------------------------------------------------------------------ guides
 def load_guides():
     guides = []
@@ -526,6 +590,7 @@ def header(prefix, active=""):
       <nav id="site-nav" class="site-nav" aria-label="Main">
         {home}
         {guides}
+        {resume}
         {about}
         {contact}
         {privacy}
@@ -534,7 +599,7 @@ def header(prefix, active=""):
     </div>
   </header>
 """.format(p=prefix, name=esc(NAME), tg=esc(SITE["telegram"]),
-           home=a("index.html", "Home", "home"), guides=a("guides/index.html", "Guides", "guides"),
+           home=a("index.html", "Home", "home"), guides=a("guides/index.html", "Guides", "guides"), resume=a("resume-builder.html", "Resume Builder", "resume"),
            about=a("about.html", "About", "about"), contact=a("contact.html", "Contact", "contact"),
            privacy=a("privacy-policy.html", "Privacy", "privacy"))
 
@@ -565,6 +630,7 @@ def footer(prefix):
           <ul>
             <li><a href="{p}index.html">Home</a></li>
             <li><a href="{p}guides/index.html">Guides</a></li>
+            <li><a href="{p}resume-builder.html">Free Resume Builder</a></li>
             <li><a href="{p}about.html">About Us</a></li>
             <li><a href="{p}contact.html">Contact Us</a></li>
             <li><a href="{p}privacy-policy.html">Privacy Policy &amp; Disclaimer</a></li>{refund}
@@ -900,6 +966,9 @@ def update_root_pages():
         if PRODUCT and "refund-policy.html" not in s:
             s = s.replace('<li><a href="privacy-policy.html">Privacy Policy &amp; Disclaimer</a></li>',
                           '<li><a href="privacy-policy.html">Privacy Policy &amp; Disclaimer</a></li>\n            <li><a href="refund-policy.html">Refund &amp; Terms</a></li>', 1)
+        if "resume-builder.html" not in s:
+            s = s.replace('<a href="guides/index.html">Guides</a>\n', '<a href="guides/index.html">Guides</a>\n        <a href="resume-builder.html">Resume Builder</a>\n', 1)
+            s = s.replace('<li><a href="guides/index.html">Guides</a></li>', '<li><a href="guides/index.html">Guides</a></li>\n            <li><a href="resume-builder.html">Free Resume Builder</a></li>', 1)
         if name == "index.html":
             s = replace_block(s, "JOBS", "".join(card(j, "") for j in JOBS[:12]))
             cat_links = "".join('<a class="chip" href="%s.html">%s <span class="muted">(%d)</span></a>' % (
@@ -918,7 +987,7 @@ def update_root_pages():
 # ------------------------------------------------------------------ sitemap
 def build_sitemap():
     today = TODAY.isoformat()
-    rows = [("/", today, "daily", "1.0"), ("/about.html", None, None, "0.5"), ("/contact.html", None, None, "0.5"),
+    rows = [("/", today, "daily", "1.0"), ("/resume-builder.html", today, "monthly", "0.8"), ("/about.html", None, None, "0.5"), ("/contact.html", None, None, "0.5"),
             ("/privacy-policy.html", None, None, "0.3"), ("/guides/index.html", today, "weekly", "0.7")]
     rows += [("/%s.html" % c["slug"], today, "daily", "0.8") for c in LIVE_CATS]
     rows += [("/%s.html" % g["slug"], today, "daily", "0.8") for g in COMPANIES]
@@ -1009,6 +1078,7 @@ def main():
         build_company_page(g)
     build_product_page()
     build_policy_page()
+    build_resume_page()
     build_guides()
     update_root_pages()
     n = build_sitemap()
