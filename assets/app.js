@@ -492,7 +492,7 @@
   function initSubPopup() {
     if (!subOn() || isSubscribed()) return false;
     var path = location.pathname;
-    if (/sql-interview-questions-pdf|refund-policy|contact|privacy/.test(path)) return false;
+    if (/sql-interview-questions-pdf|refund-policy|resume-builder|contact|privacy/.test(path)) return false;
     var KEY = "mnc_subpop_seen";
     try { var t = parseInt(localStorage.getItem(KEY) || "0", 10); if (t && Date.now() - t < 7 * 86400000) return false; } catch (e) {}
     setTimeout(function () {
@@ -513,7 +513,7 @@
   function initPromo() {
     if (initSubPopup()) return;
     var path = location.pathname;
-    if (/\/jobs\//.test(path) || /sql-interview-questions-pdf|refund-policy|contact|privacy/.test(path)) return;
+    if (/\/jobs\//.test(path) || /sql-interview-questions-pdf|refund-policy|resume-builder|contact|privacy/.test(path)) return;
     var KEY = "mnc_promo_seen";
     try { var t = parseInt(localStorage.getItem(KEY) || "0", 10); if (t && Date.now() - t < 7 * 86400000) return; } catch (e) {}
     var inGuides = /\/guides\//.test(path);
