@@ -2,6 +2,60 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "google-scaled-abuse-analyst-trust-and-safety-youtube-hyderabad",
+      "company": "Google",
+      "role": "Scaled Abuse Analyst, Trust and Safety, YouTube",
+      "jobId": "76233263839879878",
+      "tags": [
+        "Data Analyst",
+        "Experienced"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "Experienced hiring (2+ years, not a fresher role)",
+      "eligibility": "Bachelor's degree or equivalent experience, with 2 years in data analysis and 2 years of SQL, R or Python",
+      "experience": "2+ years",
+      "location": "Hyderabad",
+      "workMode": "Not specified (check the official page); weekend on-call on rotation",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "SQL",
+        "Python",
+        "R",
+        "Data Analysis",
+        "Statistics",
+        "Trust and Safety",
+        "Fraud Analytics",
+        "LLM Prompting"
+      ],
+      "website": "google.com",
+      "postedOn": "2026-12-06",
+      "applyLink": "https://www.google.com/about/careers/applications/jobs/results/76233263839879878-scaled-abuse-analyst/",
+      "summary": "Google is hiring a Scaled Abuse Analyst for YouTube Trust & Safety in Hyderabad. 2+ years of data analysis with SQL, R or Python. Fraud and spam investigations, LLM prompts. Not a fresher role.",
+      "description": [
+        "Google is hiring a Scaled Abuse Analyst in the Trust and Safety team of YouTube, based in Hyderabad, Telangana. The role needs a Bachelor's degree or equivalent experience and 2 years of experience, so it is not a fresher job. The YouTube Trust & Safety team works to make YouTube safe for creators, viewers and users around the world.",
+        "You will investigate fraud and spam using different data sources, find product weak points and run anti-abuse experiments. You will work with engineers and other teams to improve workflows through process changes, automation and anti-abuse systems. You will also design and improve prompts for large language models (LLMs) so they identify and classify abusive content and behavior more accurately, which can include prompt engineering, data labeling and performance analysis. You will use statistical methods on large datasets to understand the impact of abuse, build new workflows against known abuse types and give regular quality feedback to the global team.",
+        "Google asks for 2 years in data analysis (trends, summary statistics and insights from numbers and text), 2 years in data analytics, Trust and Safety, policy or risk and fraud analytics, and 2 years of SQL, R or Python. Experience in metrics analysis, experiment design, automation, statistical modeling and clear communication is preferred. Please note that the role needs on-call work at weekends on a rotation, and you will see graphic, controversial and sometimes offensive video content during escalations, in line with YouTube's Community Guidelines. English proficiency is required."
+      ],
+      "responsibilities": [
+        "Investigate fraud and spam using multiple data sources and find product vulnerabilities.",
+        "Run anti-abuse experiments and work with engineers on automation and anti-abuse systems.",
+        "Design and refine LLM prompts to classify abusive content and behavior more accurately.",
+        "Apply statistical methods to large datasets to understand the impact of abuse on YouTube.",
+        "Build new workflows against known abuse types.",
+        "Give regular quality feedback metrics to the global team and manage quality assurance tools."
+      ],
+      "requirements": [
+        "Bachelor's degree or equivalent practical experience.",
+        "2 years of experience in data analysis, including trends, summary statistics and insights.",
+        "2 years of experience in data analytics, Trust and Safety, policy or risk and fraud analytics.",
+        "2 years of experience with SQL, R or Python.",
+        "Preferred: metrics analysis, experiment design, automation and statistical modeling.",
+        "Preferred: strong written and verbal communication and cross-team influence.",
+        "Willing to do weekend on-call work on rotation and review graphic content during escalations."
+      ],
+      "aboutCompany": "Google is a global technology company known for Search, Android, Cloud and YouTube. The YouTube Trust & Safety team works on policy, enforcement and anti-abuse systems to keep the platform safe."
+    },
+    {
       "id": "vodafone-idea-manager-core-ops-jaipur",
       "company": "Vodafone Idea",
       "role": "Manager - Core Ops",
