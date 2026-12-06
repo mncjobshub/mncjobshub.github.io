@@ -1,0 +1,65 @@
+/* ===== Free ATS resume builder: page layout ===== */
+.rb-wrap{display:grid;grid-template-columns:minmax(0,430px) minmax(0,1fr);gap:22px;align-items:start}
+.rb-form{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px}
+.rb-form h3{margin:18px 0 8px;font-size:1.02rem;color:var(--blue-900)}
+.rb-form h3:first-child{margin-top:0}
+.rb-form label{display:block;font-size:.8rem;color:var(--muted);margin:8px 0 3px}
+.rb-form input,.rb-form textarea{width:100%;box-sizing:border-box;padding:8px 10px;border:1px solid var(--line);border-radius:8px;font:inherit;font-size:.92rem;color:var(--ink);background:#fff}
+.rb-form textarea{min-height:74px;resize:vertical}
+.rb-row2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.rb-item{border:1px dashed #cbd5e1;border-radius:10px;padding:10px 12px;margin:8px 0;background:#f8fafc}
+.rb-item .rb-rm{float:right;background:none;border:0;color:#b91c1c;cursor:pointer;font-size:.82rem}
+.rb-add{margin-top:6px;background:var(--blue-50);color:var(--blue-700);border:1px dashed #93c5fd;border-radius:8px;padding:7px 12px;cursor:pointer;font:inherit;font-size:.88rem}
+.rb-side{position:sticky;top:76px;min-width:0}
+.rb-bar{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+.rb-bar .btn{flex:1 1 auto;text-align:center}
+.rb-note{font-size:.82rem;color:var(--muted);margin:0 0 10px}
+.rb-stage{background:#e2e8f0;border-radius:var(--radius);padding:12px;overflow:hidden}
+.rb-paper{transform-origin:top left;width:794px;background:#fff;box-shadow:0 4px 18px rgba(15,23,42,.18)}
+.tpl-bar{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+.tpl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:12px;max-height:430px;overflow:auto;padding:4px}
+.tpl-card{border:2px solid var(--line);border-radius:10px;background:#fff;padding:6px;cursor:pointer;text-align:center;font:inherit}
+.tpl-card.on{border-color:var(--blue-700);box-shadow:0 0 0 3px #dbeafe}
+.tpl-thumb{text-align:left;width:100%;height:150px;overflow:hidden;position:relative;background:#fff;border:1px solid #e2e8f0}
+.tpl-thumb .rb-paper{position:absolute;left:0;top:0;transform:scale(.2);box-shadow:none;pointer-events:none}
+.tpl-card b{display:block;font-size:.8rem;color:var(--ink);margin-top:6px;line-height:1.2}
+.tpl-card small{color:var(--muted);font-size:.72rem}
+.ats-list li{margin:4px 0}
+@media(max-width:900px){.rb-wrap{grid-template-columns:1fr}.rb-side{position:static;order:-1}}
+
+/* ===== The resume itself (single column, real text, no tables, no images) ===== */
+.rs{box-sizing:border-box;width:794px;min-height:1123px;padding:48px 52px;background:#fff;color:#111;font-family:var(--f);font-size:var(--fs);line-height:var(--lh);--tint:#f1f5f9}
+.rs *{box-sizing:border-box}
+.rs-name{margin:0;font-size:var(--ns);line-height:1.15;font-weight:700;text-align:var(--na);color:var(--nc)}
+.rs-title{margin:3px 0 0;text-align:var(--na);color:#374151;font-size:1.06em}
+.rs-contact{margin:6px 0 0;text-align:var(--na);color:#374151;font-size:.95em}
+.rs[data-contact="lines"] .rs-contact span{display:block}
+.rs-sec{margin-top:var(--sp)}
+.rs-h{margin:0 0 5px;font-size:1.04em;font-weight:700;color:var(--acc);letter-spacing:.02em}
+.rs[data-case="upper"] .rs-h{text-transform:uppercase}
+.rs[data-head="rule"] .rs-h{border-bottom:1px solid var(--acc);padding-bottom:2px}
+.rs[data-head="under2"] .rs-h{border-bottom:2px solid var(--acc);padding-bottom:2px}
+.rs[data-head="dotted"] .rs-h{border-bottom:1px dotted var(--acc);padding-bottom:2px}
+.rs[data-head="bar"] .rs-h{border-left:4px solid var(--acc);padding-left:8px}
+.rs[data-head="box"] .rs-h{background:var(--tint);padding:3px 8px;border-radius:2px}
+.rs[data-head="top"] .rs-h{border-top:2px solid var(--acc);padding-top:3px}
+.rs[data-head="centerrule"] .rs-h{text-align:center;border-top:1px solid var(--acc);border-bottom:1px solid var(--acc);padding:2px 0}
+.rs-row{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.rs-l{min-width:0}
+.rs-r{white-space:nowrap;color:#374151;font-size:.95em}
+.rs-sub{color:#4b5563;font-size:.95em}
+.rs-item{margin:6px 0 0}
+.rs p{margin:2px 0}
+.rs ul{margin:3px 0 0;padding-left:18px}
+.rs li{margin:1px 0}
+.rs-skill{margin:2px 0}
+
+/* ===== Print: only the resume, A4, real selectable text ===== */
+#rs-print{display:none}
+@media print{
+  @page{size:A4;margin:12mm}
+  body>*:not(#rs-print){display:none!important}
+  #rs-print{display:block!important}
+  #rs-print .rs{width:auto;min-height:0;padding:0;box-shadow:none}
+  .rs-sec,.rs-item{break-inside:avoid}
+}
