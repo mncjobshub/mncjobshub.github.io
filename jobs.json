@@ -2,6 +2,59 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "deloitte-senior-consultant-business-analysis-mumbai",
+      "company": "Deloitte",
+      "role": "Senior Consultant - Business Analysis",
+      "jobId": "117442",
+      "tags": [
+        "Business Analyst",
+        "Experienced"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "Experienced hiring (7+ years, not a fresher role)",
+      "eligibility": "B.Tech/BE in Computer Science, IT or ECE, or an MBA/PGDM, with 7+ years of experience (5+ years in business analysis)",
+      "experience": "7+ years (5+ years relevant)",
+      "location": "Mumbai",
+      "workMode": "Not specified (check the official page); office at Sewri, Mumbai",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "Business Analysis",
+        "User Stories",
+        "Process Flow Diagrams",
+        "Requirement Documentation",
+        "Functional Testing",
+        "Stakeholder Management",
+        "Wireframe Validation"
+      ],
+      "website": "deloitte.com",
+      "postedOn": "2026-12-06",
+      "applyLink": "https://southasiacareers.deloitte.com/job/Mumbai-Senior-Consultant-Business-Analysis-Mumbai-Engineering-Platform-Development-&-Integration/61957244/",
+      "summary": "Deloitte is hiring a Senior Consultant for Business Analysis in Mumbai (Engineering, Platform Development & Integration). 7+ years of experience, 5+ years in business analysis. Not a fresher role.",
+      "description": [
+        "Deloitte Touche Tohmatsu India LLP is hiring a Senior Consultant for Business Analysis in its Engineering, AI & Data team in Mumbai (Sewri), requisition ID 117442. The role needs 7+ years of experience, with 5+ years in business analysis, so it is not a fresher job. Please note that the job title on the page says Senior Consultant while the description says Senior Team Lead, so check the exact level on the official page.",
+        "The team works on mission-critical solutions such as modernizing existing systems and building new technology products and platforms. You will work as a business analyst on digital implementation projects and act as the link between the business team and the technical team. This means understanding business needs, passing them to the tech team, documenting requirements and acting as the internal client who supervises functional testing.",
+        "Deloitte asks for a B.Tech/BE degree in Computer Science, IT or ECE, or an MBA/PGDM. You should know how to create user stories and process flow diagrams, check wireframes and mockups with UX designers, define test conditions to validate the quality of the application, and show the functions to key business users. Impact and interdependency analysis on other business processes, strong communication and stakeholder management are also needed."
+      ],
+      "responsibilities": [
+        "Work as a business analyst on digital implementation projects.",
+        "Act as the link between the business team and the technical team.",
+        "Understand business requirements, document them and pass them to the tech teams.",
+        "Supervise functional testing as an internal client.",
+        "Create user stories and process flow diagrams, and validate wireframes and mockups with UX designers.",
+        "Define test conditions to check the quality of the application.",
+        "Show the functionality to key business users and assess the impact on other business processes."
+      ],
+      "requirements": [
+        "B.Tech/BE in Computer Science, IT or ECE, or MBA/PGDM.",
+        "7+ years of total experience, with 5+ years in business analysis.",
+        "Experience as a business analyst in digital implementation projects.",
+        "Experience creating user stories and process flow diagrams.",
+        "Ability to define test conditions and validate application quality.",
+        "Good communication and stakeholder management skills."
+      ],
+      "aboutCompany": "Deloitte is a global professional services firm. In India, Deloitte Touche Tohmatsu India LLP works in audit, consulting, tax, advisory and technology."
+    },
+    {
       "id": "google-scaled-abuse-analyst-trust-and-safety-youtube-hyderabad",
       "company": "Google",
       "role": "Scaled Abuse Analyst, Trust and Safety, YouTube",
