@@ -2,6 +2,68 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "american-express-analyst-digital-experience-analytics-gurugram",
+      "company": "American Express",
+      "role": "Analyst - Data Analytics",
+      "jobId": "26017232",
+      "tags": [
+        "Data Analyst",
+        "Analyst",
+        "Analytics",
+        "Finance"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "1 to 3 years of experience",
+      "eligibility": "Bachelor's degree, preferably in a quantitative field such as statistics, engineering, math, science or economics, with 1 to 3 years of analytics experience",
+      "experience": "1 to 3 years",
+      "location": "Gurugram",
+      "workMode": "Hybrid (day shift)",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "SQL",
+        "Python",
+        "Databricks",
+        "Tableau",
+        "Adobe Analytics",
+        "Google Analytics 4",
+        "Amplitude",
+        "A/B Testing",
+        "Journey Analytics",
+        "Communication"
+      ],
+      "website": "americanexpress.com",
+      "postedOn": "2026-12-01",
+      "lastDate": "2026-12-09",
+      "applyLink": "https://careers.americanexpress.com/en/sites/CX_1/job/26017232/",
+      "summary": "American Express is hiring an Analyst - Data Analytics in Gurugram for the American Express @ Work digital platform. 1 to 3 years of analytics experience. Hybrid. Apply by 9 December 2026.",
+      "description": [
+        "American Express is hiring an Analyst - Data Analytics (job ID 26017232) for the Global Commercial Services (GCS) Product Analytics team in Gurugram. It is a full-time, hybrid, day-shift role in the Analytics & Risk Management career area, posted on 1 December 2026. The company lists 9 December 2026 as the apply-before date.",
+        "The role focuses on digital experience analytics for American Express @ Work, the self-service platform that large clients use to manage corporate card applications, track employee spend and create reports. You will measure the business value of digital engagement, find friction points in user journeys, help shape the product roadmap and work with product, technology and UI/UX teams.",
+        "American Express asks for 1 to 3 years of hands-on analytics experience, so this role is not for freshers. You should know SQL, Python, Databricks and Tableau, and have worked with digital analytics tools such as Adobe Analytics, Google Analytics 4 or Amplitude. Because the apply-before date is close, apply as soon as you can."
+      ],
+      "responsibilities": [
+        "Define and analyze KPIs for platform adoption, engagement, journey completion, feature usage, digital servicing and client satisfaction.",
+        "Analyze product performance, spot trends and turn business questions into clear insights.",
+        "Work with cross-functional teams to define measurement needs and support product decisions.",
+        "Build performance reports and KPI dashboards using BI tools such as Tableau.",
+        "Model the expected impact of new digital features and advise senior leaders on the product roadmap.",
+        "Run deep-dive analyses to find friction points and unmet needs of program administrators and corporate clients.",
+        "Design a measurement framework and run behavioral analyses using Amex closed-loop data, including A/B tests.",
+        "Act as a subject matter expert on digital experience data and share best practices in measurement and experimentation."
+      ],
+      "requirements": [
+        "1 to 3 years of relevant, hands-on analytics experience that has driven business decisions.",
+        "Good understanding of digital analytics platforms (Adobe Analytics, Google Analytics 4, Amplitude) and tag management systems.",
+        "Experience in journey analytics, funnel optimization and experimentation, with strong product and UX sense.",
+        "Hands-on experience with SQL, Python, Databricks and Tableau (required).",
+        "Clear written and spoken communication, including explaining technical findings to non-technical people.",
+        "Ability to work with and influence teams at all levels.",
+        "Bachelor's degree, preferably in a quantitative field such as statistics, engineering, math, science or economics.",
+        "Preferred: knowledge of data science, AI and techniques such as clustering, machine learning and statistical analysis."
+      ],
+      "aboutCompany": "American Express is a global payments and financial services company. Its Credit and Fraud Risk team uses analytics and data science to manage credit and fraud risk for millions of customers."
+    },
+    {
       "id": "deloitte-senior-consultant-business-analysis-mumbai",
       "company": "Deloitte",
       "role": "Senior Consultant - Business Analysis",
