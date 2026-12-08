@@ -2,6 +2,67 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "jpmorgan-chase-icb-risk-data-transformation-associate-bengaluru",
+      "company": "JPMorgan Chase",
+      "role": "ICB Risk Data Transformation Associate",
+      "jobId": "210813866",
+      "tags": [
+        "Data Engineer",
+        "Data Analyst",
+        "Finance",
+        "Experienced"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "3+ years of experience",
+      "eligibility": "Bachelor's degree in Computer Science, Engineering, Statistics, Information Systems or a similar field, with 3+ years of experience in data engineering, data management or analytics",
+      "experience": "3+ years",
+      "location": "Bengaluru",
+      "workMode": "On-site (mid-day shift)",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "SQL",
+        "dbt",
+        "AWS",
+        "Airflow",
+        "Data Modeling",
+        "Data Quality",
+        "Data Governance",
+        "Python",
+        "Agile",
+        "Jira"
+      ],
+      "website": "jpmorganchase.com",
+      "postedOn": "2026-12-07",
+      "lastDate": "2026-12-21",
+      "applyLink": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813866",
+      "summary": "JPMorgan Chase is hiring an ICB Risk Data Transformation Associate in Bengaluru. 3+ years of experience in SQL, dbt and data governance. Apply by 21 December 2026.",
+      "description": [
+        "JPMorgan Chase is hiring an ICB Risk Data Transformation Associate (job ID 210813866) in Bengaluru. It is a full-time, mid-day shift role in the Risk Analytics/Modeling category of the Consumer & Community Banking business, posted on 7 December 2026. The company lists 21 December 2026 as the apply-before date. The office is at Embassy Tech Village, Outer Ring Road, Bengaluru.",
+        "You will join the International Consumer Banking Risk Data Office and support data governance for the Risk Oversight function, which covers fraud and collections. The work includes building and maintaining an analytical data layer, delivering risk data platform migrations, and running controls for data quality, data protection, data use and data retention. These controls follow the BCBS 239 principles for risk data reporting.",
+        "JPMorgan Chase asks for 3+ years of experience, so this role is not for freshers. Strong SQL and hands-on dbt experience are the main requirements, and Python and knowledge of UK and Germany retail banking are preferred."
+      ],
+      "responsibilities": [
+        "Work with risk leads, data owners and technology teams to turn business needs into clear data requirements and transformation logic.",
+        "Lead data transformation delivery for fraud risk, credit operations and collections oversight with consistent definitions and traceability.",
+        "Design and maintain AWS data lake tables and curated datasets using dbt models, including incremental strategies and Bronze/Silver/Gold architecture.",
+        "Profile and onboard new data sources, find quality gaps, define transformation rules and document lineage.",
+        "Create and govern data quality rules such as completeness, validity, uniqueness and timeliness using dbt expectations and macros.",
+        "Maintain the blueprint file for attribute tagging, such as critical data elements and sensitivity tags.",
+        "Run data migrations, including planning, cutover, reconciliation, validation and sign-offs.",
+        "Operate governance controls for data quality, protection, use and retention or destruction, in line with BCBS 239."
+      ],
+      "requirements": [
+        "Bachelor's degree in Computer Science, Engineering, Statistics, Information Systems or similar, with 3+ years in data engineering, data management or analytics.",
+        "Ability to work in risk data domains and turn risk requirements into data models and transformation logic, with understanding of controls and auditability.",
+        "Strong advanced SQL: joins, window functions, CTEs, complex aggregations and performance tuning.",
+        "Strong experience building and maintaining dbt projects at scale, including incremental models.",
+        "Experience with testing frameworks and dbt expectations.",
+        "Good communication, stakeholder management and documentation skills in Agile teams.",
+        "Preferred: knowledge of UK and Germany retail banking products, Python (pandas, numpy), Jira, Confluence and Microsoft Office."
+      ],
+      "aboutCompany": "JPMorganChase is a leading global financial institution with a history of over 200 years. It offers investment banking, consumer and small business banking, commercial banking, payments and asset management services under the J.P. Morgan and Chase brands."
+    },
+    {
       "id": "american-express-analyst-digital-experience-analytics-gurugram",
       "company": "American Express",
       "role": "Analyst - Data Analytics",
