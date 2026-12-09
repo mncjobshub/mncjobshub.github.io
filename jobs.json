@@ -2,6 +2,63 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "stripe-software-engineer-new-grad-bengaluru",
+      "company": "Stripe",
+      "role": "Software Engineer, New Grad",
+      "jobId": "8130876",
+      "tags": [
+        "Software Engineer",
+        "Fresher",
+        "Graduate",
+        "Fintech"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "2027 graduates (degree obtained by summer 2027)",
+      "eligibility": "Bachelor's or Master's degree in computer science or a directly related field, obtained by summer 2027, or equivalent work experience. No more than 18 months of professional experience, excluding internships",
+      "experience": "Freshers (up to 18 months of experience)",
+      "location": "Bengaluru",
+      "workMode": "On-site (Stripe Delivery Center roles in Bengaluru work 100% from the office)",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "Java",
+        "Ruby",
+        "JavaScript",
+        "Scala",
+        "Go",
+        "Programming",
+        "Code Review",
+        "Problem Solving",
+        "Communication",
+        "AI Tools"
+      ],
+      "website": "stripe.com",
+      "postedOn": "2026-12-09",
+      "applyLink": "https://stripe.com/careers/listing/software-engineer-new-grad/8130876",
+      "summary": "Stripe is hiring a Software Engineer, New Grad in Bengaluru. For 2027 graduates in computer science or a related field, with up to 18 months of experience. Full time.",
+      "description": [
+        "Stripe is hiring a Software Engineer, New Grad (listing ID 8130876) in its Bengaluru office. It is a full-time role in the University (emerging talent) team. The company has not listed a closing date, so apply early.",
+        "Stripe builds programmable financial infrastructure used by more than 10 million businesses. Small teams at Stripe work on products that reach millions of businesses, so new graduates can have a real impact early in their careers.",
+        "Stripe asks for a Bachelor's or Master's degree in computer science or a directly related field obtained by summer 2027, or equivalent work experience. New grad candidates should have no more than 18 months of professional experience, not counting internships. Stripe says you are encouraged to apply even if your experience does not match the description exactly."
+      ],
+      "responsibilities": [
+        "Learn unfamiliar systems through independent research and by working with a mentor or subject matter experts.",
+        "Build and ship software in a small team that supports millions of businesses.",
+        "Explain your work clearly in writing to stakeholders, team members and other Stripes.",
+        "Use AI tools to speed up development while carefully reviewing and validating all outputs."
+      ],
+      "requirements": [
+        "Bachelor's or Master's degree in computer science or a directly related field, obtained by summer 2027, or equivalent work experience.",
+        "No more than 18 months of professional experience, excluding internships.",
+        "Experience with programming through side projects or classwork. Stripe works mostly in Java, Ruby, JavaScript, Scala and Go.",
+        "Experience from internships or from working with others on multi-person coding projects.",
+        "Ability to learn unfamiliar systems with a mentor or subject matter experts.",
+        "Clear written communication skills.",
+        "Ability to use AI tools to speed up development while applying critical thinking to review and validate outputs.",
+        "Preferred: specialized knowledge in frontend, backend or infrastructure, code review practices, working in large code bases and leading small projects."
+      ],
+      "aboutCompany": "Stripe is a technology company that builds programmable financial infrastructure. More than 10 million businesses, from solo founders to large enterprises, use Stripe to accept payments and grow their business online."
+    },
+    {
       "id": "jpmorgan-chase-icb-risk-data-transformation-associate-bengaluru",
       "company": "JPMorgan Chase",
       "role": "ICB Risk Data Transformation Associate",
