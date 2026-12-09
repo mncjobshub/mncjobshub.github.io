@@ -2,6 +2,68 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "ey-talent-intelligence-senior-analyst-bengaluru",
+      "company": "EY",
+      "role": "Talent Intelligence Senior Analyst",
+      "jobId": "1750516",
+      "tags": [
+        "Data Analyst",
+        "Analyst",
+        "Power BI",
+        "Experienced"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "Experienced (years not stated by the company)",
+      "eligibility": "Bachelor's degree in Data Science, Statistics, Behavioural Science, Psychology or a related field",
+      "experience": "Not specified by the company (Senior Analyst role)",
+      "location": "Bengaluru",
+      "workMode": "Not specified by the company",
+      "salary": "Competitive (exact amount not disclosed)",
+      "skills": [
+        "Power BI",
+        "SQL",
+        "R",
+        "Python",
+        "SPSS",
+        "Data Visualization",
+        "Statistics",
+        "Behavioural Science",
+        "Data Transformation",
+        "Communication"
+      ],
+      "website": "ey.com",
+      "postedOn": "2026-12-09",
+      "applyLink": "https://careers.ey.com/ey/job/Bengaluru-Talent-Intelligence-Senior-Analyst-KA-560048/1451102833/",
+      "summary": "EY is hiring a Talent Intelligence Senior Analyst in Bengaluru for its Global Talent Insights and Analytics team. Power BI, SQL and R or Python skills needed. Full time.",
+      "description": [
+        "EY is hiring a Talent Intelligence Senior Analyst (requisition ID 1750516) in Bengaluru for EY Global Services. The job was posted on 9 December 2026. The company has not listed a closing date, so apply early.",
+        "You will join the Talent Insights and Analytics (TIA) team, part of the Global Talent Delivery Team. The team turns external labor market data into insights that help EY business and talent leaders make better workforce decisions. The Global Talent Intelligence platform holds over 20 million mapped companies, 1.1 billion profiles and a skills taxonomy of 3,400 skills.",
+        "Your work will be to transform data from external vendors, build Power BI dashboards and produce talent research and recommendations. EY has not stated the years of experience needed. The Senior Analyst title and the skills listed suggest this role is for candidates with some work experience, not for freshers."
+      ],
+      "responsibilities": [
+        "Understand and transform data from external vendors so it is accurate and relevant.",
+        "Assess data sources and data-gathering methods and help improve the Talent Intelligence analytics suite.",
+        "Use R or Python to analyze and interpret data.",
+        "Use SQL to work with Talent Intelligence data.",
+        "Create and maintain Power BI dashboards that communicate insights clearly.",
+        "Run applied talent research and turn insights into products at scale using internal and external economic and talent data.",
+        "Work with the Global Talent Intelligence Behavioral Science Lead and the team to deliver tailored solutions.",
+        "Help create Talent Intelligence products, reports and presentations.",
+        "Track external best practices and suggest improvements to existing models and processes."
+      ],
+      "requirements": [
+        "Bachelor's degree in Data Science, Statistics, Behavioural Science, Psychology or a related field.",
+        "Strong knowledge of data engineering, visualization and related areas to support analytics.",
+        "Skills in R and statistical software such as SPSS.",
+        "Experience with Power BI or similar data visualization tools.",
+        "Basic understanding of behavioural science and how it applies to Talent Intelligence.",
+        "Strong analytical and problem-solving skills, able to turn complex data into clear insights.",
+        "Good communication and presentation skills for non-technical audiences.",
+        "Ability to work in a team and manage several projects at the same time."
+      ],
+      "aboutCompany": "EY is a global professional services firm. Its teams in over 150 countries work across assurance, consulting, law, strategy, tax and transactions to help clients grow, transform and operate."
+    },
+    {
       "id": "stripe-software-engineer-new-grad-bengaluru",
       "company": "Stripe",
       "role": "Software Engineer, New Grad",
