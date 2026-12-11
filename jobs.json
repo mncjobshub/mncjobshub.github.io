@@ -2,6 +2,65 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "citi-sas-python-business-analytics-analyst-bengaluru",
+      "company": "Citi",
+      "role": "SAS Python Business Analytics Analyst",
+      "jobId": "261006393",
+      "tags": [
+        "Data Analyst",
+        "Analyst",
+        "Finance",
+        "Experienced"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "1+ year of experience",
+      "eligibility": "Bachelor's degree in Statistics, Economics, Finance, Mathematics or a related quantitative field, or an Engineering or MBA background from a premier institute",
+      "experience": "Minimum 1 year",
+      "location": "Bengaluru",
+      "workMode": "Hybrid",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "SAS",
+        "SQL",
+        "Python",
+        "Tableau",
+        "Fraud Analytics",
+        "Data Analysis",
+        "MIS Reporting",
+        "Stakeholder Management",
+        "Communication"
+      ],
+      "website": "citigroup.com",
+      "postedOn": "2026-12-10",
+      "applyLink": "https://jobs.citi.com/job/-/-/287/104421062560",
+      "summary": "Citi is hiring a SAS Python Business Analytics Analyst in Bengaluru for its AIM Fraud Analytics team. Minimum 1 year of experience with SAS or SQL and Python. Hybrid.",
+      "description": [
+        "Citi is hiring a SAS Python Business Analytics Analyst (job requisition 261006393) in Bengaluru. It is a full-time, hybrid role in the Decision Management job family, posted on 10 December 2026. The company has not listed a closing date, so apply early.",
+        "You will join the Analytics and Information Management (AIM) Fraud Analytics team, which manages fraud analytics and strategies for Citi's North America Wealth and Retail Bank business. The team uses data to find fraud trends and to design strategies that prevent fraud across the lifecycle, including application and synthetic ID fraud and account takeover. You will work with senior stakeholders, Fraud Policy, Fraud Operations and technology teams.",
+        "Citi asks for a minimum of 1 year of hands-on analytics experience, so this role is not for freshers. SAS or SQL and Python are required, and Tableau is preferred."
+      ],
+      "responsibilities": [
+        "Use analytics to find improvement opportunities and detailed insights, while following Fraud Policy.",
+        "Own and manage fraud rules, scores and detection strategies.",
+        "Analyze customer and transaction data to find new fraud trends and improve strategies.",
+        "Work with cross-functional teams to recommend and put in place strategies that reduce fraud.",
+        "Create and manage regular and ad hoc reports to monitor and spot new trends.",
+        "Review manual and automated processes to find gaps and opportunities.",
+        "Review and build MIS reports and dashboards, and present fraud results to the business using visualization techniques."
+      ],
+      "requirements": [
+        "Bachelor's degree in Statistics, Economics, Finance, Mathematics or a related quantitative field.",
+        "Engineering or MBA background from a premier institute.",
+        "Minimum 1 year of hands-on analytics experience.",
+        "Hands-on experience with SAS or SQL, and Python (Python is mandatory).",
+        "Ability to work in a fast-paced, changing environment.",
+        "Strong analytical and problem-solving skills.",
+        "Strong spoken and written communication, with stakeholder management experience.",
+        "Preferred, not mandatory: experience with Tableau and with fraud strategy or fraud analytics."
+      ],
+      "aboutCompany": "Citi is a global bank serving consumers, businesses and governments. Its Analytics and Information Management (AIM) team connects and analyses information to create actionable insight for business leaders."
+    },
+    {
       "id": "ey-data-analyst-data-modelling-and-bi-bengaluru",
       "company": "EY",
       "role": "Data Analyst - Data Modelling and BI",
