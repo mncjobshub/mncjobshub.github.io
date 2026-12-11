@@ -2,6 +2,66 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "ey-data-analyst-data-modelling-and-bi-bengaluru",
+      "company": "EY",
+      "role": "Data Analyst - Data Modelling and BI",
+      "jobId": "1714664",
+      "tags": [
+        "Data Analyst",
+        "Power BI",
+        "Data Engineer",
+        "Experienced"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "Experienced (years not stated by the company)",
+      "eligibility": "Experience in data management, data analysis, BI or analytics roles, with hands-on SQL and Azure data environments",
+      "experience": "Not specified by the company",
+      "location": "Bengaluru",
+      "workMode": "Not specified by the company",
+      "salary": "Competitive (exact amount not disclosed)",
+      "skills": [
+        "SQL",
+        "Azure",
+        "Power BI",
+        "DAX",
+        "Power Query",
+        "Data Modelling",
+        "Data Engineering",
+        "Data Governance",
+        "Data Quality",
+        "Reporting Pipelines"
+      ],
+      "website": "ey.com",
+      "postedOn": "2026-12-11",
+      "applyLink": "https://careers.ey.com/ey/job/Bengaluru-Data-Analyst-Data-Modelling-and-BI-KA-560048/1402869133/",
+      "summary": "EY is hiring a Data Analyst - Data Modelling and BI in Bengaluru. Strong SQL, Azure and Power BI skills needed. Full time.",
+      "description": [
+        "EY is hiring a Data Analyst - Data Modelling and BI (requisition ID 1714664) in Bengaluru. The job was posted on 11 December 2026. The company has not listed a closing date, so apply early.",
+        "The main focus of the role is to build and maintain the data framework that supports enterprise BI and analytics. You will also support operational analytics and Power BI reporting, and work across teams so that data is consistent, reliable and ready for analysis.",
+        "EY has not stated the years of experience needed, but it asks for strong hands-on SQL and Azure skills and prior experience in data management, analysis, BI or analytics roles. Because of this, we have not tagged it as a fresher job."
+      ],
+      "responsibilities": [
+        "Design, maintain and improve core datasets, data models and data lineage used for BI and operational reporting.",
+        "Define and document metric logic, data definitions and transformation rules.",
+        "Support data quality checks, reconciliations and issue triage to keep reports accurate.",
+        "Maintain documentation of datasets, logic notes and dependencies.",
+        "Develop and improve Power BI datasets, reports and dashboards using good visualization practice.",
+        "Support ad hoc analysis and enhancements based on business priorities.",
+        "Support routine operational reporting, refreshes, validations and exception analysis.",
+        "Work with Finance, Operations, Technology and Governance teams and turn business needs into structured data solutions."
+      ],
+      "requirements": [
+        "Strong hands-on experience in SQL and Azure-based data environments, including enterprise data frameworks, integration and governance.",
+        "Experience in data management, data analysis, BI or analytics roles.",
+        "Exposure to Power BI, including datasets, visuals, Power Query and DAX.",
+        "Strong understanding of data structures, data modelling concepts and reporting pipelines.",
+        "Ability to work in cross-functional teams.",
+        "Strong analytical thinking and attention to detail.",
+        "Preferred: interest in how data works, comfort with data ambiguity, strong ownership and clear communication with technical and non-technical people."
+      ],
+      "aboutCompany": "EY is a global professional services firm. Its teams in over 150 countries work across assurance, consulting, law, strategy, tax and transactions to help clients grow, transform and operate."
+    },
+    {
       "id": "ey-talent-intelligence-senior-analyst-bengaluru",
       "company": "EY",
       "role": "Talent Intelligence Senior Analyst",
