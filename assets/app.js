@@ -196,31 +196,132 @@
       "</article>";
   }
 
+  /* ---------- Job level (Fresher / Entry-level / Experienced) ---------- */
+  var LEVELS = [["fresher", "Fresher (0-1 yr)"], ["entry", "Entry-level (up to 2 yrs)"], ["experienced", "Experienced (2+ yrs)"]];
+  function jobLevel(job) {
+    if ((job.tags || []).indexOf("Fresher") !== -1) return "fresher";
+    var txt = String(job.experience || "");
+    var m = txt.match(/(\d+)/);
+    if (m) return parseInt(m[1], 10) <= 2 ? "entry" : "experienced";
+    if (/entry|graduate/i.test(txt + " " + (job.batch || ""))) return "entry";
+    return "experienced";
+  }
+  function cityOf(job) { return String(job.location || "").split(/[,(\/]/)[0].trim(); }
+
+  /* ---------- Saved jobs (stored only in this browser) ---------- */
+  var SAVE_KEY = "mnc_saved_jobs";
+  function getSaved() {
+    try { var a = JSON.parse(localStorage.getItem(SAVE_KEY) || "[]"); return Array.isArray(a) ? a : []; } catch (e) { return []; }
+  }
+  function setSaved(a) { try { localStorage.setItem(SAVE_KEY, JSON.stringify(a)); } catch (e) {} }
+  function isSaved(id) { return getSaved().indexOf(id) !== -1; }
+  function toggleSaved(id) {
+    var a = getSaved(), i = a.indexOf(id);
+    if (i === -1) a.push(id); else a.splice(i, 1);
+    setSaved(a);
+    return i === -1;
+  }
+  function idFromHref(href) {
+    var m = String(href || "").match(/jobs\/([^\/?#]+)\.html/);
+    return m ? decodeURIComponent(m[1]) : "";
+  }
+  function paintSave(btn) {
+    var on = isSaved(btn.getAttribute("data-save-id"));
+    btn.classList.toggle("on", on);
+    btn.setAttribute("aria-pressed", on ? "true" : "false");
+    var lbl = btn.getAttribute("data-long") ? (on ? "Saved \u2665" : "Save job \u2661") : (on ? "\u2665" : "\u2661");
+    btn.textContent = lbl;
+    btn.title = on ? "Remove from saved jobs" : "Save this job";
+  }
+  function initSave(root) {
+    $all(".job-card", root).forEach(function (card) {
+      if (card.querySelector(".save-btn")) return;
+      var a = card.querySelector("h3 a"), foot = card.querySelector(".job-card-foot");
+      var id = a ? idFromHref(a.getAttribute("href")) : "";
+      if (!id || !foot) return;
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "save-btn"; b.setAttribute("data-save-id", id);
+      b.setAttribute("aria-label", "Save job");
+      paintSave(b);
+      foot.insertBefore(b, foot.lastElementChild);
+    });
+    $all(".save-btn", root).forEach(paintSave);
+  }
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest ? e.target.closest(".save-btn") : null;
+    if (!b) return;
+    toggleSaved(b.getAttribute("data-save-id"));
+    $all(".save-btn").forEach(paintSave);
+    document.dispatchEvent(new CustomEvent("mnc-saved-changed"));
+  });
+
   function initHome() {
     var grid = $("#jobs-grid");
     if (!grid) return;
     var chipsEl = $("#filters"), countEl = $("#job-count"), moreWrap = $("#load-more"), moreBtn = $("#load-more-btn");
     var input = $("#search-input"), form = $("#search-form");
+    var selLevel = $("#f-level"), selCity = $("#f-city"), selCompany = $("#f-company"), chkHide = $("#f-hide"), btnSaved = $("#f-saved"), btnClear = $("#f-clear");
     var params = new URLSearchParams(location.search);
-    var state = { q: params.get("q") || "", tag: params.get("cat") || "All", limit: CONFIG.jobsPerPage, jobs: [] };
+    var state = { q: params.get("q") || "", tag: params.get("cat") || "All", level: params.get("level") || "", city: params.get("city") || "",
+      company: params.get("company") || "", hide: false, saved: false, limit: CONFIG.jobsPerPage, jobs: [] };
     input.value = state.q;
 
     function matches(job) {
       if (state.tag !== "All" && (job.tags || []).indexOf(state.tag) === -1) return false;
+      if (state.level && jobLevel(job) !== state.level) return false;
+      if (state.city && cityOf(job) !== state.city) return false;
+      if (state.company && job.company !== state.company) return false;
+      if (state.hide && isExpired(job)) return false;
+      if (state.saved && !isSaved(job.id)) return false;
       if (!state.q) return true;
-      var hay = [job.company, job.role, job.location, job.batch, job.salary, (job.tags || []).join(" "), (job.skills || []).join(" ")].join(" ").toLowerCase();
+      var hay = [job.company, job.role, job.location, job.batch, job.experience, job.salary, (job.tags || []).join(" "), (job.skills || []).join(" ")].join(" ").toLowerCase();
       return state.q.toLowerCase().split(/\s+/).every(function (w) { return hay.indexOf(w) !== -1; });
+    }
+    function filtersOn() {
+      return !!(state.q || state.tag !== "All" || state.level || state.city || state.company || state.hide || state.saved);
+    }
+    function groupOf(job) { return isExpired(job) ? "closed" : jobLevel(job); }
+    var GROUP_TITLES = { fresher: "Fresher jobs (0-1 year)", entry: "Entry-level jobs (up to 2 years)", experienced: "Experienced jobs (2+ years)", closed: "Closed applications" };
+
+    function syncUrl() {
+      var p = new URLSearchParams();
+      if (state.q) p.set("q", state.q);
+      if (state.tag !== "All") p.set("cat", state.tag);
+      if (state.level) p.set("level", state.level);
+      if (state.city) p.set("city", state.city);
+      if (state.company) p.set("company", state.company);
+      var qs = p.toString();
+      try { history.replaceState(null, "", location.pathname + (qs ? "?" + qs : "") + location.hash); } catch (e) {}
     }
 
     function render() {
       var list = state.jobs.filter(matches);
+      var grouped = !filtersOn();
+      var order = { fresher: 0, entry: 1, experienced: 2, closed: 3 };
+      if (grouped) {
+        list = list.map(function (j, i) { return { j: j, i: i, g: order[groupOf(j)] }; })
+          .sort(function (a, b) { return a.g - b.g || a.i - b.i; }).map(function (x) { return x.j; });
+      } else {
+        list = list.map(function (j, i) { return { j: j, i: i, g: isExpired(j) ? 1 : 0 }; })
+          .sort(function (a, b) { return a.g - b.g || a.i - b.i; }).map(function (x) { return x.j; });
+      }
       var shown = list.slice(0, state.limit);
       countEl.textContent = list.length + (list.length === 1 ? " job found" : " jobs found");
+      if (btnClear) btnClear.hidden = !filtersOn();
+      if (btnSaved) btnSaved.textContent = (state.saved ? "Showing saved" : "Saved jobs") + " (" + getSaved().length + ")";
+      if (btnSaved) btnSaved.classList.toggle("active", state.saved);
       if (!list.length) {
-        grid.innerHTML = '<div class="empty" style="grid-column:1/-1"><h3>No jobs found</h3><p>Try a different keyword or category, or join our Telegram channel to get alerts for new jobs.</p></div>';
+        grid.innerHTML = '<div class="empty" style="grid-column:1/-1"><h3>' + (state.saved ? "No saved jobs yet" : "No jobs found") + "</h3><p>" +
+          (state.saved ? "Tap the heart on any job to save it. Saved jobs stay in this browser only." : "Try a different keyword or filter, or join our Telegram channel to get alerts for new jobs.") + "</p></div>";
       } else {
+        var lastG = "";
         grid.innerHTML = shown.map(function (j, i) {
-          var html = cardHTML(j);
+          var html = "";
+          if (grouped) {
+            var g = groupOf(j);
+            if (g !== lastG) { html += '<h3 class="group-head">' + GROUP_TITLES[g] + "</h3>"; lastG = g; }
+          }
+          html += cardHTML(j);
           // One in-feed ad placeholder after the 6th card
           if (i === 5 && shown.length > 6) {
             html += '<!-- AD SLOT: in-feed (paste your AdSense code here) --><div class="ad-slot ad-infeed" aria-label="Advertisement"><span>Advertisement</span></div>';
@@ -228,10 +329,24 @@
           return html;
         }).join("");
       }
+      initSave(grid);
       moreWrap.hidden = shown.length >= list.length;
+      syncUrl();
     }
 
-    function buildChips() {
+    function opts(sel, values, current, label) {
+      if (!sel) return;
+      sel.innerHTML = '<option value="">' + label + "</option>" + values.map(function (v) {
+        var val = Array.isArray(v) ? v[0] : v, txt = Array.isArray(v) ? v[1] : v;
+        return '<option value="' + esc(val) + '"' + (val === current ? " selected" : "") + ">" + esc(txt) + "</option>";
+      }).join("");
+    }
+    function uniq(fn) {
+      var c = {};
+      state.jobs.forEach(function (j) { var v = fn(j); if (v) c[v] = (c[v] || 0) + 1; });
+      return Object.keys(c).sort(function (a, b) { return c[b] - c[a] || a.localeCompare(b); });
+    }
+    function buildFilters() {
       var counts = {};
       state.jobs.forEach(function (j) { (j.tags || []).forEach(function (t) { counts[t] = (counts[t] || 0) + 1; }); });
       var tags = Object.keys(counts).sort(function (a, b) { return counts[b] - counts[a]; });
@@ -239,21 +354,36 @@
       chipsEl.innerHTML = ["All"].concat(tags).map(function (t) {
         return '<button type="button" class="chip' + (t === state.tag ? " active" : "") + '" data-tag="' + esc(t) + '">' + esc(t) + "</button>";
       }).join("");
+      var lv = {}; state.jobs.forEach(function (j) { var k = jobLevel(j); lv[k] = (lv[k] || 0) + 1; });
+      opts(selLevel, LEVELS.map(function (l) { return [l[0], l[1] + " (" + (lv[l[0]] || 0) + ")"]; }), state.level, "All experience levels");
+      opts(selCity, uniq(cityOf), state.city, "All cities");
+      opts(selCompany, uniq(function (j) { return j.company; }), state.company, "All companies");
     }
 
+    function reset() { state.limit = CONFIG.jobsPerPage; render(); }
     chipsEl.addEventListener("click", function (e) {
       var b = e.target.closest(".chip");
       if (!b) return;
       state.tag = b.getAttribute("data-tag");
-      state.limit = CONFIG.jobsPerPage;
       $all(".chip", chipsEl).forEach(function (c) { c.classList.toggle("active", c === b); });
-      render();
+      reset();
     });
-    form.addEventListener("submit", function (e) { e.preventDefault(); state.q = input.value.trim(); state.limit = CONFIG.jobsPerPage; render(); });
-    input.addEventListener("input", function () { state.q = input.value.trim(); state.limit = CONFIG.jobsPerPage; render(); });
+    if (selLevel) selLevel.addEventListener("change", function () { state.level = selLevel.value; reset(); });
+    if (selCity) selCity.addEventListener("change", function () { state.city = selCity.value; reset(); });
+    if (selCompany) selCompany.addEventListener("change", function () { state.company = selCompany.value; reset(); });
+    if (chkHide) chkHide.addEventListener("change", function () { state.hide = chkHide.checked; reset(); });
+    if (btnSaved) btnSaved.addEventListener("click", function () { state.saved = !state.saved; reset(); });
+    if (btnClear) btnClear.addEventListener("click", function () {
+      state.q = ""; state.tag = "All"; state.level = ""; state.city = ""; state.company = ""; state.hide = false; state.saved = false;
+      input.value = ""; if (chkHide) chkHide.checked = false;
+      buildFilters(); reset();
+    });
+    form.addEventListener("submit", function (e) { e.preventDefault(); state.q = input.value.trim(); reset(); });
+    input.addEventListener("input", function () { state.q = input.value.trim(); reset(); });
     moreBtn.addEventListener("click", function () { state.limit += CONFIG.jobsPerPage; render(); });
+    document.addEventListener("mnc-saved-changed", function () { if (state.saved) render(); else if (btnSaved) btnSaved.textContent = "Saved jobs (" + getSaved().length + ")"; });
 
-    loadJobs().then(function (jobs) { state.jobs = jobs; buildChips(); render(); }).catch(function () { loadError(grid); });
+    loadJobs().then(function (jobs) { state.jobs = jobs; buildFilters(); render(); }).catch(function () { loadError(grid); });
   }
 
   /* ---------- Job details page ---------- */
@@ -492,7 +622,7 @@
   function initSubPopup() {
     if (!subOn() || isSubscribed()) return false;
     var path = location.pathname;
-    if (/sql-interview-questions-pdf|refund-policy|resume-builder|contact|privacy/.test(path)) return false;
+    if (/sql-interview-questions-pdf|refund-policy|resume-builder|tools|sql-practice-quiz|resume-keyword-matcher|salary-hike-calculator|contact|privacy/.test(path)) return false;
     var KEY = "mnc_subpop_seen";
     try { var t = parseInt(localStorage.getItem(KEY) || "0", 10); if (t && Date.now() - t < 7 * 86400000) return false; } catch (e) {}
     setTimeout(function () {
@@ -513,7 +643,7 @@
   function initPromo() {
     if (initSubPopup()) return;
     var path = location.pathname;
-    if (/\/jobs\//.test(path) || /sql-interview-questions-pdf|refund-policy|resume-builder|contact|privacy/.test(path)) return;
+    if (/\/jobs\//.test(path) || /sql-interview-questions-pdf|refund-policy|resume-builder|tools|sql-practice-quiz|resume-keyword-matcher|salary-hike-calculator|contact|privacy/.test(path)) return;
     var KEY = "mnc_promo_seen";
     try { var t = parseInt(localStorage.getItem(KEY) || "0", 10); if (t && Date.now() - t < 7 * 86400000) return; } catch (e) {}
     var inGuides = /\/guides\//.test(path);
@@ -538,5 +668,6 @@
     initTracking();
     initSubscribe();
     initPromo();
+    initSave(document);
   });
 })();
