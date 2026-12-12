@@ -1,561 +1,132 @@
-[
- {
-  "id": 1,
-  "topic": "Basics",
-  "q": "Which clause filters rows BEFORE they are grouped?",
-  "options": [
-   "HAVING",
-   "WHERE",
-   "ORDER BY",
-   "LIMIT"
-  ],
-  "answer": 1,
-  "explain": "WHERE filters individual rows before GROUP BY. HAVING filters the groups after aggregation."
- },
- {
-  "id": 2,
-  "topic": "Basics",
-  "q": "What does SELECT DISTINCT do?",
-  "options": [
-   "Sorts the result",
-   "Removes duplicate rows from the result",
-   "Counts the rows",
-   "Deletes duplicate rows from the table"
-  ],
-  "answer": 1,
-  "explain": "DISTINCT removes duplicate rows from the query result only. It does not change the table."
- },
- {
-  "id": 3,
-  "topic": "Basics",
-  "q": "What does NULL = NULL evaluate to in SQL?",
-  "options": [
-   "TRUE",
-   "FALSE",
-   "NULL (unknown)",
-   "An error"
-  ],
-  "answer": 2,
-  "explain": "Comparing NULL with anything, even another NULL, gives unknown. Use IS NULL to test for NULL."
- },
- {
-  "id": 4,
-  "topic": "Basics",
-  "q": "Which is the correct way to find rows where phone is missing?",
-  "options": [
-   "WHERE phone = NULL",
-   "WHERE phone == NULL",
-   "WHERE phone IS NULL",
-   "WHERE phone = ''"
-  ],
-  "answer": 2,
-  "explain": "IS NULL is the only correct test for NULL. An empty string is a different value."
- },
- {
-  "id": 5,
-  "topic": "Basics",
-  "q": "What is the default sort order of ORDER BY?",
-  "options": [
-   "Descending",
-   "Ascending",
-   "Random",
-   "Alphabetical only"
-  ],
-  "answer": 1,
-  "explain": "ORDER BY sorts in ascending order unless you add DESC."
- },
- {
-  "id": 6,
-  "topic": "Basics",
-  "q": "Which pattern matches names that start with the letter A?",
-  "options": [
-   "LIKE '%A'",
-   "LIKE 'A%'",
-   "LIKE '%A%'",
-   "LIKE '_A'"
-  ],
-  "answer": 1,
-  "explain": "'A%' means A followed by any characters. '%A' would match names that end with A."
- },
- {
-  "id": 7,
-  "topic": "Basics",
-  "q": "How does COUNT(column) differ from COUNT(*)?",
-  "options": [
-   "No difference",
-   "COUNT(column) ignores NULL values in that column",
-   "COUNT(*) ignores NULL values",
-   "COUNT(column) counts only unique values"
-  ],
-  "answer": 1,
-  "explain": "COUNT(*) counts all rows. COUNT(column) counts only rows where that column is not NULL."
- },
- {
-  "id": 8,
-  "topic": "Basics",
-  "q": "Which command removes all rows but keeps the table structure, and cannot use a WHERE clause?",
-  "options": [
-   "DROP TABLE",
-   "TRUNCATE TABLE",
-   "ALTER TABLE",
-   "REMOVE TABLE"
-  ],
-  "answer": 1,
-  "explain": "TRUNCATE TABLE empties the table and keeps its definition. DROP TABLE removes the table itself."
- },
- {
-  "id": 9,
-  "topic": "Basics",
-  "q": "Is BETWEEN 10 AND 20 inclusive of 10 and 20?",
-  "options": [
-   "Yes, both ends are included",
-   "No, both ends are excluded",
-   "Only 10 is included",
-   "Only 20 is included"
-  ],
-  "answer": 0,
-  "explain": "BETWEEN includes both boundary values."
- },
- {
-  "id": 10,
-  "topic": "Basics",
-  "q": "Can a PRIMARY KEY column contain NULL?",
-  "options": [
-   "Yes, one NULL is allowed",
-   "Yes, many NULLs are allowed",
-   "No, it can never be NULL",
-   "Only in MySQL"
-  ],
-  "answer": 2,
-  "explain": "A primary key must be unique and NOT NULL."
- },
- {
-  "id": 11,
-  "topic": "Joins",
-  "q": "What does an INNER JOIN return?",
-  "options": [
-   "All rows from both tables",
-   "Only rows that have a match in both tables",
-   "All rows from the left table",
-   "Rows with no match"
-  ],
-  "answer": 1,
-  "explain": "INNER JOIN keeps only the rows where the join condition matches in both tables."
- },
- {
-  "id": 12,
-  "topic": "Joins",
-  "q": "What does a LEFT JOIN return?",
-  "options": [
-   "Only matching rows",
-   "All rows from the right table",
-   "All rows from the left table, with NULLs where the right table has no match",
-   "Only rows missing in the right table"
-  ],
-  "answer": 2,
-  "explain": "LEFT JOIN keeps every left-table row and fills right-table columns with NULL when there is no match."
- },
- {
-  "id": 13,
-  "topic": "Joins",
-  "q": "How do you find customers who have NO orders?",
-  "options": [
-   "INNER JOIN with WHERE o.id IS NULL",
-   "LEFT JOIN orders and filter WHERE o.id IS NULL",
-   "CROSS JOIN and filter by id",
-   "RIGHT JOIN with GROUP BY"
-  ],
-  "answer": 1,
-  "explain": "A LEFT JOIN from customers to orders, filtered on the orders key being NULL, gives customers without orders. NOT EXISTS also works."
- },
- {
-  "id": 14,
-  "topic": "Joins",
-  "q": "Table A has 3 rows and table B has 4 rows. How many rows does A CROSS JOIN B return?",
-  "options": [
-   "7",
-   "12",
-   "4",
-   "3"
-  ],
-  "answer": 1,
-  "explain": "A cross join returns every combination, so 3 x 4 = 12 rows."
- },
- {
-  "id": 15,
-  "topic": "Joins",
-  "q": "A self join is commonly used to:",
-  "options": [
-   "Join a table with itself, for example employees and their managers",
-   "Join three tables",
-   "Copy a table",
-   "Remove duplicates"
-  ],
-  "answer": 0,
-  "explain": "In a self join the same table is used twice with different aliases, such as employee and manager."
- },
- {
-  "id": 16,
-  "topic": "Joins",
-  "q": "Which popular database does NOT support FULL OUTER JOIN directly?",
-  "options": [
-   "PostgreSQL",
-   "SQL Server",
-   "MySQL",
-   "Oracle"
-  ],
-  "answer": 2,
-  "explain": "MySQL has no FULL OUTER JOIN. You can combine LEFT JOIN and RIGHT JOIN with UNION."
- },
- {
-  "id": 17,
-  "topic": "Joins",
-  "q": "Table A ids are 1, 2, 3 and table B ids are 2, 3, 4. How many rows does an INNER JOIN on id return?",
-  "options": [
-   "1",
-   "2",
-   "3",
-   "4"
-  ],
-  "answer": 1,
-  "explain": "Only ids 2 and 3 exist in both tables, so 2 rows."
- },
- {
-  "id": 18,
-  "topic": "Group By & Aggregates",
-  "q": "What is the difference between WHERE and HAVING?",
-  "options": [
-   "They are the same",
-   "WHERE filters rows before grouping, HAVING filters groups after aggregation",
-   "HAVING filters rows before grouping",
-   "WHERE works only with joins"
-  ],
-  "answer": 1,
-  "explain": "Use WHERE for row conditions and HAVING for conditions on aggregates like COUNT or SUM."
- },
- {
-  "id": 19,
-  "topic": "Group By & Aggregates",
-  "q": "What does SELECT dept, COUNT(*) FROM employees GROUP BY dept return?",
-  "options": [
-   "One row in total",
-   "One row per department with its employee count",
-   "All employees",
-   "Only the largest department"
-  ],
-  "answer": 1,
-  "explain": "GROUP BY creates one output row per distinct department."
- },
- {
-  "id": 20,
-  "topic": "Group By & Aggregates",
-  "q": "What is AVG of the values 10, 20 and NULL?",
-  "options": [
-   "10",
-   "15",
-   "20",
-   "NULL"
-  ],
-  "answer": 1,
-  "explain": "AVG ignores NULL, so it is (10 + 20) / 2 = 15."
- },
- {
-  "id": 21,
-  "topic": "Group By & Aggregates",
-  "q": "Which query finds duplicate email addresses?",
-  "options": [
-   "SELECT email FROM users WHERE COUNT(*) > 1",
-   "SELECT email FROM users GROUP BY email HAVING COUNT(*) > 1",
-   "SELECT DISTINCT email FROM users",
-   "SELECT email FROM users ORDER BY email"
-  ],
-  "answer": 1,
-  "explain": "Group by email and keep groups that appear more than once with HAVING COUNT(*) > 1."
- },
- {
-  "id": 22,
-  "topic": "Group By & Aggregates",
-  "q": "What is the logical order in which a SELECT query is processed?",
-  "options": [
-   "SELECT, FROM, WHERE, GROUP BY",
-   "FROM, WHERE, GROUP BY, HAVING, SELECT, ORDER BY",
-   "WHERE, FROM, SELECT, ORDER BY",
-   "GROUP BY, FROM, WHERE, SELECT"
-  ],
-  "answer": 1,
-  "explain": "FROM and joins run first, then WHERE, GROUP BY, HAVING, SELECT and finally ORDER BY."
- },
- {
-  "id": 23,
-  "topic": "Group By & Aggregates",
-  "q": "Can you use a column alias created in SELECT inside the WHERE clause (standard SQL)?",
-  "options": [
-   "Yes, always",
-   "No, because WHERE is processed before SELECT",
-   "Only with GROUP BY",
-   "Only in subqueries"
-  ],
-  "answer": 1,
-  "explain": "WHERE runs before SELECT, so the alias does not exist yet. Repeat the expression or use a subquery or CTE."
- },
- {
-  "id": 24,
-  "topic": "Subqueries & Sets",
-  "q": "Which query returns the second highest salary without window functions?",
-  "options": [
-   "SELECT MAX(salary) FROM e WHERE salary < (SELECT MAX(salary) FROM e)",
-   "SELECT MIN(salary) FROM e",
-   "SELECT salary FROM e LIMIT 2",
-   "SELECT SUM(salary) FROM e"
-  ],
-  "answer": 0,
-  "explain": "Find the maximum among salaries that are lower than the overall maximum."
- },
- {
-  "id": 25,
-  "topic": "Subqueries & Sets",
-  "q": "EXISTS in a subquery returns TRUE when:",
-  "options": [
-   "The subquery returns at least one row",
-   "The subquery returns NULL",
-   "The subquery returns exactly one row",
-   "The subquery returns zero rows"
-  ],
-  "answer": 0,
-  "explain": "EXISTS only checks whether any row is returned."
- },
- {
-  "id": 26,
-  "topic": "Subqueries & Sets",
-  "q": "What is a correlated subquery?",
-  "options": [
-   "A subquery that runs only once",
-   "A subquery that refers to columns of the outer query",
-   "A subquery with GROUP BY",
-   "A subquery in the FROM clause"
-  ],
-  "answer": 1,
-  "explain": "A correlated subquery depends on the outer query row, so it is evaluated for each outer row."
- },
- {
-  "id": 27,
-  "topic": "Subqueries & Sets",
-  "q": "What happens with NOT IN (subquery) if the subquery returns a NULL value?",
-  "options": [
-   "It works normally",
-   "It returns no rows",
-   "It returns all rows",
-   "It raises an error"
-  ],
-  "answer": 1,
-  "explain": "x NOT IN (1, NULL) is never TRUE, so no rows are returned. Use NOT EXISTS or filter out NULLs."
- },
- {
-  "id": 28,
-  "topic": "Subqueries & Sets",
-  "q": "What is the difference between UNION and UNION ALL?",
-  "options": [
-   "UNION removes duplicate rows, UNION ALL keeps them",
-   "UNION ALL removes duplicates",
-   "They are identical",
-   "UNION works only on one table"
-  ],
-  "answer": 0,
-  "explain": "UNION removes duplicates, which costs extra work. UNION ALL keeps every row and is faster."
- },
- {
-  "id": 29,
-  "topic": "Window Functions",
-  "q": "Salaries are 100, 100 and 90. What does RANK() give, ordered by salary descending?",
-  "options": [
-   "1, 2, 3",
-   "1, 1, 2",
-   "1, 1, 3",
-   "1, 2, 2"
-  ],
-  "answer": 2,
-  "explain": "RANK gives ties the same rank and then skips numbers, so the result is 1, 1, 3."
- },
- {
-  "id": 30,
-  "topic": "Window Functions",
-  "q": "Salaries are 100, 100 and 90. What does DENSE_RANK() give, ordered by salary descending?",
-  "options": [
-   "1, 1, 2",
-   "1, 1, 3",
-   "1, 2, 3",
-   "1, 2, 2"
-  ],
-  "answer": 0,
-  "explain": "DENSE_RANK gives ties the same rank without skipping, so the result is 1, 1, 2."
- },
- {
-  "id": 31,
-  "topic": "Window Functions",
-  "q": "What does PARTITION BY do in a window function?",
-  "options": [
-   "Removes duplicate rows",
-   "Splits rows into groups for the calculation without collapsing the rows",
-   "Sorts the final result",
-   "Joins two tables"
-  ],
-  "answer": 1,
-  "explain": "PARTITION BY defines the groups for the window function while every row stays in the output."
- },
- {
-  "id": 32,
-  "topic": "Window Functions",
-  "q": "Which function returns the value from the previous row?",
-  "options": [
-   "LEAD()",
-   "LAG()",
-   "FIRST_VALUE()",
-   "NTILE()"
-  ],
-  "answer": 1,
-  "explain": "LAG looks backward at a previous row. LEAD looks forward."
- },
- {
-  "id": 33,
-  "topic": "Window Functions",
-  "q": "Which expression gives a running total of amount ordered by date?",
-  "options": [
-   "SUM(amount) OVER (ORDER BY date)",
-   "SUM(amount) GROUP BY date",
-   "COUNT(amount) OVER ()",
-   "MAX(amount) OVER (ORDER BY date)"
-  ],
-  "answer": 0,
-  "explain": "A SUM window with ORDER BY accumulates the total row by row."
- },
- {
-  "id": 34,
-  "topic": "Window Functions",
-  "q": "To get the top 3 salaries per department, why do you usually need a subquery or CTE?",
-  "options": [
-   "Window functions cannot be used with PARTITION BY",
-   "WHERE is processed before window functions, so you cannot filter on the rank in the same query level",
-   "Window functions only work in HAVING",
-   "SQL does not allow ORDER BY in windows"
-  ],
-  "answer": 1,
-  "explain": "Compute DENSE_RANK in a subquery or CTE, then filter on it in the outer query."
- },
- {
-  "id": 35,
-  "topic": "Window Functions",
-  "q": "Which function gives every row a unique sequential number, even for ties?",
-  "options": [
-   "RANK()",
-   "DENSE_RANK()",
-   "ROW_NUMBER()",
-   "NTILE()"
-  ],
-  "answer": 2,
-  "explain": "ROW_NUMBER gives each row a distinct number, so ties get different numbers."
- },
- {
-  "id": 36,
-  "topic": "General Concepts",
-  "q": "A CTE (common table expression) starts with which keyword?",
-  "options": [
-   "TEMP",
-   "WITH",
-   "CTE",
-   "DECLARE"
-  ],
-  "answer": 1,
-  "explain": "WITH name AS (SELECT ...) defines a CTE that you can use in the main query."
- },
- {
-  "id": 37,
-  "topic": "General Concepts",
-  "q": "What is the main purpose of an index?",
-  "options": [
-   "Store backups",
-   "Make reads and searches faster, at some cost to writes",
-   "Encrypt data",
-   "Enforce foreign keys"
-  ],
-  "answer": 1,
-  "explain": "Indexes speed up lookups but add overhead to INSERT, UPDATE and DELETE."
- },
- {
-  "id": 38,
-  "topic": "General Concepts",
-  "q": "What does the A in ACID stand for?",
-  "options": [
-   "Availability",
-   "Atomicity",
-   "Accuracy",
-   "Aggregation"
-  ],
-  "answer": 1,
-  "explain": "Atomicity means a transaction either completes fully or not at all."
- },
- {
-  "id": 39,
-  "topic": "General Concepts",
-  "q": "What is the main goal of normalization?",
-  "options": [
-   "Reduce data redundancy and improve consistency",
-   "Make queries slower",
-   "Increase the number of tables always",
-   "Remove primary keys"
-  ],
-  "answer": 0,
-  "explain": "Normalization organizes data to reduce duplication and update problems."
- },
- {
-  "id": 40,
-  "topic": "General Concepts",
-  "q": "What does COALESCE(a, b, c) return?",
-  "options": [
-   "The largest value",
-   "The first value that is not NULL",
-   "The sum of values",
-   "Always a"
-  ],
-  "answer": 1,
-  "explain": "COALESCE returns the first non-NULL argument from left to right."
- },
- {
-  "id": 41,
-  "topic": "General Concepts",
-  "q": "What is CASE WHEN used for?",
-  "options": [
-   "Conditional logic inside a query",
-   "Creating tables",
-   "Joining tables",
-   "Sorting rows"
-  ],
-  "answer": 0,
-  "explain": "CASE WHEN works like if-else and returns different values based on conditions."
- },
- {
-  "id": 42,
-  "topic": "General Concepts",
-  "q": "A foreign key is a column that:",
-  "options": [
-   "Must be unique in its own table",
-   "References the primary key of another table",
-   "Is always NULL",
-   "Replaces the primary key"
-  ],
-  "answer": 1,
-  "explain": "A foreign key links rows to a parent table and keeps the data consistent."
- },
- {
-  "id": 43,
-  "topic": "General Concepts",
-  "q": "Which keyword limits the number of rows returned in SQL Server (instead of LIMIT)?",
-  "options": [
-   "ROWNUM",
-   "TOP",
-   "FETCH only",
-   "MAX"
-  ],
-  "answer": 1,
-  "explain": "SQL Server uses SELECT TOP n. MySQL and PostgreSQL use LIMIT. Oracle uses FETCH FIRST."
- }
-]
+/* MNC JobsHub - SQL practice quiz (vanilla JS). Scores are stored only in this browser. */
+(function () {
+  "use strict";
+  var root = document.getElementById("quiz-app");
+  var dataEl = document.getElementById("quiz-data");
+  if (!root || !dataEl) return;
+  var ALL = [];
+  try { ALL = JSON.parse(dataEl.textContent); } catch (e) { root.textContent = "Could not load the quiz."; return; }
+  var HKEY = "mnc_quiz_history", TKEY = "mnc_quiz_topics";
+  var topics = [];
+  ALL.forEach(function (q) { if (topics.indexOf(q.topic) === -1) topics.push(q.topic); });
+
+  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  function load(k, d) { try { var v = JSON.parse(localStorage.getItem(k) || "null"); return v == null ? d : v; } catch (e) { return d; } }
+  function save(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+  function rng(seed) { var a = seed >>> 0; return function () { a |= 0; a = (a + 0x6D2B79F5) | 0; var t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
+  function shuffle(arr, r) { var a = arr.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(r() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  function ev(name, p) { if (typeof window.gtag === "function") { try { window.gtag("event", name, p || {}); } catch (e) {} } }
+
+  var S = null; // running quiz
+
+  function start(mode, topic) {
+    var r = Math.random, list;
+    if (mode === "daily") {
+      var d = new Date(); var seed = d.getFullYear() * 10000 + (d.getMonth() + 1) * 100 + d.getDate();
+      list = shuffle(ALL, rng(seed)).slice(0, 10);
+    } else if (mode === "full") {
+      list = shuffle(ALL, r);
+    } else {
+      var pool = topic && topic !== "All" ? ALL.filter(function (q) { return q.topic === topic; }) : ALL;
+      list = shuffle(pool, r).slice(0, 10);
+    }
+    // shuffle the options of every question, keeping track of the correct one
+    list = list.map(function (q) {
+      var idx = shuffle(q.options.map(function (_, i) { return i; }), r);
+      return { id: q.id, topic: q.topic, q: q.q, explain: q.explain, options: idx.map(function (i) { return q.options[i]; }), answer: idx.indexOf(q.answer) };
+    });
+    S = { mode: mode, topic: topic || "All", list: list, i: 0, score: 0, answered: false, byTopic: {} };
+    ev("quiz_start", { mode: mode });
+    question();
+  }
+
+  function home() {
+    S = null;
+    var hist = load(HKEY, []), tp = load(TKEY, {});
+    var weak = Object.keys(tp).map(function (t) { return { t: t, p: tp[t].t ? tp[t].c / tp[t].t : 1, n: tp[t].t }; })
+      .filter(function (x) { return x.n >= 3 && x.p < 0.7; }).sort(function (a, b) { return a.p - b.p; });
+    var h = '<div class="quiz-card"><h2>Choose how you want to practise</h2><div class="quiz-modes">' +
+      '<button class="btn btn-primary" data-mode="daily" type="button">Daily challenge (10 questions)</button>' +
+      '<button class="btn btn-outline" data-mode="full" type="button">Full test (' + ALL.length + " questions)</button></div>" +
+      '<p class="muted small" style="margin:14px 0 6px">Or practise one topic (10 random questions):</p><div class="filters">' +
+      topics.map(function (t) { return '<button class="chip" type="button" data-mode="topic" data-topic="' + esc(t) + '">' + esc(t) + "</button>"; }).join("") + "</div></div>";
+    if (weak.length) {
+      h += '<div class="quiz-card"><h3>Your weak topics</h3><p class="muted small">Based on your past answers in this browser. Practise these next:</p><div class="filters">' +
+        weak.map(function (w) { return '<button class="chip" type="button" data-mode="topic" data-topic="' + esc(w.t) + '">' + esc(w.t) + " (" + Math.round(w.p * 100) + "%)</button>"; }).join("") + "</div></div>";
+    }
+    if (hist.length) {
+      h += '<div class="quiz-card"><h3>Your recent scores</h3><ul class="quiz-hist">' + hist.slice(-6).reverse().map(function (x) {
+        return "<li><span>" + esc(x.date) + " &middot; " + esc(x.label) + "</span><strong>" + x.score + " / " + x.total + "</strong></li>";
+      }).join("") + '</ul><button class="btn btn-outline btn-sm" type="button" id="quiz-reset">Clear my history</button></div>';
+    }
+    root.innerHTML = h;
+  }
+
+  function question() {
+    var q = S.list[S.i], n = S.list.length;
+    S.answered = false;
+    root.innerHTML = '<div class="quiz-card"><div class="quiz-top"><span>Question ' + (S.i + 1) + " of " + n + '</span><span class="tag">' + esc(q.topic) + "</span></div>" +
+      '<div class="quiz-bar"><span style="width:' + Math.round((S.i / n) * 100) + '%"></span></div>' +
+      "<h2 class=\"quiz-q\">" + esc(q.q) + '</h2><div class="quiz-opts">' +
+      q.options.map(function (o, i) { return '<button type="button" class="quiz-opt" data-i="' + i + '">' + esc(o) + "</button>"; }).join("") +
+      '</div><div id="quiz-fb" aria-live="polite"></div></div>';
+  }
+
+  function answer(i) {
+    if (S.answered) return;
+    S.answered = true;
+    var q = S.list[S.i], ok = i === q.answer;
+    if (ok) S.score++;
+    var b = S.byTopic[q.topic] || (S.byTopic[q.topic] = { c: 0, t: 0 });
+    b.t++; if (ok) b.c++;
+    var opts = root.querySelectorAll(".quiz-opt");
+    for (var k = 0; k < opts.length; k++) {
+      opts[k].disabled = true;
+      if (k === q.answer) opts[k].classList.add("right");
+      else if (k === i) opts[k].classList.add("wrong");
+    }
+    var last = S.i === S.list.length - 1;
+    document.getElementById("quiz-fb").innerHTML = '<p class="quiz-fb ' + (ok ? "ok" : "bad") + '"><strong>' + (ok ? "Correct." : "Not quite.") + "</strong> " + esc(q.explain) +
+      '</p><button type="button" class="btn btn-primary" id="quiz-next">' + (last ? "See my result" : "Next question") + "</button>";
+  }
+
+  function finish() {
+    var n = S.list.length, pct = Math.round((S.score / n) * 100);
+    var label = S.mode === "daily" ? "Daily challenge" : S.mode === "full" ? "Full test" : S.topic;
+    var hist = load(HKEY, []);
+    hist.push({ date: new Date().toLocaleDateString("en-IN", { day: "numeric", month: "short" }), label: label, score: S.score, total: n });
+    save(HKEY, hist.slice(-20));
+    var tp = load(TKEY, {});
+    Object.keys(S.byTopic).forEach(function (t) {
+      var x = tp[t] || { c: 0, t: 0 }; x.c += S.byTopic[t].c; x.t += S.byTopic[t].t; tp[t] = x;
+    });
+    save(TKEY, tp);
+    ev("quiz_complete", { mode: S.mode, score: S.score, total: n });
+    var msg = pct >= 80 ? "Great work. You are ready for most fresher SQL rounds." : pct >= 50 ? "Good start. Review the explanations and try again." : "Keep practising. Start with the basics and joins.";
+    var rows = Object.keys(S.byTopic).map(function (t) {
+      var b = S.byTopic[t]; return "<li><span>" + esc(t) + "</span><strong>" + b.c + " / " + b.t + "</strong></li>";
+    }).join("");
+    var weak = Object.keys(S.byTopic).filter(function (t) { return S.byTopic[t].c / S.byTopic[t].t < 0.7; });
+    root.innerHTML = '<div class="quiz-card"><h2>Your score: ' + S.score + " / " + n + " (" + pct + "%)</h2><p>" + msg + '</p><ul class="quiz-hist">' + rows + "</ul>" +
+      (weak.length ? "<p><strong>Practise next:</strong> " + weak.map(esc).join(", ") + ".</p>" : "") +
+      '<div class="quiz-modes"><button class="btn btn-primary" type="button" data-mode="' + S.mode + '" data-topic="' + esc(S.topic) + '">Try again</button>' +
+      '<button class="btn btn-outline" type="button" id="quiz-home">Choose another quiz</button></div></div>' +
+      '<div class="quiz-card"><h3>What next?</h3><div class="resource-list">' +
+      '<a class="resource" href="sql-jobs.html"><strong>SQL jobs</strong><small>See openings that ask for SQL</small></a>' +
+      '<a class="resource" href="data-analyst-jobs.html"><strong>Data analyst jobs</strong><small>Apply with your new skills</small></a>' +
+      '<a class="resource" href="resume-builder.html"><strong>Free resume builder</strong><small>Add SQL to your ATS resume</small></a>' +
+      (window.__QUIZ_PDF ? '<a class="resource" href="' + window.__QUIZ_PDF.url + '"><strong>' + esc(window.__QUIZ_PDF.name) + '</strong><small>More questions with answers</small></a>' : "") +
+      "</div></div>";
+  }
+
+  root.addEventListener("click", function (e) {
+    var t = e.target;
+    if (!t.closest) return;
+    var m = t.closest("[data-mode]"); if (m) { start(m.getAttribute("data-mode"), m.getAttribute("data-topic")); return; }
+    var o = t.closest(".quiz-opt"); if (o) { answer(parseInt(o.getAttribute("data-i"), 10)); return; }
+    if (t.closest("#quiz-next")) { if (S.i === S.list.length - 1) finish(); else { S.i++; question(); } return; }
+    if (t.closest("#quiz-home")) { home(); return; }
+    if (t.closest("#quiz-reset")) { save(HKEY, []); save(TKEY, {}); home(); }
+  });
+  home();
+})();
