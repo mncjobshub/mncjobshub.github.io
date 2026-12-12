@@ -1114,8 +1114,7 @@ def update_root_pages():
             s = s.replace('<a href="guides/index.html">Guides</a>\n', '<a href="guides/index.html">Guides</a>\n        <a href="tools.html">Free Tools</a>\n', 1) if 'href="tools.html">Free Tools' not in s else s
             s = s.replace('<li><a href="resume-builder.html">Free Resume Builder</a></li>', '<li><a href="tools.html">Free Career Tools</a></li>\n            <li><a href="resume-builder.html">Free Resume Builder</a></li>\n            <li><a href="sql-practice-quiz.html">SQL Practice Quiz</a></li>', 1)
         if name == "index.html":
-            live_first = [j for j in JOBS if not is_expired(j)] + [j for j in JOBS if is_expired(j)]
-            s = replace_block(s, "JOBS", "".join(card(j, "") for j in live_first[:12]))
+            s = replace_block(s, "JOBS", "".join(card(j, "") for j in JOBS[:12]))
             s = replace_block(s, "TOOLS", tools_strip(""))
             cat_links = "".join('<a class="chip" href="%s.html">%s <span class="muted">(%d)</span></a>' % (
                 c["slug"], esc(c["h1"]), len(c["jobs"])) for c in LIVE_CATS)
