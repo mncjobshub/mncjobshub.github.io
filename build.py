@@ -301,7 +301,7 @@ def promo_box(prefix):
         esc(PRODUCT["name"]), PRODUCT["questions"], PRODUCT["pages"], esc(PRODUCT["price"]), product_url(prefix))
 
 
-HERO_CSS = '.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:28px;align-items:start}.hero-shop{background:#fff;color:var(--ink);border-radius:var(--radius);padding:18px 20px;box-shadow:0 12px 32px rgba(0,0,0,.25);border-top:5px solid var(--orange)}.hero-shop h2{font-size:1.15rem;margin:10px 0 4px;color:var(--blue-900)}.hero-shop p{color:var(--muted);font-size:.9rem;margin:0}.hero-shop .shop-badge{display:inline-block;background:#dcfce7;color:#166534;border-radius:999px;padding:3px 10px;font-size:.78rem;font-weight:700}.hero-shop .shop-price{font-size:2rem;font-weight:800;color:var(--blue-900);margin:10px 0}.hero-shop .shop-price small{font-size:.8rem;font-weight:500;color:var(--muted)}.hero-shop .btn{display:block;text-align:center}.hero-shop .shop-note{font-size:.78rem;margin-top:10px}@media(max-width:820px){.hero-grid{grid-template-columns:1fr}}'
+HERO_CSS = '.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:28px;align-items:start}.hero-shop{background:#fff;color:var(--ink);border-radius:var(--radius);padding:18px 20px;box-shadow:0 12px 32px rgba(0,0,0,.25);border-top:5px solid var(--orange)}.hero-shop h2{font-size:1.15rem;margin:10px 0 4px;color:var(--blue-900)}.hero-shop p{color:var(--muted);font-size:.9rem;margin:0}.hero-shop .shop-badge{display:inline-block;background:#dcfce7;color:#166534;border-radius:999px;padding:3px 10px;font-size:.78rem;font-weight:700}.hero-shop .shop-price{font-size:2rem;font-weight:800;color:var(--blue-900);margin:10px 0}.hero-shop .shop-price small{font-size:.8rem;font-weight:500;color:var(--muted)}.hero-shop .btn{display:block;text-align:center}.hero-shop .shop-note{font-size:.78rem;margin-top:10px}@media(max-width:820px){.hero-grid{grid-template-columns:minmax(0,1fr)}.hero-cta{flex-wrap:wrap}}'
 
 
 def hero_shop(prefix):
@@ -508,6 +508,100 @@ def build_resume_page():
     write(P(path), page)
 
 
+# ------------------------------------------------------------------ free tools and quiz
+TOOL_LIST = [
+    ("resume-builder.html", "Free ATS Resume Builder", "25 single-column templates. Download as PDF."),
+    ("sql-practice-quiz.html", "SQL Practice Quiz", "43 interview MCQs with explanations and a daily challenge."),
+    ("resume-keyword-matcher.html", "Resume Keyword Matcher", "Compare your resume with a job description."),
+    ("salary-hike-calculator.html", "Salary Hike and Notice Period Calculator", "New CTC, hike percentage and last working day."),
+]
+
+
+def tools_strip(prefix):
+    links = "".join('<a class="tool-link" href="%s%s"><strong>%s</strong><small>%s</small></a>' % (prefix, h, esc(t), esc(d)) for h, t, d in TOOL_LIST)
+    return '<section class="section" id="tools"><div class="section-head"><h2>Free Tools for Job Seekers</h2></div><div class="tool-grid">%s</div></section>' % links
+
+
+def tool_page(path, title, desc, h1, lead, inner, faqs, scripts="", extra_head="", active="tools"):
+    prefix = ""
+    url = BASE + "/" + path
+    ld_obj = [{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": BASE + "/"},
+        {"@type": "ListItem", "position": 2, "name": "Free Tools", "item": BASE + "/tools.html"},
+        {"@type": "ListItem", "position": 3, "name": h1, "item": url}]}]
+    if faqs:
+        ld_obj.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs]})
+    extra = extra_head + "\n  ".join(ld(o) for o in ld_obj)
+    faq_html = ('<h2>Frequently asked questions</h2><div class="faq">%s</div>' % "".join(
+        "<details><summary>%s</summary><p>%s</p></details>" % (esc(q), esc(a)) for q, a in faqs)) if faqs else ""
+    others = "".join('<a class="tool-link" href="%s"><strong>%s</strong><small>%s</small></a>' % (h, esc(t), esc(d)) for h, t, d in TOOL_LIST if h != path)
+    main = ('  <main id="main">\n    <section class="page-hero"><div class="container"><h1>%s</h1><p>%s</p></div></section>\n'
+            '    <div class="container section">%s<article class="prose panel" style="margin-top:24px">%s</article>'
+            '<h2 style="margin-top:28px">More free tools</h2><div class="tool-grid">%s</div></div>\n  </main>\n') % (esc(h1), esc(lead), inner, faq_html, others)
+    page = head(prefix, title, desc, path, "website", extra) + "<body>\n" + header(prefix, active) + main + footer(prefix).replace(
+        '<script src="assets/app.js" defer></script>', scripts + '<script src="assets/app.js" defer></script>', 1)
+    write(P(path), page)
+
+
+def build_tools_pages():
+    # hub
+    links = "".join('<a class="tool-link" href="%s"><strong>%s</strong><small>%s</small></a>' % (h, esc(t), esc(d)) for h, t, d in TOOL_LIST)
+    hub_faq = [("Are these tools free?", "Yes. All tools are free to use, with no signup."),
+               ("Is my data stored on your server?", "No. Everything you type stays in your browser. Quiz scores and resume drafts are saved only on your own device.")]
+    tool_page("tools.html", "Free Career Tools for Job Seekers in India", "Free ATS resume builder, SQL practice quiz, resume keyword matcher and salary hike calculator. No signup needed.",
+              "Free Career Tools", "Practise, build your resume and plan your next job move. No signup, no payment.",
+              '<div class="tool-grid">%s</div>' % links, hub_faq, active="tools")
+
+    # SQL quiz
+    quiz = read_json(P("src", "sql-quiz.json"))
+    topics = []
+    for q in quiz:
+        if q["topic"] not in topics:
+            topics.append(q["topic"])
+    pdf_js = ""
+    if PRODUCT:
+        pdf_js = '<script>window.__QUIZ_PDF=%s;</script>' % json.dumps({"url": product_url(""), "name": PRODUCT["name"]})
+    data = json.dumps(quiz, ensure_ascii=False).replace("</", "<\\/")
+    inner = ('<div id="quiz-app"><p class="muted">Loading the quiz...</p></div><noscript><div class="notice">Please enable JavaScript to use the quiz.</div></noscript>'
+             '<script type="application/json" id="quiz-data">%s</script>%s') % (data, pdf_js)
+    faqs = [("How many questions are in the quiz?", "There are %d multiple choice SQL questions on %s. The daily challenge picks 10 of them." % (len(quiz), ", ".join(t.lower() for t in topics))),
+            ("Do I see the answers?", "Yes. After each question you see whether you were right and a short explanation."),
+            ("Is my score saved?", "Your scores and weak topics are saved only in this browser. We do not collect them."),
+            ("Is this enough to clear a fresher SQL interview?", "It covers the most common basics. For SQL interviews also practise writing queries on real data, especially joins, GROUP BY and window functions.")]
+    tool_page("sql-practice-quiz.html", "Free SQL Interview Quiz: %d MCQs with Answers" % len(quiz),
+              "Practise SQL interview questions free. %d multiple choice questions on joins, GROUP BY, subqueries and window functions, with explanations and a daily challenge." % len(quiz),
+              "Free SQL Practice Quiz", "Test yourself with %d SQL interview questions. See your score, weak topics and explanations." % len(quiz),
+              inner, faqs, scripts='<script src="assets/quiz.js" defer></script>\n  ')
+
+    # keyword matcher
+    km = ('<div class="two-col"><div class="tool-card"><label for="km-jd">1. Paste the job description</label><textarea id="km-jd" placeholder="Paste the full job description here"></textarea></div>'
+          '<div class="tool-card"><label for="km-cv">2. Paste your resume text</label><textarea id="km-cv" placeholder="Paste your resume text here"></textarea></div></div>'
+          '<button type="button" id="km-run" class="btn btn-primary btn-lg">Compare</button><div id="km-out" class="tool-card tool-out" aria-live="polite">Your result will appear here.</div>')
+    kfaq = [("How does the matcher work?", "It looks for common skill keywords in the job description and checks whether the same words appear in your resume. It also lists other words repeated in the job description."),
+            ("Is the percentage my real ATS score?", "No. Each company uses its own system. The percentage only shows how many of the skills named in the job description also appear in your resume."),
+            ("Should I add every missing keyword?", "No. Add only skills you really have, and show them with projects or results."),
+            ("Is my resume uploaded?", "No. The comparison runs in your browser and nothing is sent to any server.")]
+    tool_page("resume-keyword-matcher.html", "Free Resume Keyword Matcher: Compare Resume with Job Description",
+              "Paste a job description and your resume to see which skills match and which are missing. Free, private and runs in your browser.",
+              "Resume Keyword Matcher", "Find the skills a job asks for that are missing from your resume.", km, kfaq, scripts='<script src="assets/tools.js" defer></script>\n  ')
+
+    # salary
+    sh = ('<div class="two-col"><div class="tool-card"><h2>New CTC after a hike</h2><label for="sh-cur">Current CTC (lakhs per year)</label><input id="sh-cur" type="number" min="0" step="0.1" placeholder="e.g. 6">'
+          '<label for="sh-hike">Hike (%)</label><input id="sh-hike" type="number" min="0" step="0.5" placeholder="e.g. 30"><button class="btn btn-primary" type="button" id="sh-new">Calculate new CTC</button><div id="sh-out1" class="tool-out" aria-live="polite"></div></div>'
+          '<div class="tool-card"><h2>Hike percentage of an offer</h2><label for="sh-old">Current CTC (lakhs per year)</label><input id="sh-old" type="number" min="0" step="0.1" placeholder="e.g. 6">'
+          '<label for="sh-offer">New offer CTC (lakhs per year)</label><input id="sh-offer" type="number" min="0" step="0.1" placeholder="e.g. 8"><button class="btn btn-primary" type="button" id="sh-pct">Calculate hike %</button><div id="sh-out2" class="tool-out" aria-live="polite"></div></div></div>'
+          '<div class="tool-card"><h2>Notice period: last working day</h2><div class="two-col"><div><label for="sh-date">Resignation date</label><input id="sh-date" type="date"></div>'
+          '<div><label for="sh-days">Notice period (days)</label><input id="sh-days" type="number" min="0" step="1" value="60"></div></div>'
+          '<button class="btn btn-primary" type="button" id="sh-notice">Find last working day</button><div id="sh-out3" class="tool-out" aria-live="polite"></div></div>')
+    sfaq = [("Is CTC the same as in-hand salary?", "No. CTC is the total yearly cost to the company. In-hand salary is lower after PF, tax and other deductions, so this tool does not show take-home pay."),
+            ("How do I calculate hike percentage?", "Hike % = (new CTC - current CTC) / current CTC x 100."),
+            ("Does the notice period tool follow my company policy?", "It adds the notice days to your resignation date. Your offer letter and company policy decide the final date, including early release or buyout.")]
+    tool_page("salary-hike-calculator.html", "Salary Hike Calculator and Notice Period Calculator (India)",
+              "Calculate your new CTC after a hike, the hike percentage of a job offer and your last working day. Free, no signup.",
+              "Salary Hike and Notice Period Calculator", "Compare your CTC with an offer and plan your last working day.", sh, sfaq, scripts='<script src="assets/tools.js" defer></script>\n  ')
+
+
 # ------------------------------------------------------------------ guides
 def load_guides():
     guides = []
@@ -599,7 +693,7 @@ def header(prefix, active=""):
     </div>
   </header>
 """.format(p=prefix, name=esc(NAME), tg=esc(SITE["telegram"]),
-           home=a("index.html", "Home", "home"), guides=a("guides/index.html", "Guides", "guides"), resume=a("resume-builder.html", "Resume Builder", "resume"),
+           home=a("index.html", "Home", "home"), guides=a("guides/index.html", "Guides", "guides"), resume=a("tools.html", "Free Tools", "tools"),
            about=a("about.html", "About", "about"), contact=a("contact.html", "Contact", "contact"),
            privacy=a("privacy-policy.html", "Privacy", "privacy"))
 
@@ -630,7 +724,9 @@ def footer(prefix):
           <ul>
             <li><a href="{p}index.html">Home</a></li>
             <li><a href="{p}guides/index.html">Guides</a></li>
+            <li><a href="{p}tools.html">Free Career Tools</a></li>
             <li><a href="{p}resume-builder.html">Free Resume Builder</a></li>
+            <li><a href="{p}sql-practice-quiz.html">SQL Practice Quiz</a></li>
             <li><a href="{p}about.html">About Us</a></li>
             <li><a href="{p}contact.html">Contact Us</a></li>
             <li><a href="{p}privacy-policy.html">Privacy Policy &amp; Disclaimer</a></li>{refund}
@@ -726,11 +822,57 @@ def job_ld(j):
     return obj
 
 
-def related_jobs(j, n=3):
-    mine = set(j.get("tags", []))
-    rel = [o for o in JOBS if o["id"] != j["id"] and mine & set(o.get("tags", []))]
-    rel += [o for o in JOBS if o["id"] != j["id"] and o not in rel]
-    return rel[:n]
+def related_jobs(j, n=4):
+    mine_tags = set(j.get("tags", []))
+    mine_sk = {x.lower() for x in j.get("skills", [])}
+    city = str(j.get("location", "")).split(",")[0].strip().lower()
+    scored = []
+    for i, o in enumerate(JOBS):
+        if o["id"] == j["id"]:
+            continue
+        score = 0
+        if o["company"] == j["company"]:
+            score += 3
+        score += 2 * len(mine_sk & {x.lower() for x in o.get("skills", [])})
+        score += len(mine_tags & set(o.get("tags", [])))
+        if city and str(o.get("location", "")).split(",")[0].strip().lower() == city:
+            score += 2
+        if is_expired(o):
+            score -= 100
+        scored.append((-score, i, o))
+    scored.sort(key=lambda x: (x[0], x[1]))
+    return [o for _, _, o in scored[:n]]
+
+
+def prep_box(j, prefix):
+    sk = [x for x in j.get("skills", [])][:8]
+    tips = []
+    if sk:
+        tips.append("Use these keywords in your resume where they are true for you: %s." % ", ".join(sk))
+    tips.append("Match your resume headings and skills to the job description. Use numbers for results, for example &quot;cut report time by 30 percent&quot;.".replace("&quot;", '"'))
+    tips.append("Keep your resume to one page if you have under 3 years of experience, and save it as a PDF.")
+    low = " ".join(sk + j.get("tags", [])).lower()
+    links = ['<a class="btn btn-primary btn-sm" href="%sresume-builder.html">Build an ATS resume</a>' % prefix,
+             '<a class="btn btn-outline btn-sm" href="%sresume-keyword-matcher.html">Match your resume to this job</a>' % prefix]
+    if "sql" in low:
+        links.append('<a class="btn btn-outline btn-sm" href="%ssql-practice-quiz.html">Practise SQL questions</a>' % prefix)
+        if PRODUCT:
+            links.append('<a class="btn btn-outline btn-sm" href="%s">SQL interview PDF</a>' % product_url(prefix))
+    links.append('<a class="btn btn-outline btn-sm" href="%sguides/how-to-improve-resume-ats-score.html">ATS resume guide</a>' % prefix)
+    return ('<div class="prep-box"><h2>Prepare for this job</h2><ul>%s</ul><div class="prep-links">%s</div></div>' % (
+        "".join("<li>%s</li>" % esc(t) if i else "<li>%s</li>" % esc(t) for i, t in enumerate(tips)), "".join(links)))
+
+
+def verify_box(j):
+    bits = []
+    if j.get("jobId"):
+        bits.append("Job ID: <strong>%s</strong>" % esc(j["jobId"]))
+    if j.get("postedOn"):
+        bits.append("Listed on: <strong>%s</strong>" % esc(fmt(j["postedOn"])))
+    bits.append("Status: <strong>%s</strong>" % ("Closed" if is_expired(j) else "Open"))
+    subject = quote("Incorrect listing: %s - %s (%s)" % (j["company"], j["role"], j["id"]))
+    return ('<div class="verify-box">%s. Details are taken from the official company posting; always confirm on the official page before you apply. '
+            '<a href="mailto:%s?subject=%s">Report an incorrect listing</a></div>') % (" &middot; ".join(bits), esc(SITE["email"]), subject)
 
 
 def resources_html():
@@ -796,6 +938,7 @@ def build_job_page(j):
     apply_text = ("The last date for this job has passed. Join our Telegram channel for new jobs." if expired else
                   "Always apply on the company's official website. We never charge any fee.")
     apply_btn = "" if expired else '<a class="btn btn-primary btn-lg" href="%s" target="_blank" rel="noopener noreferrer nofollow">Apply Now &rarr;</a>' % esc(link)
+    apply_btn += ' <button type="button" class="save-btn" data-long="1" data-save-id="%s">Save job &#9825;</button>' % esc(j["id"])
     apply_box = ('<div class="apply-box"><h2>%s</h2><p>%s</p>%s<div class="social-cta">'
                  '<a class="btn btn-tg" data-telegram href="%s" target="_blank" rel="noopener">Join Telegram</a>'
                  '<a class="btn btn-ig" data-instagram href="%s" target="_blank" rel="noopener">Follow on Instagram</a>'
@@ -834,7 +977,7 @@ def build_job_page(j):
     main = ('<main id="main" class="container">%s<div class="job-layout"><article class="panel job-body">'
             '<div class="job-head">%s<div><h1>%s</h1><p class="company">%s</p></div></div>'
             '<div class="tags">%s</div><div class="info-grid">%s</div>%s%s%s%s%s</article>%s</div>%s</main>') % (
-        breadcrumb, logo_html(j, prefix), esc(j["role"]), esc(j["company"]), tags, info, AD % "job top", body,
+        breadcrumb, logo_html(j, prefix), esc(j["role"]), esc(j["company"]), tags, info, AD % "job top", verify_box(j) + body + prep_box(j, prefix),
         AD % "job middle", apply_box, warn, side, related)
 
     page = head(prefix, title, desc, path, "article", ld(job_ld(j)) + "\n  " + ld(crumbs_ld)) + "<body>\n" + header(prefix) + main + "\n" + footer(prefix)
@@ -966,11 +1109,14 @@ def update_root_pages():
         if PRODUCT and "refund-policy.html" not in s:
             s = s.replace('<li><a href="privacy-policy.html">Privacy Policy &amp; Disclaimer</a></li>',
                           '<li><a href="privacy-policy.html">Privacy Policy &amp; Disclaimer</a></li>\n            <li><a href="refund-policy.html">Refund &amp; Terms</a></li>', 1)
-        if "resume-builder.html" not in s:
-            s = s.replace('<a href="guides/index.html">Guides</a>\n', '<a href="guides/index.html">Guides</a>\n        <a href="resume-builder.html">Resume Builder</a>\n', 1)
-            s = s.replace('<li><a href="guides/index.html">Guides</a></li>', '<li><a href="guides/index.html">Guides</a></li>\n            <li><a href="resume-builder.html">Free Resume Builder</a></li>', 1)
+        if "tools.html" not in s:
+            s = s.replace('<a href="resume-builder.html">Resume Builder</a>', '<a href="tools.html">Free Tools</a>', 1)
+            s = s.replace('<a href="guides/index.html">Guides</a>\n', '<a href="guides/index.html">Guides</a>\n        <a href="tools.html">Free Tools</a>\n', 1) if 'href="tools.html">Free Tools' not in s else s
+            s = s.replace('<li><a href="resume-builder.html">Free Resume Builder</a></li>', '<li><a href="tools.html">Free Career Tools</a></li>\n            <li><a href="resume-builder.html">Free Resume Builder</a></li>\n            <li><a href="sql-practice-quiz.html">SQL Practice Quiz</a></li>', 1)
         if name == "index.html":
-            s = replace_block(s, "JOBS", "".join(card(j, "") for j in JOBS[:12]))
+            live_first = [j for j in JOBS if not is_expired(j)] + [j for j in JOBS if is_expired(j)]
+            s = replace_block(s, "JOBS", "".join(card(j, "") for j in live_first[:12]))
+            s = replace_block(s, "TOOLS", tools_strip(""))
             cat_links = "".join('<a class="chip" href="%s.html">%s <span class="muted">(%d)</span></a>' % (
                 c["slug"], esc(c["h1"]), len(c["jobs"])) for c in LIVE_CATS)
             s = replace_block(s, "CATS", cat_links)
@@ -987,7 +1133,7 @@ def update_root_pages():
 # ------------------------------------------------------------------ sitemap
 def build_sitemap():
     today = TODAY.isoformat()
-    rows = [("/", today, "daily", "1.0"), ("/resume-builder.html", today, "monthly", "0.8"), ("/about.html", None, None, "0.5"), ("/contact.html", None, None, "0.5"),
+    rows = [("/", today, "daily", "1.0"), ("/resume-builder.html", today, "monthly", "0.8"), ("/tools.html", today, "monthly", "0.7"), ("/sql-practice-quiz.html", today, "monthly", "0.8"), ("/resume-keyword-matcher.html", today, "monthly", "0.7"), ("/salary-hike-calculator.html", today, "monthly", "0.6"), ("/about.html", None, None, "0.5"), ("/contact.html", None, None, "0.5"),
             ("/privacy-policy.html", None, None, "0.3"), ("/guides/index.html", today, "weekly", "0.7")]
     rows += [("/%s.html" % c["slug"], today, "daily", "0.8") for c in LIVE_CATS]
     rows += [("/%s.html" % g["slug"], today, "daily", "0.8") for g in COMPANIES]
@@ -1079,6 +1225,7 @@ def main():
     build_product_page()
     build_policy_page()
     build_resume_page()
+    build_tools_pages()
     build_guides()
     update_root_pages()
     n = build_sitemap()
