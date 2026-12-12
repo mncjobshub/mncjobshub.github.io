@@ -296,15 +296,7 @@
 
     function render() {
       var list = state.jobs.filter(matches);
-      var grouped = !filtersOn();
-      var order = { fresher: 0, entry: 1, experienced: 2, closed: 3 };
-      if (grouped) {
-        list = list.map(function (j, i) { return { j: j, i: i, g: order[groupOf(j)] }; })
-          .sort(function (a, b) { return a.g - b.g || a.i - b.i; }).map(function (x) { return x.j; });
-      } else {
-        list = list.map(function (j, i) { return { j: j, i: i, g: isExpired(j) ? 1 : 0 }; })
-          .sort(function (a, b) { return a.g - b.g || a.i - b.i; }).map(function (x) { return x.j; });
-      }
+      var grouped = false; // newest job (first in jobs.json) is always shown first
       var shown = list.slice(0, state.limit);
       countEl.textContent = list.length + (list.length === 1 ? " job found" : " jobs found");
       if (btnClear) btnClear.hidden = !filtersOn();
