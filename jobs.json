@@ -2,6 +2,62 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "bank-of-america-manager-financial-crime-model-development-hyderabad",
+      "company": "Bank of America",
+      "role": "Manager - Financial Crime Model Development",
+      "jobId": "26045349",
+      "tags": [
+        "Risk Analytics",
+        "Finance",
+        "Data Analyst",
+        "Experienced"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "3+ years of experience",
+      "eligibility": "Postgraduate degree from a Tier I or Tier II institute, with a minimum of 3 years of experience",
+      "experience": "Minimum 3 years",
+      "location": "Hyderabad",
+      "workMode": "Not specified by the company",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "Risk Modeling",
+        "Risk Analytics",
+        "Quantitative Development",
+        "Python",
+        "R",
+        "SAS",
+        "SQL",
+        "Data Modeling",
+        "Technical Documentation",
+        "Communication"
+      ],
+      "website": "bankofamerica.com",
+      "postedOn": "2026-12-11",
+      "applyLink": "https://careers.bankofamerica.com/en-us/job-detail/26045349/manager-hyderabad-india",
+      "summary": "Bank of America is hiring a Manager for Financial Crime Model Development in Hyderabad. Postgraduate from a Tier I or II institute with 3+ years of experience. Skills in R, Python, SAS or SQL.",
+      "description": [
+        "Bank of America is hiring a Manager (job ID 26045349) in Hyderabad for its Global Business Services unit, which runs in India as BA Continuum India Private Limited. The job was posted on 11 December 2026. The company has not listed a closing date, so apply early.",
+        "The role is in Modeling and Analytics, in the Financial Crime Model Development team. This team develops and maintains the AML (anti-money laundering) feeder models, following accepted model risk practices and set performance targets, so that the bank meets its AML risk coverage while keeping operations workable. The job belongs to the ARQ division, which supports the bank's global businesses in financial research and analysis, quantitative modeling, risk management and prospecting support.",
+        "The company asks for a postgraduate degree from a Tier I or Tier II institute and at least 3 years of experience, so this role is not for freshers. The listing does not give a list of responsibilities."
+      ],
+      "responsibilities": [
+        "Develop and maintain AML feeder models following accepted model risk practices and defined performance parameters.",
+        "Help the bank meet its AML risk coverage while keeping operations workable.",
+        "Build and productionize data sets and calibrate models.",
+        "Use data to tell a clear story, make recommendations and explain conclusions supported by data.",
+        "Write clear technical documentation."
+      ],
+      "requirements": [
+        "Postgraduate degree from a Tier I or Tier II institute.",
+        "Minimum 3 years of experience.",
+        "Strong programming skills in R, Python, SAS, SQL or similar languages.",
+        "Skills in risk analytics, risk modeling, quantitative development, data modeling and data and trend analysis.",
+        "Critical thinking, problem solving and test engineering skills.",
+        "Good written and verbal communication, collaboration and adaptability."
+      ],
+      "aboutCompany": "Bank of America is a large global financial institution serving consumers, businesses and institutions. Its Global Business Services unit provides technology and operations support to the bank's lines of business, and in India it operates as BA Continuum India Private Limited."
+    },
+    {
       "id": "hp-ai-and-ml-engineer-bengaluru",
       "company": "HP",
       "role": "AI and ML Engineer",
