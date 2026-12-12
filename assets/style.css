@@ -294,3 +294,56 @@ a.chip { text-decoration: none !important; display: inline-block; }
 .sub-slot{margin:18px 0}
 .sub-slot:empty{display:none;margin:0}
 .sub-pop .sub-form{margin-top:6px}
+
+/* ---------- Home filters, groups, saved jobs ---------- */
+.filter-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 0 0 18px; }
+.filter-row select { width: auto; min-width: 190px; border: 1px solid var(--blue-100); background: #fff; color: var(--ink); padding: 8px 10px; border-radius: 8px; font: inherit; font-size: .92rem; max-width: 100%; }
+.filter-row label.chk { display: inline-flex; gap: 6px; align-items: center; font-size: .92rem; color: var(--muted, #475569); }
+.filter-row .chip[hidden] { display: none; }
+.group-head { grid-column: 1 / -1; margin: 10px 0 0; font-size: 1.05rem; color: var(--blue-700); border-bottom: 2px solid var(--blue-100); padding-bottom: 6px; }
+.group-head:first-child { margin-top: 0; }
+.save-btn { border: 1px solid var(--blue-100); background: #fff; color: var(--blue-700); border-radius: 8px; padding: 6px 10px; font: inherit; font-size: .9rem; cursor: pointer; line-height: 1; }
+.save-btn:hover { background: var(--blue-50); }
+.save-btn.on { background: #fee2e2; border-color: #fca5a5; color: #b91c1c; }
+.job-card-foot { gap: 8px; }
+.verify-box { background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 10px; padding: 12px 14px; margin: 14px 0; font-size: .92rem; color: #14532d; }
+.verify-box a { color: #166534; font-weight: 600; }
+.prep-box { background: var(--blue-50); border: 1px solid var(--blue-100); border-radius: 10px; padding: 14px 16px; margin: 14px 0; }
+.prep-box h2 { margin: 0 0 8px; font-size: 1.1rem; }
+.prep-box ul { margin: 0 0 10px; padding-left: 20px; }
+.prep-links { display: flex; flex-wrap: wrap; gap: 8px; }
+@media (max-width: 560px) { .filter-row select { flex: 1 1 100%; width: 100%; } }
+
+/* ---------- Quiz and tools ---------- */
+.quiz-card, .tool-card { background: #fff; border: 1px solid var(--blue-100); border-radius: 12px; padding: 18px 20px; margin: 0 0 16px; }
+.quiz-modes { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+.quiz-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: .9rem; color: var(--muted); }
+.quiz-bar { height: 6px; background: var(--blue-50); border-radius: 99px; margin: 10px 0 14px; overflow: hidden; }
+.quiz-bar span { display: block; height: 100%; background: var(--blue-700); }
+.quiz-q { font-size: 1.15rem; margin: 0 0 14px; }
+.quiz-opts { display: grid; gap: 10px; }
+.quiz-opt { text-align: left; border: 1px solid var(--blue-100); background: #fff; border-radius: 10px; padding: 12px 14px; font: inherit; cursor: pointer; color: var(--ink); }
+.quiz-opt:hover:not(:disabled) { background: var(--blue-50); }
+.quiz-opt.right { background: #dcfce7; border-color: #22c55e; }
+.quiz-opt.wrong { background: #fee2e2; border-color: #ef4444; }
+.quiz-fb { margin: 14px 0 10px; padding: 10px 12px; border-radius: 8px; }
+.quiz-fb.ok { background: #f0fdf4; } .quiz-fb.bad { background: #fef2f2; }
+.quiz-hist { list-style: none; padding: 0; margin: 10px 0; }
+.quiz-hist li { display: flex; justify-content: space-between; padding: 7px 0; border-bottom: 1px solid var(--blue-50); }
+.tool-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; margin: 16px 0; }
+.tool-link { display: block; background: #fff; border: 1px solid var(--blue-100); border-radius: 12px; padding: 16px; text-decoration: none !important; color: var(--ink); }
+.tool-link:hover { background: var(--blue-50); }
+.tool-link strong { display: block; color: var(--blue-700); margin-bottom: 4px; }
+.tool-link small { color: var(--muted); }
+.tool-card label { display: block; font-weight: 600; font-size: .92rem; margin: 10px 0 4px; }
+.tool-card textarea, .tool-card input { width: 100%; border: 1px solid var(--blue-100); border-radius: 8px; padding: 9px 10px; font: inherit; box-sizing: border-box; }
+.tool-card textarea { min-height: 170px; resize: vertical; }
+.tool-card .btn { margin-top: 12px; }
+.tool-out { margin-top: 14px; }
+.km-score { display: flex; gap: 12px; align-items: center; background: var(--blue-50); border-radius: 10px; padding: 12px 14px; margin-bottom: 8px; }
+.km-score strong { font-size: 2rem; color: var(--blue-700); }
+.kw-list { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0 12px; }
+.kw { padding: 4px 10px; border-radius: 999px; font-size: .85rem; border: 1px solid transparent; }
+.kw.ok { background: #dcfce7; color: #166534; } .kw.miss { background: #fee2e2; color: #991b1b; } .kw.info { background: #fef9c3; color: #854d0e; }
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+@media (max-width: 760px) { .two-col { grid-template-columns: 1fr; } }
