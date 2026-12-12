@@ -2,6 +2,68 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "hp-ai-and-ml-engineer-bengaluru",
+      "company": "HP",
+      "role": "AI and ML Engineer",
+      "jobId": "3171747",
+      "tags": [
+        "AI/ML",
+        "Machine Learning",
+        "Software Engineer",
+        "Experienced"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "Typically 2 to 4 years of experience",
+      "eligibility": "Four-year or graduate degree in Computer Science, Statistics, Mathematics, Data Science or a related field, or equivalent work experience. HP says an advanced degree with little or no work experience can also fit",
+      "experience": "Typically 2 to 4 years",
+      "location": "Bengaluru",
+      "workMode": "Not specified by the company (first shift, India)",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "Python",
+        "Machine Learning",
+        "Deep Learning",
+        "NLP",
+        "PyTorch",
+        "TensorFlow",
+        "Scikit-learn",
+        "Apache Spark",
+        "AWS",
+        "Azure",
+        "Java",
+        "C++"
+      ],
+      "website": "hp.com",
+      "postedOn": "2026-12-11",
+      "applyLink": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/AI-and-Ml-Engineer_3171747-1",
+      "summary": "HP is hiring an AI and ML Engineer in Bengaluru. Typically 2 to 4 years of experience with Python, machine learning and deep learning. Full time.",
+      "description": [
+        "HP is hiring an AI and ML Engineer (job requisition ID 3171747) in Bengaluru. It is a full-time, first-shift role in the Software job family. The posting went live around 11 December 2026. The company has not listed a closing date, so apply early.",
+        "The role is about developing and deploying machine learning models that create business value. You will work with cross-functional teams to find opportunities for machine learning, prepare data, design and train models, and add them to production systems.",
+        "HP says the role typically needs 2 to 4 years of experience, though an advanced degree with little or no work experience can also be considered. So this is mainly a role for candidates with some experience, and it is not tagged as a fresher job."
+      ],
+      "responsibilities": [
+        "Develop integrated software solutions that support the development, deployment and life cycle of machine learning models.",
+        "Choose suitable machine learning algorithms for tasks such as classification, regression, clustering and recommendation.",
+        "Build data pipelines to prepare and transform data for model training and inference.",
+        "Do feature engineering to get useful information from raw data and improve model performance.",
+        "Explore and analyze data to check its quality and suitability for models.",
+        "Set up procedures for data analysis, model development and real-world use.",
+        "Lead the integration of machine learning architecture into platforms and products in production.",
+        "Work with researchers and engineers on experiments, prototypes and concepts.",
+        "Turn complex business problems into clear machine learning tasks."
+      ],
+      "requirements": [
+        "Four-year or graduate degree in Computer Science, Statistics, Mathematics, Data Science or a related field, or equivalent experience.",
+        "Typically 2 to 4 years of experience in programming, machine learning, algorithms or statistical methods, or an advanced degree with little or no experience.",
+        "Knowledge of Python, machine learning, deep learning, NLP, and libraries such as PyTorch, TensorFlow and Scikit-learn.",
+        "Familiarity with Apache Spark, big data, AWS or Azure, and Agile methods.",
+        "Good communication skills and willingness to keep learning.",
+        "Preferred: AWS Certified Machine Learning Specialty."
+      ],
+      "aboutCompany": "HP is a global technology company that makes personal computers, printers and related solutions and services for consumers and businesses."
+    },
+    {
       "id": "citi-sas-python-business-analytics-analyst-bengaluru",
       "company": "Citi",
       "role": "SAS Python Business Analytics Analyst",
