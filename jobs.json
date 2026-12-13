@@ -2,6 +2,69 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "paypal-machine-learning-engineer-fraud-bengaluru",
+      "company": "PayPal",
+      "role": "Machine Learning Engineer, Fraud (Crypto & Debit Card)",
+      "jobId": "R0139149",
+      "tags": [
+        "AI/ML",
+        "Machine Learning",
+        "Software Engineer",
+        "Fintech"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "1+ years of relevant experience (internships and academic projects count)",
+      "eligibility": "Bachelor's degree, or an equivalent combination of education and experience, with 1+ years of relevant experience. PayPal says internships, co-ops and academic projects count",
+      "experience": "1+ years (internships and academic projects count)",
+      "location": "Bengaluru",
+      "workMode": "Hybrid (3 days in office, 2 days office or home)",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "Python",
+        "SQL",
+        "TensorFlow",
+        "PyTorch",
+        "Scikit-learn",
+        "Machine Learning",
+        "Statistics",
+        "Fraud Detection",
+        "XGBoost",
+        "Spark",
+        "AWS",
+        "Git"
+      ],
+      "website": "paypal.com",
+      "postedOn": "2026-12-13",
+      "applyLink": "https://paypal.eightfold.ai/careers/job/274923516746?domain=paypal.com",
+      "summary": "PayPal is hiring a Machine Learning Engineer for fraud (crypto and debit card) in Bengaluru. 1+ years of relevant experience, and internships or academic projects count. Python, SQL and ML frameworks. Hybrid.",
+      "description": [
+        "PayPal is hiring a Machine Learning Engineer, Fraud (Crypto & Debit Card) (requisition ID R0139149) in Bengaluru. It is a full-time, hybrid role. PayPal has not shown a posting date or a closing date, so the listing date here is the day we added it. Please apply early.",
+        "You will help build and improve machine learning models that detect and prevent fraud across PayPal's crypto and debit card portfolios. You will work with senior ML engineers, data scientists, software engineers and fraud strategy teams to prepare data, build features, train and evaluate models, and help deploy and monitor them in production.",
+        "PayPal asks for 1+ years of relevant experience and a Bachelor's degree, or an equivalent combination of education and experience. It says internships, co-ops and academic projects count, so candidates with strong projects or internships may also apply. We have not tagged it as a fresher job because the company asks for 1+ years."
+      ],
+      "responsibilities": [
+        "Help develop and improve ML models that detect fraud in debit card transactions and crypto buy, sell and transfer activity.",
+        "Clean, preprocess and analyze large transaction, behavior and device datasets.",
+        "Build and test features, such as transaction velocity and behavior signals, with guidance from senior engineers.",
+        "Train, evaluate and compare models using fraud metrics such as precision, recall and false positive rates.",
+        "Support deployment and maintenance of models in production, including pipeline updates and testing.",
+        "Monitor deployed models for performance and drift and flag issues to the team.",
+        "Work with data scientists, engineers and fraud operations partners to understand fraud patterns.",
+        "Write clean, well-tested code and help with model documentation."
+      ],
+      "requirements": [
+        "1+ years of relevant experience (internships, co-ops or academic projects count) and a Bachelor's degree, or an equivalent combination of education and experience.",
+        "Familiarity with ML frameworks such as TensorFlow, PyTorch or scikit-learn.",
+        "Proficiency in Python and SQL.",
+        "Basic understanding of machine learning, statistics and model evaluation.",
+        "Strong analytical and problem-solving skills.",
+        "Preferred: internship or project experience in fraud detection, risk, anomaly detection or payments.",
+        "Preferred: exposure to AWS, Azure or GCP, Spark, gradient-boosted models (XGBoost, LightGBM), Git and software engineering basics.",
+        "Preferred: Master's degree in Computer Science, Machine Learning, Statistics or a related field."
+      ],
+      "aboutCompany": "PayPal is a global digital payments company that has been working in commerce for more than 25 years. It connects hundreds of millions of consumers and merchants in about 200 markets and also runs Venmo and Xoom."
+    },
+    {
       "id": "target-data-analyst-india",
       "company": "Target",
       "role": "Data Analyst",
