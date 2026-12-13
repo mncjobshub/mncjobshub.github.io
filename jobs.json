@@ -2,6 +2,137 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "target-data-analyst-india",
+      "company": "Target",
+      "role": "Data Analyst",
+      "jobId": "R0000431066",
+      "tags": [
+        "Data Analyst",
+        "Analyst",
+        "Retail",
+        "Experienced"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "2 to 6 years overall, 1 to 3 years relevant",
+      "eligibility": "B.Tech or B.E., or a Master's in Statistics, Econometrics, Mathematics or an equivalent field",
+      "experience": "2 to 6 years overall (1 to 3 years relevant)",
+      "location": "India",
+      "workMode": "Not specified by the company",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "SQL",
+        "BigQuery",
+        "Power BI",
+        "Tableau",
+        "Looker",
+        "Python",
+        "R",
+        "Hive",
+        "Spark",
+        "Airflow",
+        "Git",
+        "Statistics",
+        "A/B Testing",
+        "GenAI"
+      ],
+      "website": "target.com",
+      "postedOn": "2026-12-13",
+      "applyLink": "https://corporate.target.com/jobs/w10/66/data-analyst",
+      "summary": "Target is hiring a Data Analyst in India for its Data Analytics team. 2 to 6 years of experience overall with SQL and a BI tool. Full time.",
+      "description": [
+        "Target is hiring a Data Analyst (job ID R0000431066) for its Data Analytics (DA) team at Target in India. The posting does not state the city or a closing date, so check the official page for the location and apply early. The posting date was not shown, so the listing date here is the day we added it.",
+        "The team works across areas such as marketing and digital, merchandising, supply chain and logistics, store operations and finance. You will work with business leaders to turn data into insights that support decisions, and you will support merchandising decisions using SQL, BI dashboards and basic statistical models, under the guidance of senior analysts.",
+        "Target asks for 2 to 6 years of overall experience and 1 to 3 years of relevant experience, so this role is not for freshers."
+      ],
+      "responsibilities": [
+        "Run data analysis to support merchandising decisions using established frameworks.",
+        "Help with scenario and decision analysis by preparing data, running analyses and summarizing results.",
+        "Work with senior analysts and stakeholders to understand business questions.",
+        "Build and maintain reports, dashboards and basic models to track business performance and trends.",
+        "Apply basic predictive and diagnostic analytics techniques under guidance.",
+        "Query and analyze large datasets using SQL and platforms such as GCP BigQuery.",
+        "Support data pipeline development and validation with data engineering teams.",
+        "Check the accuracy, consistency and quality of analysis outputs.",
+        "Share findings through AI summaries and basic data storytelling, and document analysis logic and assumptions.",
+        "Follow data governance, privacy and responsible AI guidelines."
+      ],
+      "requirements": [
+        "Overall 2 to 6 years of experience, with 1 to 3 years of relevant experience.",
+        "B.Tech or B.E., or a Master's in Statistics, Econometrics, Mathematics or an equivalent field.",
+        "Hands-on SQL, including joins and basic query tuning, and a good understanding of data warehouse and BI concepts.",
+        "Experience with at least one BI tool such as Power BI, Looker or Tableau.",
+        "Working knowledge of structured databases (Oracle, Hive) and unstructured data such as HDFS.",
+        "Exposure to large datasets using tools like BigQuery or Spark, and to data pipelines using Airflow or similar tools.",
+        "Exposure to R, Python or Hive, and understanding of techniques such as regression, time series and classification.",
+        "Git and experience working in an agile team, plus problem solving and good communication.",
+        "Retail, merchandising or marketing experience is a strong plus.",
+        "Basic understanding of GenAI and LLM-based applications, including prompt engineering and RAG."
+      ],
+      "aboutCompany": "Target is a large US retail company known for its stores and Target.com. Target in India works on technology, data and analytics for the business, including personalization, fraud detection, supply chain optimization and demand forecasting."
+    },
+    {
+      "id": "myntra-associate-analytics-and-business-insights-bengaluru",
+      "company": "Myntra",
+      "role": "Associate - Analytics & Business Insights",
+      "jobId": "6867872915",
+      "tags": [
+        "Data Analyst",
+        "Analyst",
+        "E-commerce",
+        "Experienced"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "1 to 3 years of experience",
+      "eligibility": "Bachelor's in engineering, Computer Science, Economics, Statistics or a related field from a reputed institute",
+      "experience": "1 to 3 years",
+      "location": "Bengaluru",
+      "workMode": "Not specified by the company",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "SQL",
+        "Python",
+        "R",
+        "A/B Testing",
+        "Statistics",
+        "Power BI",
+        "Excel",
+        "Dashboards",
+        "Root Cause Analysis",
+        "E-commerce Analytics"
+      ],
+      "website": "myntra.com",
+      "postedOn": "2026-11-22",
+      "applyLink": "https://jobs.myntra.com/jobs/6867872915",
+      "summary": "Myntra is hiring an Associate - Analytics & Business Insights in Bengaluru. 1 to 3 years of experience with SQL, Python and A/B testing. Full time.",
+      "description": [
+        "Myntra, India's fashion and lifestyle e-commerce platform, is hiring an Associate - Analytics & Business Insights (job ID 6867872915) in Bengaluru. It is a full-time role. The Myntra page showed it as posted about 3 weeks ago, so the listing date here is approximate. No closing date is listed, so check that the job is still open on the official page.",
+        "You will solve open-ended business and product problems with data, run root cause and deep-dive analyses, keep the reporting system running and present insights in weekly forums. You will also build dashboards in Excel or on internal platforms, and use Python to automate reporting.",
+        "Myntra asks for 1 to 3 years of experience working with large datasets, so this role is not for freshers."
+      ],
+      "responsibilities": [
+        "Use structured problem solving to handle open-ended problems and build analytics solutions or frameworks.",
+        "Understand business and product problems and create data-backed solutions.",
+        "Do root cause and deep-dive analysis of product issues.",
+        "Run and maintain the reporting system and present insights in weekly forums.",
+        "Build templates and dashboards in Excel or on internal platforms for management reporting.",
+        "Pull data for the business team for ad hoc analysis.",
+        "Choose metrics to track against business goals and study product performance more deeply.",
+        "Guide data analysts in day-to-day analysis and skill building.",
+        "Use Python to automate reporting tasks and improve efficiency."
+      ],
+      "requirements": [
+        "1 to 3 years of experience working with large datasets and quantitative analysis.",
+        "Some understanding of statistics and experience building statistical models, such as hypothesis testing, A/B testing and regression.",
+        "Excellent SQL and intermediate knowledge of R or Python.",
+        "Experience with e-commerce funnels and retention.",
+        "Ability to think through product and business metrics.",
+        "Experience designing dashboards, and building them in Power BI using good practices.",
+        "Knowledge of business modelling and basic financial metrics is a bonus.",
+        "Bachelor's in engineering, Computer Science, Economics, Statistics or a related field from a reputed institute."
+      ],
+      "aboutCompany": "Myntra is India's leading fashion and lifestyle e-commerce platform. It started in 2007 as a customization company and is now known for combining technology and fashion, with offices in Bengaluru, Gurgaon and Mumbai."
+    },
+    {
       "id": "amazon-business-analyst-support-row-aop-bengaluru",
       "company": "Amazon",
       "role": "Business Analyst Support, ROW AOP",
