@@ -2,6 +2,128 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "amazon-business-analyst-support-row-aop-bengaluru",
+      "company": "Amazon",
+      "role": "Business Analyst Support, ROW AOP",
+      "jobId": "10626612",
+      "tags": [
+        "Business Analyst",
+        "Data Analyst",
+        "Analyst",
+        "Supply Chain"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "Not specified by the company",
+      "eligibility": "Knowledge of SQL, Python or R, scripting, MS Excel, table joins and aggregate analytical functions. A Bachelor's degree is preferred",
+      "experience": "Not specified by the company",
+      "location": "Bengaluru",
+      "workMode": "Not specified by the company",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "SQL",
+        "Python",
+        "R",
+        "MS Excel",
+        "Table Joins",
+        "Aggregate Functions",
+        "Reporting",
+        "Dashboards",
+        "Root Cause Analysis",
+        "Automation"
+      ],
+      "website": "amazon.com",
+      "postedOn": "2026-12-11",
+      "applyLink": "https://www.amazon.jobs/en/jobs/10626612/business-analyst-support-row-aop",
+      "summary": "Amazon is hiring a Business Analyst Support, ROW AOP in Bengaluru. Basic skills needed: SQL, Python or R, Excel, joins and aggregate functions. Full time.",
+      "description": [
+        "Amazon is hiring a Business Analyst Support for ROW AOP (job ID 10626612) in Bengaluru. It is a full-time role that was posted on 11 December 2026. The company has not listed a closing date, so apply early.",
+        "You will maintain and refresh WBRs (weekly business reviews) and other analytical frameworks set up by senior analysts. You will also build simple reports, take up deep-dive requests, change existing analytical frameworks and give ad hoc data support to Ops stakeholders. Amazon wants someone who can understand a business requirement, find the root cause of a reporting, BI or data issue quickly, and suggest solutions.",
+        "Amazon has not stated the years of experience needed. The basic requirement is knowledge of SQL, Python or R, scripting, MS Excel, table joins and aggregate functions, and a Bachelor's degree is preferred. Because experience is not stated, we have not tagged this as a fresher job."
+      ],
+      "responsibilities": [
+        "Maintain and refresh WBRs and other analytical frameworks created by senior analysts.",
+        "Build simple reports and take up deep-dive requests.",
+        "Make changes to existing analytical frameworks and give ad hoc data support to Ops stakeholders.",
+        "Own the design, development and maintenance of metrics, reports, analyses and dashboards that support business decisions, and check data accuracy.",
+        "Work with internal and external stakeholders to understand, automate and improve existing processes.",
+        "Quickly find the root cause of reporting, BI or data issues and suggest solutions.",
+        "Learn new technologies and analytical techniques and suggest new ideas to improve work."
+      ],
+      "requirements": [
+        "Knowledge of SQL, Python or R, scripting, MS Excel, table joins and aggregate analytical functions.",
+        "Bachelor's degree (preferred).",
+        "Good attention to detail, a bias for action and interest in analytics, BI and automation.",
+        "Good understanding of business requirements and how data work translates to business results."
+      ],
+      "aboutCompany": "Amazon is one of the world's largest online retail and technology companies. In India its development centres support retail, operations and technology work."
+    },
+    {
+      "id": "cisco-data-analyst-bengaluru",
+      "company": "Cisco",
+      "role": "Data Analyst",
+      "jobId": "2033732",
+      "tags": [
+        "Data Analyst",
+        "Data Engineer",
+        "Power BI",
+        "Experienced"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "2+ years of experience",
+      "eligibility": "Bachelor's degree in engineering, Computer Science, Data Science, Mathematics, Statistics, Supply Chain or a related technical field, with 2+ years of experience in data analytics, BI or related fields",
+      "experience": "2+ years",
+      "location": "Bengaluru",
+      "workMode": "Hybrid",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "Python",
+        "SQL",
+        "Tableau",
+        "Power BI",
+        "Looker",
+        "REST APIs",
+        "Data Pipelines",
+        "Data Quality",
+        "Git",
+        "CI/CD",
+        "Docker",
+        "Cloud Platforms"
+      ],
+      "website": "cisco.com",
+      "postedOn": "2026-12-13",
+      "lastDate": "2026-12-16",
+      "applyLink": "https://careers.cisco.com/global/en/job/CISCISGLOBAL2033732EXTERNALENGLOBAL/Data-Analyst",
+      "summary": "Cisco is hiring a Data Analyst in Bengaluru for its Global Process and Business Intelligence team. 2+ years of experience with Python, SQL and BI tools. Hybrid. Apply by 16 December 2026.",
+      "description": [
+        "Cisco is hiring a Data Analyst (job ID 2033732) in Bengaluru. It is a hybrid role in the Business Development and Strategy category. Cisco says the application window is expected to close on 16 December 2026, and the posting may be removed earlier if the position is filled or enough applications are received. Apply as soon as you can.",
+        "You will join the Global Process and Business Intelligence group in the Product Operations Central team. The group sets data quality standards and builds business intelligence and data visualization that support product lifecycle management, new product introduction (NPI), sustaining and supply chain processes across Cisco's product portfolio.",
+        "The role is hands-on and technical. You will build and maintain data pipelines, dashboards and reports under the guidance of senior team members, using Python, SQL, APIs, automation and cloud data platforms. Cisco asks for 2+ years of experience, so this role is not for freshers."
+      ],
+      "responsibilities": [
+        "Apply data quality standards such as accuracy, completeness, timeliness and consistency to product lifecycle, NPI, sustaining and supply chain data, and flag issues to data owners.",
+        "Build and maintain dashboards, reports and curated datasets for business unit and Product Operations leaders.",
+        "Analyze product, engineering, operations and supply chain data to find risks, bottlenecks and chances to improve efficiency.",
+        "Develop, test and maintain data pipelines, API integrations and automated workflows that replace manual reporting.",
+        "Use modern engineering practices and AI-assisted development tools while following team standards for quality and security.",
+        "Work with business, engineering, program management and supply chain teams to turn their needs into data solutions.",
+        "Apply standard process and metric definitions across business units.",
+        "Take part in code reviews and share knowledge with the team."
+      ],
+      "requirements": [
+        "Bachelor's degree in engineering, Computer Science, Data Science, Mathematics, Statistics, Supply Chain or a related technical field.",
+        "2+ years of experience in data analytics, business intelligence, operations analytics, supply chain analytics or a related field.",
+        "2+ years of hands-on Python for data engineering, analysis or automation.",
+        "Experience writing SQL, building data pipelines and using BI tools such as Tableau, Power BI or Looker.",
+        "Experience applying data quality rules, validation and monitoring.",
+        "Experience with REST APIs and enterprise data sources.",
+        "Understanding of data modeling and analytical techniques for structured and semi-structured data.",
+        "Exposure to cloud environments, Git, CI/CD and Docker.",
+        "Experience with product lifecycle, engineering, manufacturing, operations, supply chain or financial data.",
+        "Preferred: exposure to AI/LLMs, cloud data platforms such as Snowflake, Databricks, Azure, AWS or GCP, PLM or NPI experience, and strong communication."
+      ],
+      "aboutCompany": "Cisco is a global technology company known for networking, security and collaboration products. It has been innovating for about 40 years to help organizations connect and protect their digital infrastructure."
+    },
+    {
       "id": "bank-of-america-manager-financial-crime-model-development-hyderabad",
       "company": "Bank of America",
       "role": "Manager - Financial Crime Model Development",
