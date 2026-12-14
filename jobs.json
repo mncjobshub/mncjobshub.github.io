@@ -2,6 +2,63 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "fedex-data-analyst-senior-gurugram-bengaluru-pune-mumbai",
+      "company": "FedEx",
+      "role": "Data Analyst - Senior",
+      "jobId": "RC784129",
+      "tags": [
+        "Data Analyst",
+        "Analyst",
+        "Logistics",
+        "Experienced"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "4 to 5 years of experience (Senior I and Senior II levels)",
+      "eligibility": "Bachelor's degree or equivalent in Computer Science, MIS, Mathematics, Statistics or a similar field. Master's degree or PhD preferred",
+      "experience": "4 to 5 years (Senior I: 4 years, Senior II: 5 years)",
+      "location": "Gurugram, Bengaluru, Pune, Mumbai",
+      "workMode": "On-site (not remote)",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "Data Analysis",
+        "Data Visualization",
+        "Data Modeling",
+        "Statistics",
+        "Forecasting",
+        "Root Cause Analysis",
+        "Presentation",
+        "Quality Assurance"
+      ],
+      "website": "fedex.com",
+      "postedOn": "2026-12-14",
+      "applyLink": "https://careers.fedex.com/data%2Danalyst%2Dsenior/job/BB3E4E281870802B9B988FDC6C67AF72",
+      "summary": "FedEx is hiring a Data Analyst - Senior in Gurugram, Bengaluru, Pune and Mumbai. 4 to 5 years of data analysis experience. Full time, on-site.",
+      "description": [
+        "FedEx (Federal Express Corporation AMEA) is hiring a Data Analyst - Senior (requisition ID RC784129). The role is open in four Indian cities: Gurugram, Bengaluru, Pune and Mumbai. It is a full-time, regular, on-site role with 48 scheduled weekly hours. The posting does not show a date or a closing date, so the listing date here is the day we added it. Please apply early.",
+        "You will analyze data to find insights, look for patterns and anomalies, study historical data to find trends and build forecasts, find the root cause of data discrepancies, and present findings with clear visualizations. You will also train users on data analysis tools and keep data accurate and complete.",
+        "FedEx lists the experience needed by level: Standard II needs 3 years, Senior I needs 4 years and Senior II needs 5 years of data analysis experience. This role is titled Senior, so it is not for freshers."
+      ],
+      "responsibilities": [
+        "Analyze data to find insights that support decisions.",
+        "Explore and visualize datasets to find patterns, trends and anomalies.",
+        "Study historical data to find trends and build forecasts.",
+        "Find the root causes of data issues and discrepancies.",
+        "Train and support users on data analysis tools and techniques.",
+        "Present findings through clear data visualizations and narratives.",
+        "Support data projects with analytical expertise.",
+        "Keep data accurate, complete and correct through quality checks."
+      ],
+      "requirements": [
+        "Bachelor's degree or equivalent in Computer Science, MIS, Mathematics, Statistics or a similar field. Master's degree or PhD preferred.",
+        "Relevant data analysis experience: 3 years (Standard II), 4 years (Senior I) or 5 years (Senior II).",
+        "Fluency in English.",
+        "Analytical, numerical and statistical skills with attention to detail.",
+        "Data modeling and visualization skills.",
+        "Planning, organizing and presentation skills."
+      ],
+      "aboutCompany": "FedEx is one of the world's largest express transportation companies. It serves more than 220 countries and territories with transportation and business solutions and follows a People-Service-Profit philosophy."
+    },
+    {
       "id": "paypal-machine-learning-engineer-fraud-bengaluru",
       "company": "PayPal",
       "role": "Machine Learning Engineer, Fraud (Crypto & Debit Card)",
