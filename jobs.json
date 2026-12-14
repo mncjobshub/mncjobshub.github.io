@@ -2,6 +2,308 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "american-express-analyst-senior-analyst-data-analytics-anti-gaming-gurugram",
+      "company": "American Express",
+      "role": "Analyst/Senior Analyst - Data Analytics (Anti-Gaming)",
+      "jobId": "26017350",
+      "tags": [
+        "Data Analyst",
+        "Analyst",
+        "Risk Analytics",
+        "Fresher"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "0 to 3 years of experience",
+      "eligibility": "MBA or Master's degree in a quantitative field such as Finance, Engineering, Mathematics, Computer Science or Economics, with 0 to 3 years of experience in risk, marketing or digital product analytics",
+      "experience": "0 to 3 years",
+      "location": "Gurugram",
+      "workMode": "Hybrid (day shift)",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "Analytics",
+        "Decision Science",
+        "Risk Analytics",
+        "Fraud Prevention",
+        "Quantitative Methods",
+        "Programming",
+        "Big Data",
+        "Stakeholder Management"
+      ],
+      "website": "americanexpress.com",
+      "postedOn": "2026-12-08",
+      "lastDate": "2026-12-16",
+      "applyLink": "https://careers.americanexpress.com/en/sites/CX_1/job/26017350/",
+      "summary": "American Express is hiring an Analyst/Senior Analyst - Data Analytics for International Card Services anti-gaming in Gurugram. 0 to 3 years of experience, MBA or Master's degree. Hybrid. Apply by 16 December 2026.",
+      "description": [
+        "American Express is hiring an Analyst/Senior Analyst - Data Analytics (job ID 26017350) in Gurugram. It is a full-time, hybrid, day-shift role in the Analytics & Risk Management career area, posted on 8 December 2026. American Express lists 16 December 2026 as the apply-before date, so apply soon.",
+        "The role leads the International Card Services (ICS) anti-gaming strategy. It uses data-driven insights, analytics and decision science to prevent gaming and product abuse across the customer lifecycle, including Offers, Benefits and Membership Rewards, while protecting marketing investments and customer experience.",
+        "The experience asked is 0 to 3 years, so freshers with an MBA or a Master's degree in a quantitative field can apply."
+      ],
+      "responsibilities": [
+        "Lead the anti-gaming strategy and capability roadmap across international markets for Consumer and SBS.",
+        "Work with market teams to design and put in place anti-gaming controls, using analytics to find weak points.",
+        "Expand the anti-gaming work to product abuse, including Benefits and Membership Rewards, and size new abuse patterns.",
+        "Own measurement and optimization of anti-gaming strategies, including financial impact and control effectiveness.",
+        "Lead the decision science roadmap with the CFR Decision Science team to build and improve detection models.",
+        "Run cross-functional governance with market, product, marketing, risk, decision science and technology partners.",
+        "Build partnerships and grow a strong team through coaching and ownership of complex problems."
+      ],
+      "requirements": [
+        "MBA or Master's degree in a quantitative field such as Finance, Engineering, Mathematics, Computer Science or Economics.",
+        "0 to 3 years of experience in analytics for risk, marketing or digital product functions.",
+        "Strong technical and analytical skills, with the ability to use quantitative methods to drive business results.",
+        "Ability to work independently and with business partners, technology teams and external vendors.",
+        "Strong programming skills are preferred. Big Data programming experience is a plus."
+      ],
+      "aboutCompany": "American Express is a global payments and financial services company. Its Credit and Fraud Risk team uses analytics and data science to manage credit and fraud risk for millions of customers."
+    },
+    {
+      "id": "american-express-senior-analyst-data-science-gurugram",
+      "company": "American Express",
+      "role": "Senior Analyst - Data Science",
+      "jobId": "26017694",
+      "tags": [
+        "Data Analyst",
+        "Data Scientist",
+        "Analyst",
+        "Experienced"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "Experience not specified by the company",
+      "eligibility": "Bachelor's degree in Finance, Mathematics, Statistics, Computer Science, Information Systems, Engineering or a related field",
+      "experience": "Not specified by the company (Senior Analyst role)",
+      "location": "Gurugram",
+      "workMode": "Hybrid (rotating shift)",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "SQL",
+        "Python",
+        "Tableau",
+        "Power BI",
+        "TM1",
+        "Data Governance",
+        "Product Management",
+        "Agile",
+        "GenAI",
+        "Data Modeling"
+      ],
+      "website": "americanexpress.com",
+      "postedOn": "2026-12-11",
+      "lastDate": "2026-12-20",
+      "applyLink": "https://careers.americanexpress.com/en/sites/CX_1/job/26017694/",
+      "summary": "American Express is hiring a Senior Analyst - Data Science in Gurugram for its Investments Optimization data products. SQL, Tableau or Power BI and product management skills. Hybrid. Apply by 20 December 2026.",
+      "description": [
+        "American Express is hiring a Senior Analyst - Data Science (job ID 26017694) in Gurugram. It is a full-time, hybrid role with a rotating shift in the Finance career area, posted on 11 December 2026. American Express lists 20 December 2026 as the apply-before date.",
+        "The role is about delivering the product roadmap for the Investments Optimization ecosystem, which includes LUMI, TM1 and related BI platforms. You will work with Finance, Marketing and Technology teams, turn business needs into user stories and specifications, manage the product backlog and run user acceptance testing. You will also improve data governance and look for ways to use Generative AI and automation.",
+        "The listing does not state the years of experience. It asks for independent management of complex analytics and product work, so it is not tagged as a fresher job."
+      ],
+      "responsibilities": [
+        "Drive product roadmap initiatives for the Investments Optimization ecosystem across LUMI, TM1 and BI platforms.",
+        "Gather and document business requirements and turn them into user stories, functional specifications and acceptance criteria.",
+        "Manage and prioritize the product backlog and track dependencies.",
+        "Work with business and Technology teams through the product development cycle and coordinate user acceptance testing.",
+        "Keep and improve data products such as ROI as a Service, TM1, the Acquisitions Database, Offer Data Layer, EIDM and PO3.",
+        "Analyze large datasets to find trends, data issues and process gaps.",
+        "Build dashboards, reports and self-service analytics in Tableau, Power BI, TM1 or similar tools.",
+        "Improve data quality and governance through validation checks, documented business rules and root cause analysis.",
+        "Look for ways to use Generative AI and automation to reduce manual work.",
+        "Prepare product documentation and support junior team members."
+      ],
+      "requirements": [
+        "Bachelor's degree in Finance, Mathematics, Statistics, Computer Science, Information Systems, Engineering or a related field.",
+        "Experience in business analysis, digital product management, data science or data analytics, and in managing complex initiatives independently.",
+        "Understanding of product management, Agile, the software development lifecycle and backlog management.",
+        "Strong SQL and experience with large datasets. Python for analysis and automation is preferred.",
+        "Hands-on experience with Tableau, Power BI, TM1 or similar tools.",
+        "Understanding of data modeling, data governance and data quality frameworks.",
+        "Strong analytical, problem-solving, stakeholder management and communication skills.",
+        "Preferred: familiarity with Generative AI tools such as ChatGPT, Gemini, Claude and Microsoft Copilot."
+      ],
+      "aboutCompany": "American Express is a global payments and financial services company. Its Credit and Fraud Risk team uses analytics and data science to manage credit and fraud risk for millions of customers."
+    },
+    {
+      "id": "american-express-analyst-data-science-gurugram-bengaluru",
+      "company": "American Express",
+      "role": "Analyst - Data Science",
+      "jobId": "26017301",
+      "tags": [
+        "Data Scientist",
+        "Data Analyst",
+        "Analyst",
+        "Fresher"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "0 to 30 months of experience",
+      "eligibility": "MBA or Master's degree in Economics, Statistics, Computer Science or a related field, with 0 to 30 months of experience in analytics or big data",
+      "experience": "0 to 30 months",
+      "location": "Gurugram, Bengaluru",
+      "workMode": "Hybrid (day shift)",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "SAS",
+        "R",
+        "Python",
+        "Hive",
+        "Spark",
+        "SQL",
+        "Machine Learning",
+        "Predictive Modelling",
+        "Decision Trees",
+        "Big Data"
+      ],
+      "website": "americanexpress.com",
+      "postedOn": "2026-12-11",
+      "lastDate": "2026-12-16",
+      "applyLink": "https://careers.americanexpress.com/en/sites/CX_1/job/26017301/",
+      "summary": "American Express is hiring an Analyst - Data Science in Gurugram and Bengaluru for its Credit and Fraud Risk team. 0 to 30 months of experience, MBA or Master's degree. Hybrid. Apply by 16 December 2026.",
+      "description": [
+        "American Express is hiring an Analyst - Data Science (job ID 26017301) in Gurugram and Bengaluru. It is a full-time, hybrid, day-shift role in the Credit and Fraud Risk (CFR) Analytics and Data Science team, posted on 11 December 2026. American Express lists 16 December 2026 as the apply-before date, so apply soon.",
+        "The role is about developing, deploying and validating predictive models and using them in economic logic to make profitable decisions across risk, fraud and marketing. You will analyze large amounts of data, use Amex network closed-loop data and build new approaches using big data and machine learning.",
+        "The experience asked is 0 to 30 months, so early-career candidates and freshers with an MBA or a Master's degree can apply."
+      ],
+      "responsibilities": [
+        "Understand the core business of American Express and the levers behind its decisions.",
+        "Analyze large amounts of data to find business insights and create new solutions.",
+        "Use closed-loop data from the Amex network to make decisions smarter and more relevant.",
+        "Develop better approaches using big data and machine learning.",
+        "Explain business findings clearly to leadership and key partners across prospect and customer areas.",
+        "Stay aware of developments in finance, payments and analytics."
+      ],
+      "requirements": [
+        "MBA or Master's degree in Economics, Statistics, Computer Science or a related field.",
+        "0 to 30 months of experience in analytics or big data work.",
+        "Skills in SAS, R, Python, Hive, Spark and SQL.",
+        "Knowledge of supervised and unsupervised techniques such as decision trees, neural models, Bayesian models and attribute engineering.",
+        "Ability to work in a team, drive project results and work with global cross-functional partners.",
+        "Strong communication and interpersonal skills, and an innovative, fast-learning approach.",
+        "Preferred: expertise in coding, algorithms and high-performance computing."
+      ],
+      "aboutCompany": "American Express is a global payments and financial services company. Its Credit and Fraud Risk team uses analytics and data science to manage credit and fraud risk for millions of customers."
+    },
+    {
+      "id": "american-express-analyst-data-analytics-amex-lens-gurugram",
+      "company": "American Express",
+      "role": "Analyst - Data Analytics (Amex Lens)",
+      "jobId": "26017654",
+      "tags": [
+        "Data Analyst",
+        "Analyst",
+        "Data Science",
+        "Experienced"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "4+ years of experience",
+      "eligibility": "Bachelor's degree in Engineering, Computer Science, Statistics, Econometrics, Mathematics or Operations Research, with 4+ years of experience in analytics and data science",
+      "experience": "4+ years",
+      "location": "Gurugram",
+      "workMode": "Hybrid (evening shift)",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "SQL",
+        "Hive",
+        "Python",
+        "MS Power Platform",
+        "GCP",
+        "VBA",
+        "Machine Learning",
+        "Deep Learning",
+        "Forecasting",
+        "Data Visualization"
+      ],
+      "website": "americanexpress.com",
+      "postedOn": "2026-12-10",
+      "lastDate": "2026-12-18",
+      "applyLink": "https://careers.americanexpress.com/en/sites/CX_1/job/26017654/",
+      "summary": "American Express is hiring an Analyst - Data Analytics for the Amex Lens team in Gurugram. 4+ years of experience with SQL, Hive, Python and Power Platform. Hybrid, evening shift. Apply by 18 December 2026.",
+      "description": [
+        "American Express is hiring an Analyst - Data Analytics (job ID 26017654) in Gurugram for the Amex Lens team in Global Commercial Services (GCS). It is a full-time, hybrid role with an evening shift, posted on 10 December 2026. American Express lists 18 December 2026 as the apply-before date.",
+        "The Amex Lens team uses American Express closed-loop data, plus data from airlines, expense systems, hotels and travel companies, to build insight solutions for sales teams and clients. The insights help clients save on travel and entertainment spend and improve policy compliance. You will design and deploy scalable insight solutions using advanced analytics and statistics.",
+        "Amex asks for 4+ years of experience, so this role is not for freshers. It is a separate job from the other Amex Analyst - Data Analytics roles on this site."
+      ],
+      "responsibilities": [
+        "Work with product owners to understand business priorities and client needs, and deliver scalable products for field teams.",
+        "Build new insight solutions through quick prototyping using MS Power Platform, Hive, Python, SQL and VBA.",
+        "Improve existing insight tools by studying how clients use them and suggesting new designs.",
+        "Guide data strategy using statistical analysis, decision support logic and data techniques.",
+        "Enable data-driven insights for field teams and clients to support growth and retention.",
+        "Prototype insight products and services and help create new revenue by monetizing insights.",
+        "Strengthen solution algorithms to make them industry-leading."
+      ],
+      "requirements": [
+        "4+ years of work experience using analytics and data science to drive business results.",
+        "Bachelor's degree in Engineering, Computer Science, Statistics, Econometrics, Mathematics or Operations Research.",
+        "Hands-on experience with SQL, Hive, Python, MS Power Platform or GCP programming.",
+        "Good understanding of machine learning and statistical methods such as deep learning and forecasting. Data visualization is a plus.",
+        "Ability to turn KPIs into useful information.",
+        "Strong communication skills to explain complex results in simple terms.",
+        "Strong execution skills, attention to detail and a drive to solve complex problems."
+      ],
+      "aboutCompany": "American Express is a global payments and financial services company. Its Credit and Fraud Risk team uses analytics and data science to manage credit and fraud risk for millions of customers."
+    },
+    {
+      "id": "american-express-senior-analyst-data-governance-management-gurugram",
+      "company": "American Express",
+      "role": "Senior Analyst - Data Governance & Management",
+      "jobId": "26017561",
+      "tags": [
+        "Data Analyst",
+        "Analyst",
+        "Risk Analytics",
+        "Finance"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "1 to 3 years of experience",
+      "eligibility": "Bachelor's degree preferred in Information Systems, Data Analytics, Computer Science, Business, Risk Management, Finance or a related field, with 1 to 3 years of experience",
+      "experience": "1 to 3 years",
+      "location": "Gurugram",
+      "workMode": "Hybrid (day shift)",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "SQL",
+        "Python",
+        "BigQuery",
+        "GCP",
+        "Data Governance",
+        "Data Quality",
+        "Risk Management",
+        "Root Cause Analysis",
+        "Machine Learning",
+        "GenAI"
+      ],
+      "website": "americanexpress.com",
+      "postedOn": "2026-12-09",
+      "lastDate": "2026-12-17",
+      "applyLink": "https://careers.americanexpress.com/en/sites/CX_1/job/26017561/",
+      "summary": "American Express is hiring a Senior Analyst - Data Governance & Management in Gurugram for the USCS Data Office. 1 to 3 years of experience with SQL, Python, BigQuery and GCP. Hybrid. Apply by 17 December 2026.",
+      "description": [
+        "American Express is hiring a Senior Analyst - Data Governance & Management (job ID 26017561) in Gurugram. It is a full-time, hybrid, day-shift role in the Data Mgmt and Analytics category, posted on 9 December 2026. American Express lists 17 December 2026 as the apply-before date, so apply soon.",
+        "You will join the USCS Data Office, which handles data governance and data risk management for U.S. Consumer Services (the Membership business). The role helps find, assess, monitor and reduce data risks, and supports data controls, issue fixes and ongoing improvement of the data control environment, working with Business, Technology and Risk teams.",
+        "Amex asks for 1 to 3 years of experience in analytics, risk management, controls, technology or operations, so this role is not tagged as a fresher job."
+      ],
+      "responsibilities": [
+        "Carry out data risk management activities that support governance of business processes, systems and data across USCS.",
+        "Work with Business, Technology, Risk and Data Office teams to find, assess and reduce data risks.",
+        "Analyze data, controls and processes to find risk trends, control gaps and ways to fix them.",
+        "Support data controls that improve data quality, stewardship, lineage and policy adherence.",
+        "Help with risk assessments, issue management and remediation across critical business areas.",
+        "Build reports and insights to monitor data risk, control performance and governance goals.",
+        "Do root cause analysis on complex business, data and operational issues.",
+        "Identify and document critical data elements, data flows and key data dependencies.",
+        "Keep documentation and evidence that support risk management and compliance."
+      ],
+      "requirements": [
+        "1 to 3 years of experience in analytics, risk management, controls, technology, operations or a related field.",
+        "Strong analytical and technical skills, including SQL, Python, BigQuery and Google Cloud Platform (GCP).",
+        "Understanding of classical machine learning techniques and GenAI, and the ability to turn new opportunities into business-friendly solutions.",
+        "Strong problem-solving skills to find trends, risks and insights from data.",
+        "Strong written and verbal communication.",
+        "Ability to manage several priorities and work well in a team.",
+        "Preferred: a Bachelor's degree in Information Systems, Data Analytics, Computer Science, Business, Risk Management, Finance or a related field.",
+        "Preferred: experience in financial services or another regulated industry, knowledge of data quality, lineage, metadata and governance, and experience with reporting or data visualization tools."
+      ],
+      "aboutCompany": "American Express is a global payments and financial services company. Its Credit and Fraud Risk team uses analytics and data science to manage credit and fraud risk for millions of customers."
+    },
+    {
       "id": "fedex-data-analyst-senior-gurugram-bengaluru-pune-mumbai",
       "company": "FedEx",
       "role": "Data Analyst - Senior",
