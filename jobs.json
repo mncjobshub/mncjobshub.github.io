@@ -2,6 +2,65 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "idfc-first-bank-data-scientist-mumbai",
+      "company": "IDFC FIRST Bank",
+      "role": "Data Analyst / Data Scientist",
+      "jobId": "P-224648",
+      "tags": [
+        "Data Analyst",
+        "Data Scientist",
+        "Banking",
+        "SAS",
+        "Python",
+        "PySpark",
+        "Experienced"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "2 to 5 years of experience",
+      "eligibility": "Post-graduation with a minimum of 2 to 5 years of experience",
+      "experience": "2 to 5 years",
+      "location": "Mumbai",
+      "workMode": "Not specified",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "SAS",
+        "Python",
+        "PySpark",
+        "Big Data",
+        "Statistical Modeling",
+        "Model Governance",
+        "Banking Analytics"
+      ],
+      "website": "idfcfirstbank.com",
+      "postedOn": "2026-12-15",
+      "applyLink": "https://careers.idfcfirst.bank.in/in/en/job/IFBAINP224648ENIN/Data-Scientist",
+      "summary": "IDFC FIRST Bank is hiring a Data Analyst / Data Scientist in Mumbai (Data & Analytics). Post-graduates with 2 to 5 years of experience in SAS, Python or PySpark. Includes mentoring a team of analysts.",
+      "description": [
+        "IDFC FIRST Bank is hiring a Data Analyst / Data Scientist (req ID P-224648) in Mumbai for its Data & Analytics function, in the Data, Analytics & Gen AI category. The posting does not show a date or a closing date, so the listing date here is the day we added it. Please apply early.",
+        "This is a techno-functional role. You will understand the business deeply, find where analytics can support decisions and drive outcomes, work closely with business stakeholders, and explore newer analytical techniques. The role also includes leading and mentoring a team of Data Analysts.",
+        "The bank asks for 2 to 5 years of experience after post-graduation, so this role is not for freshers."
+      ],
+      "responsibilities": [
+        "Scope business requirements and priorities through a thorough understanding of the banking portfolios.",
+        "Build expertise in the data, including source-system and data mart fields, to derive meaningful insights.",
+        "Design and implement analytical solutions to meet business needs.",
+        "Explore new algorithms and advanced computational methods to develop robust models and analytical frameworks.",
+        "Perform case reviews to come up with new variable ideas.",
+        "Create processes and controls to keep data, analyses, strategies and recommendations accurate.",
+        "Understand model governance and key model and variable tracking metrics.",
+        "Challenge the status quo to make existing processes more efficient.",
+        "Build strong relationships with stakeholder teams to reach consensus and conclusive outcomes.",
+        "Mentor and lead a high-performing team to help achieve organizational goals.",
+        "Understand the big picture of how analytical solutions drive business outcomes."
+      ],
+      "requirements": [
+        "Post-graduation with a minimum of 2 to 5 years of experience.",
+        "Experience with and understanding of advanced analytical tools such as SAS, Python, PySpark and Big Data environments.",
+        "Key result areas: robust analytical solutions and models, timely delivery of projects, effective partnership with key stakeholders, and managing and coaching team members."
+      ],
+      "aboutCompany": "IDFC FIRST Bank is an Indian private-sector bank offering retail, wholesale and digital banking products and services."
+    },
+    {
       "id": "ebay-data-science-analyst-bengaluru",
       "company": "eBay",
       "role": "Data Science Analyst",
