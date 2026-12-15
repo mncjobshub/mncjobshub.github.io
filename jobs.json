@@ -2,6 +2,71 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "ebay-data-science-analyst-bengaluru",
+      "company": "eBay",
+      "role": "Data Science Analyst",
+      "jobId": "R0077250",
+      "tags": [
+        "Data Analyst",
+        "Data Scientist",
+        "Analyst",
+        "E-commerce",
+        "Experienced"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "2 to 4 years of experience",
+      "eligibility": "Bachelor's or Master's degree (or equivalent practical experience) in Statistics, Economics, Mathematics, Computer Science, Engineering or another quantitative field, with 2 to 4 years of experience",
+      "experience": "2 to 4 years",
+      "location": "Bengaluru",
+      "workMode": "Hybrid",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "SQL",
+        "A/B Testing",
+        "Dashboards",
+        "Funnel Analysis",
+        "Cohort Analysis",
+        "Product Analytics",
+        "Python",
+        "Causal Inference",
+        "Mixpanel",
+        "Amplitude"
+      ],
+      "website": "ebay.com",
+      "postedOn": "2026-12-15",
+      "applyLink": "https://jobs.ebayinc.com/us/en/job/EBAEBAUSR0077250EXTERNALENUS/Data-Science-Analyst",
+      "summary": "eBay is hiring a Data Science Analyst in Bengaluru for its Consumer-to-Consumer (C2C) team. 2 to 4 years of experience with SQL, dashboards and A/B testing. Hybrid.",
+      "description": [
+        "eBay is hiring a Data Science Analyst (job ID R0077250) in Bengaluru. It is a hybrid role in the Data Science function, in the eBay Indian Analytics Centre. The posting does not show a date or a closing date, so the listing date here is the day we added it. Please apply early.",
+        "You will work with the Consumer-to-Consumer (C2C) team, which makes selling on eBay simple for everyday sellers, from listing and shipping to getting paid. You will be an analytics partner for C2C product work: break product questions into clear analyses, measure how product changes affect seller growth, listings, sold items and GMV, and turn the findings into recommendations for product managers.",
+        "eBay asks for 2 to 4 years of experience in analytics or data science, so this role is not for freshers."
+      ],
+      "responsibilities": [
+        "Own analytics for defined C2C workstreams.",
+        "Measure how C2C product changes affect seller growth, listings, sold items and incremental GMV.",
+        "Break business questions into structured analyses with clear hypotheses and success metrics.",
+        "Use SQL to analyze customer behavior, product performance, feature adoption, funnels and cohorts in large datasets.",
+        "Turn analysis into clear insights and recommendations for product managers and senior stakeholders.",
+        "Work with product, engineering, design and analytics teams on day-to-day questions.",
+        "Support measurement for product tests and launches, including metrics, dashboards and monitoring.",
+        "Build and maintain dashboards, scorecards and recurring reports.",
+        "Flag anomalies, trends and opportunities in the data.",
+        "Keep analysis quality high by validating data, documenting assumptions and getting work reviewed."
+      ],
+      "requirements": [
+        "Bachelor's or Master's degree (or equivalent practical experience) in Statistics, Economics, Mathematics, Computer Science, Engineering or another quantitative field.",
+        "2 to 4 years of experience in analytics, data science or a related role, ideally in a product or consumer technology setting.",
+        "Strong hands-on SQL and experience with large, imperfect datasets.",
+        "Experience in product or business analytics, such as funnels, customer journeys, feature adoption, segmentation or performance measurement.",
+        "Ability to build clear dashboards and data visualizations using BI tools.",
+        "Understanding of A/B testing and experiment measurement.",
+        "Good critical thinking, problem solving and communication skills.",
+        "Self-driven working style with a sense of ownership, and an AI-first mindset.",
+        "Good to have: Python, causal inference methods, product analytics tools such as Mixpanel or Amplitude, and e-commerce or marketplace experience."
+      ],
+      "aboutCompany": "eBay is a global ecommerce company whose platform connects millions of buyers and sellers in more than 190 markets. It works to make buying and selling simple and to create economic opportunity for everyone."
+    },
+    {
       "id": "american-express-analyst-senior-analyst-data-analytics-anti-gaming-gurugram",
       "company": "American Express",
       "role": "Analyst/Senior Analyst - Data Analytics (Anti-Gaming)",
