@@ -2,6 +2,69 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "amazon-applied-scientist-ii-international-seller-services-hyderabad",
+      "company": "Amazon",
+      "role": "Applied Scientist II, International Seller Services",
+      "jobId": "10630642",
+      "tags": [
+        "Data Scientist",
+        "Machine Learning",
+        "NLP",
+        "Generative AI",
+        "E-commerce",
+        "Experienced"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "3+ years of experience",
+      "eligibility": "Master's degree or PhD, with 3+ years of experience building models for business applications",
+      "experience": "3+ years",
+      "location": "Hyderabad",
+      "workMode": "Not specified",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "Machine Learning",
+        "NLP",
+        "Large Language Models",
+        "Python",
+        "Java",
+        "C++",
+        "Statistical Modeling",
+        "Hadoop",
+        "Unix/Linux"
+      ],
+      "website": "amazon.jobs",
+      "postedOn": "2026-12-16",
+      "applyLink": "https://www.amazon.jobs/jobs/10630642/applied-scientist-ii-international-seller-services",
+      "summary": "Amazon is hiring an Applied Scientist II for International Seller Services in Hyderabad. Master's or PhD with 3+ years of experience in machine learning, NLP and LLMs.",
+      "description": [
+        "Amazon is hiring an Applied Scientist II for its International Seller Services (ISS) team in Hyderabad (job ID 10630642). It is a full-time role, posted on the Amazon career site on 16 December 2026.",
+        "The ISS team builds technology to improve the seller and customer experience, drive seller compliance, maximize seller success and improve internal productivity. Products are built to scale across regions of the world.",
+        "You will use machine learning, natural language processing (NLP) and large language models (LLMs) to model complex problems, build risk algorithms and find insights in e-commerce data. Amazon asks for 3+ years of experience and a Master's degree or PhD, so this role is not for freshers."
+      ],
+      "responsibilities": [
+        "Analyze terabytes of data to deliver complex deep dives and build scalable science solutions that protect the security of Amazon's platform and transactions.",
+        "Build machine learning and statistical models that judge transaction legitimacy and track impact over time.",
+        "Keep data quality high across sourcing, ground truth generation, normalization, transformation and cross-lingual alignment.",
+        "Define and run experiments to confirm or reject hypotheses, and share recommendations with product and tech teams.",
+        "Develop efficient data querying infrastructure for offline and online use cases.",
+        "Work with science, engineering and business teams to improve current automation processes.",
+        "Learn Amazon's data resources and know when and how to use them.",
+        "Maintain technical documents and present results with clear writing, visualizations and presentations.",
+        "Fine-tune large language models and develop NLP techniques for seller acquisition, content generation and catalog understanding.",
+        "Prototype ideas and work with engineers to take models into production.",
+        "Collaborate with teams across Europe, Japan, China and Australia on solutions that work across international marketplaces."
+      ],
+      "requirements": [
+        "3+ years of experience building models for business applications.",
+        "Master's degree or PhD.",
+        "Experience with patents or publications at top-tier peer-reviewed conferences or journals.",
+        "Experience programming in Java, C++, Python or a related language.",
+        "Experience in areas such as algorithms and data structures, parsing, numerical optimization, data mining, parallel and distributed computing, or high-performance computing.",
+        "Preferred: experience with Unix/Linux and professional software development."
+      ],
+      "aboutCompany": "Amazon is one of the world's largest online retail and technology companies. In India its development centres support retail, operations and technology work."
+    },
+    {
       "id": "cisco-data-analyst-enterprise-data-foundation",
       "company": "Cisco",
       "role": "Data Analyst",
