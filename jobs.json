@@ -2,6 +2,124 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "cisco-data-analyst-enterprise-data-foundation",
+      "company": "Cisco",
+      "role": "Data Analyst",
+      "jobId": "2033384",
+      "tags": [
+        "Data Analyst",
+        "Data Engineer",
+        "Python",
+        "Snowflake",
+        "AWS",
+        "Experienced"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "2+ years of experience",
+      "eligibility": "At least 2 years of experience in data analysis roles with data pipeline development",
+      "experience": "2+ years",
+      "location": "India",
+      "workMode": "Hybrid",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "Python",
+        "Snowflake",
+        "AWS",
+        "Data Pipelines",
+        "Unix",
+        "Machine Learning",
+        "Statistical Analysis",
+        "LLMs"
+      ],
+      "website": "cisco.com",
+      "postedOn": "2026-12-17",
+      "applyLink": "https://careers.cisco.com/global/en/job/CISCISGLOBAL2033384EXTERNALENGLOBAL/Data-Analyst",
+      "summary": "Cisco is hiring a Data Analyst for its Enterprise Data Foundation telemetry team. 2+ years of experience with Python, Snowflake and AWS. Hybrid.",
+      "description": [
+        "Cisco is hiring a Data Analyst (job ID 2033384) in the Business Development and Strategy category. It is a hybrid role. The posting does not show a city, a posted date or a closing date, so the listing date here is the day we added it. Please check the city on the Cisco career page and apply early.",
+        "The team is Enterprise Data Foundation telemetry, part of Cisco's telemetry data offerings. It collects and streams telemetry data from Cisco products such as Catalyst Center, Cisco Firewall, WebEx and Data Center products. This gives insight into device performance, usage and risks, and helps sales and customer experience teams find opportunities.",
+        "Cisco asks for at least 2 years of experience, so this role is not for freshers."
+      ],
+      "responsibilities": [
+        "Collect performance and operational data from customer product deployment and management platforms.",
+        "Enable analytics to understand data operational issues and L2 services issues.",
+        "Support proactive risk mitigation campaigns and customer enablement through targeted communications.",
+        "Collect and handle telemetry data securely, with customer privacy in mind."
+      ],
+      "requirements": [
+        "At least 2 years of experience, with proven experience in data analysis roles and a strong portfolio of data pipeline development.",
+        "Proficiency in Python for data manipulation, automation and scripting.",
+        "Experience with Snowflake objects such as databases, schemas, tables, views and stored procedures.",
+        "Experience with cloud platforms, particularly AWS, including services for data storage, processing and analytics.",
+        "Ability to work independently and in a team, with strong communication and interpersonal skills.",
+        "Preferred: understanding of machine learning and AI, good knowledge of Unix commands, use of large language models for development, and understanding of statistical analysis.",
+        "Preferred: excellent problem-solving and analytical skills."
+      ],
+      "aboutCompany": "Cisco is a global technology company building networking, security and collaboration solutions for organizations worldwide."
+    },
+    {
+      "id": "deutsche-bank-data-analytics-platform-solutions-associate-bangalore",
+      "company": "Deutsche Bank",
+      "role": "Data Analytics & Platform Solutions, Associate",
+      "jobId": "R0426320",
+      "tags": [
+        "Data Analyst",
+        "Banking",
+        "BigQuery",
+        "Looker",
+        "SQL",
+        "Experienced"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "Experience level not specified",
+      "eligibility": "Solid hands-on experience in data analytics with SQL, Google BigQuery and Looker/LookML (or equivalents). The posting does not state a number of years.",
+      "experience": "Not specified",
+      "location": "Bangalore",
+      "workMode": "Not specified",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "SQL",
+        "Google BigQuery",
+        "Looker",
+        "LookML",
+        "BigQuery ML",
+        "Google Cloud Platform",
+        "Data Modeling",
+        "Data Quality"
+      ],
+      "website": "db.com",
+      "postedOn": "2026-12-16",
+      "applyLink": "https://careers.db.com/professionals/search-roles/#/professional/job/72738",
+      "summary": "Deutsche Bank is hiring an Associate for Data Analytics & Platform Solutions in Bangalore. Hands-on SQL, Google BigQuery and Looker work for Investment Banking Operations.",
+      "description": [
+        "Deutsche Bank is hiring an Associate for Data Analytics & Platform Solutions (job ID R0426320) in Bangalore. It is a full-time, regular role, listed on the company career site on 16 December 2026.",
+        "The role focuses on data analytics delivery and platform enablement across Investment Banking Operations. You will work hands-on in Google Cloud Platform, mainly BigQuery and Looker, and work closely with operational user groups to drive adoption, turn business needs into data solutions and support the product roadmap.",
+        "The work is split roughly into hands-on data engineering and analytics (50%), customer success and user enablement (25%) and product strategy contribution (25%). The posting does not state years of experience, so check the requirements before applying."
+      ],
+      "responsibilities": [
+        "Design, write and optimize complex SQL queries and data transformations in Google BigQuery for reliability, performance and scalability.",
+        "Build and maintain Looker semantic layers (LookML), data models, views and explores, and design dashboards for operational workflows.",
+        "Use AI-assisted development tools to speed up delivery, troubleshoot data pipelines and prototype analytical solutions quickly.",
+        "Support the move from descriptive reporting to preventative analytics using BigQuery ML and related tools.",
+        "Validate data integrity, document data lineage and follow internal governance and security standards.",
+        "Act as the point of contact for assigned operational user groups and understand their workflows and pain points.",
+        "Gather and document business and technical requirements and turn them into user stories and analytical deliverables.",
+        "Drive adoption of BigQuery and Looker through demos, onboarding and self-service material such as how-to guides and FAQs.",
+        "Manage user feedback and triage questions or issues about dashboards and data models.",
+        "Feed user requirements and feature requests into the platform backlog and track platform success metrics such as active usage and time saved."
+      ],
+      "requirements": [
+        "Solid hands-on experience in data analytics with strong SQL, Google BigQuery and Looker / LookML (or direct equivalents).",
+        "Customer-centric mindset with strong interpersonal skills to manage user relationships and guide non-technical users.",
+        "Knowledge of, or strong curiosity about, Investment Banking Operations such as trade lifecycle, settlement, operational risk and reconciliations.",
+        "Structured approach to breaking down ambiguous business problems into data analyses.",
+        "Clear communication and the ability to turn complex findings into simple insights and dashboards.",
+        "Ability to work in an agile environment with operational stakeholders, data peers and platform leadership.",
+        "Ability to use AI tools to improve productivity while applying judgment for responsible and ethical use of data and AI outputs."
+      ],
+      "aboutCompany": "Deutsche Bank is a global financial services company with operations in India, offering investment banking, corporate banking and retail banking services."
+    },
+    {
       "id": "idfc-first-bank-data-scientist-mumbai",
       "company": "IDFC FIRST Bank",
       "role": "Data Analyst / Data Scientist",
