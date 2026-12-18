@@ -2,6 +2,129 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "amazon-business-intel-engineer-gram-t-tech-bengaluru",
+      "company": "Amazon",
+      "role": "Business Intel Engineer, GRAM-T Tech",
+      "jobId": "10631371",
+      "tags": [
+        "Business Intelligence",
+        "Data Analyst",
+        "Data Engineer",
+        "SQL",
+        "Python",
+        "Tableau",
+        "Experienced"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "3+ years of experience",
+      "eligibility": "3+ years of experience analyzing and interpreting data with Redshift, Oracle, NoSQL or similar",
+      "experience": "3+ years",
+      "location": "Bengaluru",
+      "workMode": "Not specified",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "SQL",
+        "Python",
+        "Tableau",
+        "QuickSight",
+        "ETL",
+        "Data Modeling",
+        "Data Warehousing",
+        "Redshift",
+        "R",
+        "SAS",
+        "AWS"
+      ],
+      "website": "amazon.jobs",
+      "postedOn": "2026-12-17",
+      "applyLink": "https://www.amazon.jobs/jobs/10631371/business-intel-engineer-gramt-tech",
+      "summary": "Amazon is hiring a Business Intel Engineer for its GRAM-T Tech team in Bengaluru. 3+ years of experience with SQL, Python, Tableau or QuickSight, and ETL pipelines.",
+      "description": [
+        "Amazon is hiring a Business Intel Engineer (job ID 10631371) for its Global Risk Audit and Monitoring - Transportation (GRAM-T) Tech team in Bengaluru. It is a full-time role, posted on the Amazon career site on 17 December 2026.",
+        "GRAM-T Tech builds end-to-end automated software solutions for data-driven risk controls and compliance management, so that shipments are delivered quickly, safely and in a compliant way. You will build and maintain tools, extract and consolidate data, run analysis and share insights with customers.",
+        "Amazon asks for 3+ years of experience, so this role is not for freshers."
+      ],
+      "responsibilities": [
+        "Analyze complex business problems and develop data-driven solutions.",
+        "Document business requirements and turn them into functional specifications.",
+        "Create and maintain dashboards and reporting systems to track key business metrics.",
+        "Support the evaluation and implementation of new tools and processes.",
+        "Partner with product, operations and technical teams to find process improvements and optimization opportunities."
+      ],
+      "requirements": [
+        "3+ years of experience analyzing and interpreting data with Redshift, Oracle, NoSQL or similar.",
+        "Experience with data visualization using Tableau, QuickSight or similar tools.",
+        "Experience with data modeling, warehousing and building ETL pipelines.",
+        "Experience with statistical analysis packages such as R, SAS and Matlab.",
+        "Experience using SQL to pull data from a database or data warehouse, and Python scripting to process data for modeling.",
+        "Preferred: experience with AWS solutions such as EC2, DynamoDB, S3 and Redshift.",
+        "Preferred: experience in data mining, ETL and using databases in a business environment with large-scale, complex datasets."
+      ],
+      "aboutCompany": "Amazon is one of the world's largest online retail and technology companies. In India its development centres support retail, operations and technology work."
+    },
+    {
+      "id": "accenture-sc-global-network-ai-supply-chain-analytics-consultant-mumbai",
+      "company": "Accenture",
+      "role": "S&C Global Network - AI - Supply Chain Analytics - Consultant",
+      "jobId": "R00368695",
+      "tags": [
+        "Data Scientist",
+        "Machine Learning",
+        "Supply Chain",
+        "Consulting",
+        "Optimization",
+        "Experienced"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "5 to 10 years of experience",
+      "eligibility": "Master's degree in technology, engineering or a quantitative field (for example Statistics and Operations Research, Industrial Engineering, Applied Math or Statistics, Computer Science) with 5 to 6 years of experience in machine learning and/or optimization",
+      "experience": "5 to 10 years",
+      "location": "Mumbai",
+      "workMode": "Not specified",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "Python",
+        "PySpark",
+        "SQL",
+        "Machine Learning",
+        "Optimization",
+        "Simulation",
+        "Supply Chain",
+        "Azure",
+        "GCP",
+        "AWS",
+        "Tableau",
+        "Power BI"
+      ],
+      "website": "accenture.com",
+      "postedOn": "2026-12-18",
+      "applyLink": "https://www.accenture.com/in-en/careers/jobdetails?id=R00368695_en",
+      "summary": "Accenture Strategy & Consulting is hiring an AI Decision Science Consultant for Supply Chain Analytics in Mumbai. 5 to 10 years of experience with Python/PySpark, SQL, cloud and machine learning or optimization.",
+      "description": [
+        "Accenture is hiring for S&C Global Network - AI - Supply Chain Analytics - Consultant (job no. R00368695), an Ind & Func AI Decision Science Team Lead/Consultant role in the Data & AI practice of Accenture Strategy & Consulting. The listing shows Mumbai as the location; the description also mentions Bangalore, Gurgaon and Hyderabad, so check the Accenture page. The posting does not show a date or a closing date, so the listing date here is the day we added it.",
+        "You will use data science to solve client problems in the supply chain area, bringing in data-driven insights backed by statistics and optimization methods, and contribute to asset development initiatives.",
+        "The role asks for 5 to 10 years of experience, so it is not for freshers."
+      ],
+      "responsibilities": [
+        "Use statistical, analytical and optimization methods to solve client business problems in the supply chain area.",
+        "Bring in meaningful data-driven insights and apply them across the wider supply chain.",
+        "Apply data science skills along with supply chain domain knowledge to solve supply chain problems.",
+        "Build data models through client projects, including exploratory data analysis and data pre-processing.",
+        "Contribute to asset development initiatives."
+      ],
+      "requirements": [
+        "5 to 6 years of experience in machine learning and/or optimization techniques.",
+        "Master's degree in technology, engineering or a quantitative field such as Statistics and Operations Research, Industrial Engineering, Applied Math/Statistics or Computer Science.",
+        "Proficiency in Python/PySpark for data manipulation, visualization and machine learning models.",
+        "Proficiency in one cloud platform: Azure, GCP or AWS.",
+        "Proficiency in SQL for data preparation, manipulation and descriptive analysis.",
+        "Strong supply chain domain knowledge and excellent written and oral communication.",
+        "Good to have: simulation and optimization, Tableau or Power BI, tools such as BY, Anaplan, o9, Kinaxis or SAP IBP, and client interaction experience.",
+        "Certifications in Python, AI/ML, optimization, simulation or a cloud platform are an added advantage."
+      ],
+      "aboutCompany": "Accenture is a global technology and consulting company that says it has more than 775,000 people worldwide. It states that no one is ever required to pay for employment at Accenture. If anyone asks you for money, do not respond and report it to india.fc.check@accenture.com."
+    },
+    {
       "id": "franklin-templeton-applied-scientist-hyderabad",
       "company": "Franklin Templeton",
       "role": "Applied Scientist",
