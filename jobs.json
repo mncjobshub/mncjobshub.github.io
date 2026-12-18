@@ -2,6 +2,65 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "citi-data-analyst-sas-and-sql-bengaluru",
+      "company": "Citi",
+      "role": "Data Analyst - SAS and SQL",
+      "jobId": "261012045",
+      "tags": [
+        "Data Analyst",
+        "SAS",
+        "SQL",
+        "Banking",
+        "Cards",
+        "Experienced"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "2 to 5 years of experience",
+      "eligibility": "Bachelor's or university degree (or equivalent experience) with 2 to 5 years of relevant experience",
+      "experience": "2 to 5 years",
+      "location": "Bengaluru",
+      "workMode": "Hybrid",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "SAS",
+        "SQL",
+        "Data Analytics",
+        "SAS Enterprise Miner",
+        "Knowledge Seeker",
+        "SPSS",
+        "R",
+        "Python",
+        "Machine Learning"
+      ],
+      "website": "citigroup.com",
+      "postedOn": "2026-12-17",
+      "applyLink": "https://jobs.citi.com/job/-/-/287/104722402048",
+      "summary": "Citi is hiring a Data Analyst (SAS and SQL) in Bengaluru, a Data/Information Management Analyst 2 role. 2 to 5 years of experience. Banking and cards knowledge preferred. Hybrid.",
+      "description": [
+        "Citi is hiring a Data Analyst - SAS and SQL (job req ID 261012045) in Bengaluru, Karnataka. It is a full-time hybrid role in the Decision Management job family group, Data/Information Management family. It was posted on the Citi career site on 17 December 2026.",
+        "The Data/Information Mgt Analyst 2 is a developing professional role. You will apply specialty area knowledge to monitor, assess, analyze and evaluate processes and data, find inconsistencies in data or results, define business issues and make recommendations on policies, procedures or practices.",
+        "Citi asks for 2 to 5 years of relevant experience, so this role is not for freshers."
+      ],
+      "responsibilities": [
+        "Handle data activities such as database administration, data analysis, maintenance, data quality and database management or design.",
+        "Do routine operational or administrative work.",
+        "Work day to day on administering defined procedures, analyses and report preparation.",
+        "Deliver routine and defined outputs every day while building knowledge of the broader context of the work.",
+        "Work is reviewed and checked by more senior team members, with limited contact outside the immediate area.",
+        "Assess risk appropriately in business decisions, follow laws, rules, regulations and Citi policy, and escalate and report control issues with transparency."
+      ],
+      "requirements": [
+        "2 to 5 years of relevant experience.",
+        "SAS, SQL and data analytics skills.",
+        "Banking background with cards knowledge is preferred.",
+        "Know-how of analytic tools such as SAS Enterprise Miner, Knowledge Seeker and SPSS.",
+        "Big data and machine learning experience (R, Python, etc.) is a definite plus.",
+        "Ability to engage resources outside your direct control to achieve objectives.",
+        "Bachelor's or university degree, or equivalent experience."
+      ],
+      "aboutCompany": "Citi is a global bank serving consumers, businesses and governments."
+    },
+    {
       "id": "hyatt-regency-information-systems-manager-jaipur",
       "company": "Hyatt",
       "role": "Information Systems Manager",
