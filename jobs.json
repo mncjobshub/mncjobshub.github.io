@@ -2,6 +2,72 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "franklin-templeton-applied-scientist-hyderabad",
+      "company": "Franklin Templeton",
+      "role": "Applied Scientist",
+      "jobId": "869747",
+      "tags": [
+        "Data Scientist",
+        "Machine Learning",
+        "Generative AI",
+        "Agentic AI",
+        "Banking & Finance",
+        "Experienced"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "PhD with 1+ year of industry experience",
+      "eligibility": "PhD (or equivalent) in AI, machine learning, computer science, statistics, operations research, robotics, computational linguistics or a closely related field, with a minimum of 1 year of relevant industry experience in AI or ML research",
+      "experience": "1+ year (PhD required)",
+      "location": "Hyderabad",
+      "workMode": "Not specified",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "Machine Learning",
+        "Agentic AI",
+        "Experimental Design",
+        "Evaluation Harnesses",
+        "Reinforcement Learning",
+        "Git",
+        "Docker",
+        "Cloud Computing",
+        "Statistics"
+      ],
+      "website": "franklintempleton.com",
+      "postedOn": "2026-12-18",
+      "applyLink": "https://careers.franklintempleton.com/us/en/job/FTGFTMUS869747EXTERNALENUS/Applied-Scientist",
+      "summary": "Franklin Templeton is hiring an Applied Scientist in Hyderabad for its AI research team. PhD with 1+ year of AI/ML research experience. Work on agentic AI systems and evaluation. Shift 2 PM to 11 PM IST.",
+      "description": [
+        "Franklin Templeton is hiring an Applied Scientist (job ID 869747) in Hyderabad, in the Technology category. The posting does not show a date or a closing date, so the listing date here is the day we added it. Please apply early.",
+        "The AI research function turns frontier research into trusted capabilities that create business value. Researchers work with product, engineering, data and business teams on agentic systems, evaluation methods, alignment approaches and learning-from-feedback solutions.",
+        "The role needs a PhD and at least 1 year of relevant industry experience, so it is not for freshers. The work shift is 2:00 PM to 11:00 PM IST."
+      ],
+      "responsibilities": [
+        "Research agent planning, tool use, memory, multi-step workflows and multi-agent coordination.",
+        "Research human-in-the-loop operations for agentic AI systems.",
+        "Design capability evaluations, safety testing, reliability testing and alignment approaches.",
+        "Analyse agent behaviour, find failure modes and set up continuous monitoring.",
+        "Develop systems that learn from feedback, experiments, interactions, evaluations and operational outcomes.",
+        "Build prototypes and production-adjacent artifacts beyond papers, notebooks and demos.",
+        "Create reusable agent skills, evaluation harnesses, datasets, benchmarks and models.",
+        "Develop reference architectures, libraries and clear technical documentation.",
+        "Choose research questions with a credible path to measurable impact, and track and reproduce important external research.",
+        "Share findings with internal communities, and publish and present research."
+      ],
+      "requirements": [
+        "PhD or equivalent in AI, machine learning, computer science, statistics, operations research, robotics, computational linguistics or a closely related field, or a PhD in another field with a substantial pivot into AI.",
+        "Minimum 1 year of relevant industry experience in AI or machine learning research.",
+        "Evidence of impact through publications, patents, open-source work or deployed systems.",
+        "Experience turning research into reusable platforms, services, benchmarks or practices.",
+        "Deep knowledge of machine learning, experimental design, statistical reasoning and reproducibility.",
+        "Experience with CI/CD tooling (Git, Docker, etc.) and cloud computing environments.",
+        "Experience developing agentic systems using frameworks or custom orchestration.",
+        "Expertise in evaluation harnesses, regression testing, simulations and human evaluation.",
+        "Knowledge of alignment, robustness, privacy, security and human oversight.",
+        "Preferred: research leadership or mentoring experience, reinforcement learning, or regulated financial-services experience."
+      ],
+      "aboutCompany": "Franklin Templeton is a global asset management company that works with clients to build long-term wealth through investment strategies and market insight."
+    },
+    {
       "id": "amazon-applied-scientist-ii-international-seller-services-hyderabad",
       "company": "Amazon",
       "role": "Applied Scientist II, International Seller Services",
