@@ -2,6 +2,66 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "johnson-and-johnson-analyst-analytical-monitor-hyderabad-bengaluru-mumbai",
+      "company": "Johnson & Johnson",
+      "role": "Analyst Analytical Monitor",
+      "jobId": "R-115775",
+      "tags": [
+        "Data Analyst",
+        "Clinical Data Management",
+        "Healthcare",
+        "Pharma",
+        "Analyst"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "Entry level (years of experience not stated)",
+      "eligibility": "Bachelor's degree (BS, BA) or equivalent professional experience, preferably in Health Sciences or Data Sciences, with experience in data analysis",
+      "experience": "Entry level (years not stated)",
+      "location": "Hyderabad, Bengaluru and Mumbai",
+      "workMode": "Hybrid",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "Data Analysis",
+        "Clinical Data Management",
+        "Risk-Based Monitoring",
+        "Central Monitoring",
+        "Good Clinical Practice (GCP)",
+        "Report Writing",
+        "Biostatistics",
+        "Database Applications"
+      ],
+      "website": "careers.jnj.com",
+      "postedOn": "2026-12-17",
+      "applyLink": "https://www.careers.jnj.com/en/jobs/r-115775/analyst-analytical-monitor-hyderabadbangaloremumbai/",
+      "summary": "Johnson & Johnson is hiring an Analyst Analytical Monitor in Hyderabad, Bengaluru and Mumbai. Entry-level Clinical Data Management role in Integrated Data Analytics and Reporting. Hybrid.",
+      "description": [
+        "Johnson & Johnson is hiring an Analyst Analytical Monitor (requisition R-115775) in its Data Analytics & Computational Sciences function, sub function Clinical Data Management. The locations are Hyderabad, Bangalore and Mumbai, and the work pattern is hybrid. It was posted on the J&J career site on 17 December 2026.",
+        "The role sits in Integrated Data Analytics and Reporting (IDAR). It is an entry-level individual contributor role that supports central monitoring and Analytical Risk-Based Monitoring (ARBM) for clinical trials, following all relevant laws, regulations, guidelines and procedures.",
+        "The posting calls this an entry-level role but does not state years of experience or say that freshers can apply, so check the requirements on the J&J page before applying."
+      ],
+      "responsibilities": [
+        "Perform analytical monitoring activities for clinical trials within the assigned scope, in line with portfolio timelines and priorities, including execution and close-out.",
+        "Run regular reviews at site and subject level to detect issues early and prevent them from repeating.",
+        "Work with the Site Manager and Central Monitoring Manager to act on trends and signals found at site and subject level.",
+        "Use systems, databases and reporting tools to spot risks to data quality, participant safety and compliance through trends and early warning signals.",
+        "Provide timely analytical insights so Site Managers can prioritize sites and decide where to engage.",
+        "Follow J&J and Central Monitoring SOPs, processes and policies.",
+        "Support process improvement projects, such as requirements development, user acceptance testing and improving analytical tools.",
+        "Communicate with cross-functional stakeholders and follow agreed escalation paths."
+      ],
+      "requirements": [
+        "Bachelor's degree (BS, BA) or equivalent professional experience, preferably in Health Sciences or Data Sciences.",
+        "Experience with data analysis.",
+        "Experience working with technology platforms and systems used to collect, analyze and report data.",
+        "Ability to work with cross-functional stakeholders and to plan and coordinate tasks.",
+        "Ability to communicate effectively in English, written and verbal.",
+        "Preferred: knowledge of clinical drug development in the pharmaceutical or a related industry.",
+        "Preferred: familiarity with basic risk management, project management or statistical concepts.",
+        "Preferred: knowledge of Central Monitoring, Risk-Based Quality Management (RBQM), Risk-Based Monitoring (RBM) and Quality by Design (QbD)."
+      ],
+      "aboutCompany": "Johnson & Johnson is a global healthcare company working across Innovative Medicine and MedTech to prevent, treat and cure complex diseases."
+    },
+    {
       "id": "amazon-business-intel-engineer-gram-t-tech-bengaluru",
       "company": "Amazon",
       "role": "Business Intel Engineer, GRAM-T Tech",
