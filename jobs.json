@@ -2,6 +2,59 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "hyatt-regency-information-systems-manager-jaipur",
+      "company": "Hyatt",
+      "role": "Information Systems Manager",
+      "jobId": "JAI001105",
+      "tags": [
+        "IT Support",
+        "Networking",
+        "System Administrator",
+        "Hospitality",
+        "Experienced"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "2+ years of experience",
+      "eligibility": "Ideally a university degree or diploma in Information Systems and/or Computer Programming, with a minimum of 2 years of experience as Information Systems Manager or Assistant Information Systems Manager in a large operation with advanced technology",
+      "experience": "2+ years",
+      "location": "Jaipur",
+      "workMode": "On-site",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "Information Systems",
+        "Networking",
+        "IT Infrastructure",
+        "Hardware and Software Support",
+        "Troubleshooting",
+        "Staff Training"
+      ],
+      "website": "careers.hyatt.com",
+      "postedOn": "2026-12-18",
+      "applyLink": "https://careers.hyatt.com/en-US/careers/jobdetails/10880/JAI001105",
+      "summary": "Hyatt Regency Jaipur Mansarovar is hiring an Information Systems Manager. 2+ years of experience managing hotel IT systems and networks. Full-time, department head role.",
+      "description": [
+        "Hyatt is hiring an Information Systems Manager (req ID JAI001105) at Hyatt Regency Jaipur Mansarovar, Jaipur, Rajasthan. It is a full-time Technology role at department head / manager level. The posting does not show a date or a closing date, so the listing date here is the day we added it. Please apply early.",
+        "You will run the Information Systems department in line with Hyatt International's corporate strategies and brand standards, while meeting the expectations of employees, guests and owners. You will make sure the hotel's computer systems and networks give as near as possible uninterrupted service to hotel operations.",
+        "Hyatt asks for a minimum of 2 years of experience in a similar role, so this role is not for freshers."
+      ],
+      "responsibilities": [
+        "Run the department efficiently in line with Hyatt International's corporate strategies and brand standards.",
+        "Make sure all computer systems and networks used in the hotel give near-uninterrupted service to hotel operations.",
+        "Give technical help and advice to hotel management.",
+        "Make sure the hotel gets the most from its investment in hardware and software.",
+        "Provide effective training and support.",
+        "Manage all communication networks used inside the hotel and all gateways to external networks.",
+        "Help provide IS-related services to hotel guests."
+      ],
+      "requirements": [
+        "Ideally a university degree or diploma in Information Systems and/or Computer Programming.",
+        "Minimum 2 years of work experience as Information Systems Manager or Assistant Information Systems Manager in a large operation with advanced technology.",
+        "Networking experience is an advantage.",
+        "Good problem-solving, administrative and interpersonal skills."
+      ],
+      "aboutCompany": "Hyatt is a global hospitality company that operates and franchises hotels and resorts under brands such as Hyatt Regency, Hyatt Place and Alila."
+    },
+    {
       "id": "johnson-and-johnson-analyst-analytical-monitor-hyderabad-bengaluru-mumbai",
       "company": "Johnson & Johnson",
       "role": "Analyst Analytical Monitor",
