@@ -2,6 +2,57 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "paypal-data-scientist-recent-graduate-masters-bengaluru",
+      "company": "PayPal",
+      "role": "Data Scientist (Recent Graduate, Master's)",
+      "jobId": "R0137569",
+      "tags": [
+        "Data Scientist",
+        "Fresher",
+        "Fintech",
+        "Machine Learning",
+        "Statistics"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "Master's graduates (graduated in the past 12 months or graduating by Spring 2027)",
+      "eligibility": "Master's degree in Computer Science or a related field from an accredited college or university. Must have graduated within the past 12 months, or graduate by Spring 2027.",
+      "experience": "Freshers (recent Master's graduates)",
+      "location": "Bengaluru",
+      "workMode": "Hybrid",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "Data Science",
+        "Statistical Analysis",
+        "Machine Learning",
+        "Data Quality",
+        "Reporting",
+        "Data Analysis"
+      ],
+      "website": "paypal.com",
+      "postedOn": "2026-12-19",
+      "applyLink": "https://paypal.eightfold.ai/careers/job/274922360917?domain=paypal.com",
+      "summary": "PayPal is hiring a Data Scientist (Recent Graduate, Master's) in Bengaluru. Open to Master's graduates in Computer Science or a related field who graduated in the past 12 months or graduate by Spring 2027. Hybrid.",
+      "description": [
+        "PayPal is hiring a Data Scientist (requisition ID R0137569) in Bengaluru, Karnataka. The listing shows one more location, which is not named in the posting, so check the PayPal page. It is a full-time, Recent Graduate (Master's) position. The posting does not show a date or a closing date, so the listing date here is the day we added it. Please apply early.",
+        "You will develop and implement data science models and algorithms to support business needs, work with stakeholders to understand data requirements and deliver solutions, ensure data quality, optimize data processes and work with cross-functional teams.",
+        "This role is for recent graduates: you must have graduated with a Master's degree within the past 12 months, or be graduating by Spring 2027. PayPal follows a hybrid model, with 3 days in the office and 2 days in the office or at home for most employees."
+      ],
+      "responsibilities": [
+        "Develop and implement data science models and algorithms.",
+        "Analyze and interpret complex data sets.",
+        "Ensure data quality and integrity.",
+        "Work with stakeholders to understand data requirements.",
+        "Optimize data processes for efficiency and performance.",
+        "Perform advanced statistical analysis and reporting."
+      ],
+      "requirements": [
+        "Master's degree in Computer Science or a related field from an accredited college or university.",
+        "Must have graduated within the past 12 months, or be graduating by Spring 2027.",
+        "This is a Recent Graduate (Master's) full-time position."
+      ],
+      "aboutCompany": "PayPal is a global digital payments company that has been working in commerce for more than 25 years. It connects hundreds of millions of consumers and merchants in about 200 markets and also runs Venmo and Xoom."
+    },
+    {
       "id": "barclays-liquid-financing-risk-mumbai",
       "company": "Barclays",
       "role": "Liquid Financing Risk",
