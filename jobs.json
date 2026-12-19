@@ -2,6 +2,66 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "nxtwave-data-and-bi-intern-gurugram",
+      "company": "NxtWave",
+      "role": "Data and BI Intern",
+      "tags": [
+        "Internship",
+        "Fresher",
+        "Data Analyst",
+        "Business Intelligence",
+        "Power BI",
+        "SQL",
+        "Python"
+      ],
+      "employmentType": "INTERN",
+      "batch": "2026 and 2027 pass-outs",
+      "eligibility": "B.Tech, BE, BCA, BSc, BBA, MCA or MBA. Pass-out year 2026 or 2027. No minimum percentage required.",
+      "experience": "Freshers (2026 / 2027 pass-outs)",
+      "location": "Gurugram",
+      "workMode": "On-site (5 days a week)",
+      "salary": "Stipend ₹17,000 to ₹18,000 per month for 12 months; CTC 4.5 to 7 LPA after conversion to full time",
+      "skills": [
+        "SQL",
+        "Power BI",
+        "Excel",
+        "Python",
+        "Tableau",
+        "Data Analysis",
+        "Data Visualization"
+      ],
+      "website": "nxtwave.co",
+      "postedOn": "2026-12-19",
+      "applyLink": "https://docs.google.com/forms/d/e/1FAIpQLScW-E7aFaQud_yaBqvclqv2LSgZC7fAt-pWe0W5AChJw6bELg/viewform",
+      "summary": "NxtWave is hiring a Data and BI Intern in Gurugram for 2026 and 2027 pass-outs. 12-month internship with a stipend of ₹17,000 to ₹18,000 per month, then full time at 4.5 to 7 LPA. Apply through a Google Form.",
+      "description": [
+        "NxtWave is hiring a Data and BI Intern in Gurugram. It is a 12-month internship followed by a full-time role. The stipend is ₹17,000 to ₹18,000 per month, and after conversion to a full-time employee the CTC is 4.5 to 7 LPA. There is no bond or service agreement. The posting does not show a closing date.",
+        "Applications are taken through a Google Form shared with this listing, not through a company career page. Please check the details in the form, and never pay money to anyone for a job or internship.",
+        "Freshers who pass out in 2026 or 2027 can apply. Previous internships or self-made projects in SQL, Power BI, Excel and Python are preferred. You must be ready to relocate to Gurgaon once hired."
+      ],
+      "responsibilities": [
+        "Work with data in Excel or Google Sheets, SQL and Python to analyze business questions.",
+        "Build reports and dashboards in Power BI or Tableau.",
+        "Work with large datasets while keeping data accuracy high.",
+        "Present findings clearly and work in a fast-paced startup environment.",
+        "Work 5 days a week from the Gurgaon office."
+      ],
+      "requirements": [
+        "Education: B.Tech, BE, BCA, BSc, BBA, MCA or MBA, with pass-out year 2026 or 2027. No minimum percentage in degree, intermediate or 10th.",
+        "Strong knowledge of MS Excel or Google Sheets.",
+        "Basic to intermediate knowledge of SQL.",
+        "Knowledge of Python for data analysis.",
+        "Knowledge of Power BI or Tableau is preferred.",
+        "Good understanding of data analysis and visualization, and strong analytical and problem-solving skills.",
+        "Good attention to detail and data accuracy, and the ability to work with large datasets.",
+        "Good communication and presentation skills, and willingness to learn.",
+        "Previous internships or self-made projects in these tools are preferred.",
+        "Must be willing to relocate to Gurgaon once hired.",
+        "Interview process (online): resume screening, technical round 1 and technical round 2."
+      ],
+      "aboutCompany": "NxtWave is an Indian ed-tech company that runs technology training programs for students and working professionals."
+    },
+    {
       "id": "citi-data-analyst-sas-and-sql-bengaluru",
       "company": "Citi",
       "role": "Data Analyst - SAS and SQL",
