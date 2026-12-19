@@ -2,6 +2,131 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "barclays-liquid-financing-risk-mumbai",
+      "company": "Barclays",
+      "role": "Liquid Financing Risk",
+      "jobId": "JR-0000135971",
+      "tags": [
+        "Risk Analyst",
+        "Banking",
+        "Data Analyst",
+        "Python",
+        "SQL",
+        "Experienced"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "4 to 8 years of experience",
+      "eligibility": "Graduate from a top-tier Engineering or Business school with a major in Computer Science, Statistics, Mathematics or another quantitative field, with 4 to 8 years of experience in quantitative analysis, development, analytics or programming-focused roles, ideally in finance or risk management",
+      "experience": "4 to 8 years",
+      "location": "Mumbai",
+      "workMode": "Not specified",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "SQL",
+        "Python",
+        "Tableau",
+        "Qlikview",
+        "Power BI",
+        "Advanced Excel",
+        "ETL",
+        "Risk Analytics",
+        "Derivatives",
+        "Data Pipelines"
+      ],
+      "website": "barclays.com",
+      "postedOn": "2026-12-17",
+      "applyLink": "https://search.jobs.barclays/job/-/-/13015/101984437984",
+      "summary": "Barclays is hiring for Liquid Financing Risk in Mumbai (Equities, Markets, Prime business). 4 to 8 years of experience with SQL, Python, ETL and risk analytics. Permanent, based at Nirlon Knowledge Park.",
+      "description": [
+        "Barclays is hiring for Liquid Financing Risk (reference code JR-0000135971) in Mumbai. It is a permanent role in the Equities business area, Markets area of expertise, based at Nirlon Knowledge Park. The job went live on the Barclays career site on 17 December 2026.",
+        "The team supports the Prime business globally with analytics to monitor and explain risk and exposure facing clients. It is part of the front office, sets and monitors risk limits, makes decisions on client collateral management and some aspects of funding, and tracks market and credit events to understand the impact on client P&L.",
+        "The posting lists 4 to 8 years of experience, and the role is described at Assistant Vice President level, so it is not for freshers."
+      ],
+      "responsibilities": [
+        "Understand the global Prime business and derivative products such as futures, options, OTC and FX prime brokerage, and build prototypes of tools and models for decision analytics.",
+        "Perform portfolio analysis and provide initial margin and risk analytics for ad-hoc or new clients.",
+        "Work on regulatory reporting and exercises such as the CFTC Liquidation Exercise and Residual Interest projection.",
+        "Analyze business P&L to find key drivers and prepare narratives for senior management and client coverage.",
+        "Prepare and monitor market risk exposures and stress test results and present them to senior Prime management.",
+        "Report on risk sensitivities such as DV01 and CS01, and treasury reports on collateral, revenue, balances, interest attribution and margining.",
+        "Manage the desk's MIS suite and data architecture, working with product, IT and quant teams, using tools like Tableau, Qlikview, Python and SQL.",
+        "Manage daily deliverables against agreed SLAs and make sure of cross training and knowledge transfer in the team."
+      ],
+      "requirements": [
+        "4 to 8 years of experience in quantitative analysis, development, analytics or programming-focused roles, ideally in finance or risk management.",
+        "Graduate from a top-tier Engineering or Business school in Computer Science, Statistics, Mathematics or another quantitative field.",
+        "Experience in data ETL, automated data pipelines, database management and report automation.",
+        "Advanced SQL, proficiency with statistical tools and analyses, and fundamental knowledge of finance and risk.",
+        "Experience at a funding desk or in risk management in banking or finance, and knowledge of funding, liquidity and related risks.",
+        "Python, advanced Excel (pivot tables, macros) and MS Office skills, with willingness to learn Qlikview, Tableau or Power BI.",
+        "Knowledge of financial products across Equities, Fixed Income and Derivatives, and understanding of derivatives and risk management principles.",
+        "Excellent verbal and written communication to present to global stakeholders across New York, London and Asia.",
+        "Flexibility with working hours, since the team covers Asia, EMEA and the US.",
+        "Experience managing people and teams."
+      ],
+      "aboutCompany": "Barclays is a British universal bank with consumer, corporate and investment banking businesses, and large technology and operations centres in India."
+    },
+    {
+      "id": "google-analyst-youtube-primary-research-and-insights-bengaluru",
+      "company": "Google",
+      "role": "Analyst, YouTube Primary Research and Insights",
+      "jobId": "78210947834880710",
+      "tags": [
+        "Data Analyst",
+        "Market Research",
+        "Analytics",
+        "Consulting",
+        "Experienced"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "3+ years of experience",
+      "eligibility": "Bachelor's degree in Engineering, Math, Quantitative Science or a related technical field (or equivalent practical experience), with 3 years of experience in statistical problem solving and analyzing data sets using SQL or a similar coding language",
+      "experience": "3+ years",
+      "location": "Bengaluru",
+      "workMode": "Not specified",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "SQL",
+        "Python",
+        "R",
+        "SPSS",
+        "Survey Research",
+        "Conjoint Analysis",
+        "MaxDiff",
+        "Data Visualization",
+        "Google Sheets"
+      ],
+      "website": "google.com",
+      "postedOn": "2026-12-19",
+      "applyLink": "https://www.google.com/about/careers/applications/jobs/results/78210947834880710-analyst/",
+      "summary": "Google is hiring an Analyst for YouTube Primary Research and Insights (BizOps) in Bengaluru. 3+ years of experience in data analysis with SQL or Python, plus consumer and market research skills.",
+      "description": [
+        "Google is hiring an Analyst, YouTube Primary Research and Insights, in Bengaluru, Karnataka. The posting does not show a date or a closing date, so the listing date here is the day we added it. Please apply early.",
+        "The role is in Google's BizOps teams, which work in small groups on tough business challenges: collect data, draw insight from analysis, and present clear recommendations to senior executives. You will join the YouTube Business Primary Research & Insights (PR&I) team, which supports product, content, pricing and deal decisions across YouTube through custom consumer research.",
+        "Google asks for 3 years of experience, so this role is not for freshers."
+      ],
+      "responsibilities": [
+        "Work with senior researchers to design and run quantitative primary research studies, using methods such as conjoint analysis, MaxDiff and discrete-choice modeling, and support related qualitative research.",
+        "Manage day-to-day work with external research agencies and panel vendors, including questionnaire programming checks, sampling plans, field monitoring, data cleaning, weighting and data quality control.",
+        "Turn consumer insights into strategic recommendations for business cases, valuations and go-to-market plans.",
+        "Build persuasive presentations that explain data insights to non-technical leaders and stakeholders.",
+        "Improve team playbooks, quality standards and AI workflows to increase analytical speed and scale.",
+        "Turn complex datasets into forecasts, market models and analytical tools that guide strategic decisions."
+      ],
+      "requirements": [
+        "Bachelor's degree in Engineering, Math, Quantitative Science or a related technical field, or equivalent practical experience.",
+        "3 years of experience in statistical problem solving and analyzing data sets with SQL or a similar language (Python, R, Java, C++).",
+        "3 years of experience in data analytics, consulting, data science, engineering or a technical operations role.",
+        "Experience using AI productivity tools to streamline business or development workflows.",
+        "Experience in consumer and market insights, media measurement and the ad privacy landscape.",
+        "Preferred: degree in Statistics, Economics, Mathematics, Social Sciences, Business or a related field.",
+        "Preferred: 2 years of experience in quantitative consumer or market research, business analytics, data analysis or strategy consulting.",
+        "Preferred: experience designing questionnaires, managing survey data quality and analyzing primary research data.",
+        "Preferred: proficiency in Google Sheets and one data or statistical tool such as SQL, Python, R, SPSS or Q, plus advanced data visualization skills."
+      ],
+      "aboutCompany": "Google is a global technology company known for Search, Android, Cloud and YouTube. The YouTube Trust & Safety team works on policy, enforcement and anti-abuse systems to keep the platform safe."
+    },
+    {
       "id": "nxtwave-data-and-bi-intern-gurugram",
       "company": "NxtWave",
       "role": "Data and BI Intern",
@@ -59,7 +184,8 @@
         "Must be willing to relocate to Gurgaon once hired.",
         "Interview process (online): resume screening, technical round 1 and technical round 2."
       ],
-      "aboutCompany": "NxtWave is an Indian ed-tech company that runs technology training programs for students and working professionals."
+      "aboutCompany": "NxtWave is an Indian ed-tech company that runs technology training programs for students and working professionals.",
+      "logo": "assets/logos/nxtwave.png"
     },
     {
       "id": "citi-data-analyst-sas-and-sql-bengaluru",
