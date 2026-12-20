@@ -2,6 +2,121 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "mphasis-tprm-rc-senior-analyst-bengaluru",
+      "company": "Mphasis",
+      "role": "TPRM R&C - Senior Analyst (Tableau)",
+      "jobId": "110837-13-1",
+      "tags": [
+        "Tableau",
+        "Data Analyst",
+        "Reporting Analyst",
+        "Data Visualization",
+        "Experienced"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "2 to 4 years of experience",
+      "eligibility": "Bachelor's degree in Business, Analytics, Computer Science, Information Systems, Statistics or a related field, with 2 to 4 years of experience",
+      "experience": "2 to 4 years",
+      "location": "Bengaluru",
+      "workMode": "On-site (work from office, no WFH or hybrid)",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "Tableau",
+        "Data Visualization",
+        "SQL",
+        "MS Excel",
+        "Reporting",
+        "Data Validation"
+      ],
+      "website": "mphasis.com",
+      "postedOn": "2026-12-20",
+      "applyLink": "https://mphasis.ripplehire.com/candidate/?token=B4UkLILwjQRHGDZ8Zziq#detail/job/921396",
+      "summary": "Mphasis is hiring a TPRM R&C Senior Analyst (Tableau, Operations Reporting Support) in Bengaluru. 2 to 4 years of experience. Work from office, shift 2:30 PM to 11:30 PM IST, supporting a U.S.-based client.",
+      "description": [
+        "Mphasis is hiring a TPRM R&C - Senior Analyst (job ID 110837-13-1) for Operations Reporting Support in Bengaluru. There is 1 opening, and the experience asked for is 2 to 4 years. The posting does not show a date or a closing date, so the listing date here is the day we added it. Please apply early.",
+        "You will support the Operations Reporting Support team by building and maintaining Tableau dashboards, creating insights and presenting reports to clients and stakeholders. The role needs strong communication skills and confidence in client-facing work.",
+        "Work is from office only (no WFH or hybrid), in the shift 2:30 PM to 11:30 PM IST, supporting a U.S.-based client with security, compliance and secured operating center requirements."
+      ],
+      "responsibilities": [
+        "Support the creation and maintenance of Tableau dashboards and operational reports.",
+        "Analyze operational data and turn it into clear visual insights.",
+        "Take part in client calls and presentations to explain dashboards, metrics and trends.",
+        "Work with external teams to understand reporting requirements and deliver accurate outputs.",
+        "Do basic data validation to keep reports consistent, accurate and complete.",
+        "Support ongoing enhancements and periodic updates to operational dashboards.",
+        "Handle ad hoc reporting requests under guidance within defined timelines."
+      ],
+      "requirements": [
+        "Bachelor's degree in Business, Analytics, Computer Science, Information Systems, Statistics or a related field.",
+        "Good knowledge of Tableau and data visualization concepts.",
+        "Strong verbal and written communication skills, with the ability to interact confidently with clients.",
+        "Ability to present data and insights in a structured, professional way.",
+        "Good understanding of data concepts such as measures, dimensions and trends.",
+        "Shift 2:30 PM to 11:30 PM IST, work from office, supporting a U.S.-based client.",
+        "Preferred: comfort presenting dashboards to clients or senior stakeholders, familiarity with SQL, MS Excel and basic reporting tools, attention to detail and a collaborative approach."
+      ],
+      "aboutCompany": "Mphasis is an Indian IT services and solutions company that provides technology and business process services to clients worldwide.",
+      "logo": "assets/logos/mphasis.png"
+    },
+    {
+      "id": "pwc-tot-power-bi-associate-bengaluru",
+      "company": "PwC",
+      "role": "TOT - Power BI Associate",
+      "jobId": "773623WD",
+      "tags": [
+        "Power BI",
+        "Data Analyst",
+        "Business Intelligence",
+        "Tax",
+        "Consulting",
+        "Alteryx"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "Associate level (years of experience not stated)",
+      "eligibility": "Bachelor's degree, with hands-on Power BI dashboard development and data-management skills",
+      "experience": "Associate level (years not stated)",
+      "location": "Bengaluru",
+      "workMode": "Not specified",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "Power BI",
+        "DAX",
+        "Power Query",
+        "Alteryx",
+        "Power Automate",
+        "Power Apps",
+        "SharePoint",
+        "Data Modeling"
+      ],
+      "website": "pwc.com",
+      "postedOn": "2026-12-20",
+      "applyLink": "https://jobs-ta.pwc.com/global/en/job/PACPACGLOBAL773623WDEXTERNALENGLOBAL/TOT-Power-BI-Associate",
+      "summary": "PwC Acceleration Center India is hiring a TOT - Power BI Associate in Bengaluru for its Tax practice. Build Power BI dashboards, prepare data with Power Query and automate workflows with Alteryx and Power Automate.",
+      "description": [
+        "PwC is hiring a TOT - Power BI Associate (job ID 773623WD) in Bengaluru, in the Tax category at its Acceleration Center India. The posting does not show a date or a closing date, so the listing date here is the day we added it. Please apply early.",
+        "You will turn tax-related data into clear reporting and insights. The work includes building Power BI dashboards, preparing data with Power Query, and helping automate data collection and reporting workflows with tools such as Alteryx and Power Automate, while working with tax and technology teams.",
+        "The posting does not state years of experience and does not say that freshers can apply, so check the requirements on the PwC page before applying."
+      ],
+      "responsibilities": [
+        "Develop and maintain Power BI dashboards and data models.",
+        "Build and optimize workflows for data preparation, transformation and automation.",
+        "Create custom visuals and calculations from business requirements.",
+        "Support data preparation and quality assurance.",
+        "Contribute across ERP delivery activities, bringing hands-on BI and data expertise where needed."
+      ],
+      "requirements": [
+        "Bachelor's degree.",
+        "Hands-on Power BI dashboard development and data-management capability.",
+        "Working knowledge of DAX queries and calculations, and strong data-modeling skills.",
+        "Hands-on experience with data preparation, transformation and workflow automation tools such as Alteryx or similar.",
+        "Experience building and customizing SharePoint sites.",
+        "Supporting capability with the Power Platform.",
+        "A strong desire to learn and the discipline to check your own work, including anything AI helps you produce.",
+        "Nice to have: AI or machine-learning exposure, Power Apps and Power Automate, and advanced automation tools."
+      ],
+      "aboutCompany": "PwC is a global professional services network offering assurance, tax and advisory services. Its Acceleration Center India supports client work for global teams."
+    },
+    {
       "id": "paypal-data-scientist-recent-graduate-masters-bengaluru",
       "company": "PayPal",
       "role": "Data Scientist (Recent Graduate, Master's)",
