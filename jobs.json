@@ -2,6 +2,131 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "jpmorgan-chase-associate-auto-treasury-finance-bengaluru",
+      "company": "JPMorgan Chase",
+      "role": "Associate - Auto Treasury Finance",
+      "jobId": "210796416",
+      "tags": [
+        "Financial Analyst",
+        "FP&A",
+        "Banking",
+        "Finance",
+        "SQL",
+        "Alteryx",
+        "Experienced"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "4 to 7 years of experience",
+      "eligibility": "Bachelor's degree in Finance, Accounting, Economics or a related field, with 4 to 7 years of experience in FP&A, finance, accounting or analytics (or equivalent)",
+      "experience": "4 to 7 years",
+      "location": "Bengaluru",
+      "workMode": "Not specified",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "FP&A",
+        "Excel",
+        "PowerPoint",
+        "SQL",
+        "Databricks",
+        "Snowflake",
+        "Alteryx",
+        "Tableau",
+        "PySpark",
+        "Financial Reporting"
+      ],
+      "website": "jpmorganchase.com",
+      "postedOn": "2026-12-17",
+      "lastDate": "2026-12-31",
+      "applyLink": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210796416",
+      "summary": "JPMorgan Chase is hiring an Associate for Auto Treasury Finance in Bengaluru (Consumer & Community Banking). 4 to 7 years of experience in FP&A or finance analytics. Apply before 31 December 2026.",
+      "description": [
+        "JPMorgan Chase is hiring an Associate - Auto Treasury Finance (job ID 210796416) in Bengaluru, in the Financial Analysis category of Consumer & Community Banking. It is a full-time, mid-day shift role at Embassy Tech Village, Outer Ring Road. It was posted on 17 December 2026 and the apply-before date is 31 December 2026.",
+        "You will analyze, prepare and reconcile accounting data and help deliver recurring profitability and performance reporting for Auto Marketing and Securitization. You will work with Finance and business stakeholders on planning cycles, explain variances, support pro forma reporting on the lifetime profitability of loans and leases, and contribute to automation and process improvement projects.",
+        "The role asks for 4 to 7 years of experience, so it is not for freshers."
+      ],
+      "responsibilities": [
+        "Support month-end accruals, reversals and forecast routines, including key reports, reconciliations and stakeholder commentary.",
+        "Assist with annual and ongoing planning: forecasting, budgeting, trend and exception monitoring, and documenting assumptions.",
+        "Do variance and driver analyses to explain results against prior forecast or budget and highlight risks and opportunities.",
+        "Develop and monitor key performance metrics, support data quality initiatives and identify future reporting needs.",
+        "Build and maintain management-ready materials and recurring deliverables that are accurate, controlled and on time.",
+        "Help design and improve reports and dashboards for clarity, automation and scalability.",
+        "Find ways to improve controls and streamline processes, including automation with Excel tooling, Databricks/SQL and Alteryx.",
+        "Work with Pricing, CFO, Risk and Treasury teams on business-change projects, owning validation and sign-off.",
+        "Support governance and controls, including monitoring data integrity and testing.",
+        "Troubleshoot production incidents, do root-cause analysis and work with Technology to fix or update PySpark code.",
+        "Provide ad hoc analysis and profitability impact analysis."
+      ],
+      "requirements": [
+        "4 to 7 years of experience in Financial Planning and Analysis (FP&A), finance, accounting or analytics (or equivalent).",
+        "Bachelor's degree in Finance, Accounting, Economics or a related field.",
+        "Strong analytical skills with attention to detail, and the ability to work with large datasets and reconcile results to source information.",
+        "Ability to manage multiple priorities and meet tight deadlines.",
+        "Strong written and verbal communication and interpersonal skills, and a collaborative mindset.",
+        "Preferred: advanced Excel and PowerPoint, SQL and data platforms such as Databricks or Snowflake, and automation tools like Alteryx.",
+        "Preferred: exposure to dashboard tools such as Tableau, and experience using AI tools such as LLMs and Copilot for process optimization."
+      ],
+      "aboutCompany": "JPMorganChase is a leading global financial institution with a history of over 200 years. It offers investment banking, consumer and small business banking, commercial banking, payments and asset management services under the J.P. Morgan and Chase brands."
+    },
+    {
+      "id": "morgan-stanley-advanced-analytics-innovation-associate-technical-specialist-bengaluru",
+      "company": "Morgan Stanley",
+      "role": "Advanced Analytics (AA&I) and Innovation, Associate, Technical Specialist",
+      "jobId": "549800640850",
+      "tags": [
+        "Data Analyst",
+        "Analytics",
+        "Generative AI",
+        "ETL",
+        "Banking",
+        "Experienced"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "2+ years of experience",
+      "eligibility": "2+ years of relevant work experience",
+      "experience": "2+ years",
+      "location": "Bengaluru",
+      "workMode": "Not specified",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "Data Analysis",
+        "ETL",
+        "Dashboards",
+        "Data Visualization",
+        "Generative AI",
+        "NLP",
+        "Advanced Analytics"
+      ],
+      "website": "morganstanley.com",
+      "postedOn": "2026-10-09",
+      "applyLink": "https://morganstanley.eightfold.ai/careers/job/549800640850",
+      "summary": "Morgan Stanley is hiring an Associate in Advanced Analytics and Innovation (Internal Audit, Technical Specialist) in Bengaluru. 2+ years of experience in data analytics, ETL and dashboards, with GenAI exposure a plus.",
+      "description": [
+        "Morgan Stanley is hiring an Associate for its Advanced Analytics (AA&I) and Innovation team, in the Technical Specialist function of Internal Audit, in Bengaluru. It is a full-time, professional-level role. The listing on the Morgan Stanley career site shows 9 October 2026 as the posted date, so it may be an older posting. Please check on the company page that it is still open.",
+        "The team works with auditors through the lifecycle of an audit to bring efficiency and wider coverage, and helps business and technology audit teams assess risk. The ideal candidate uses both traditional analytics and GenAI techniques to turn complex data into insights.",
+        "The role asks for 2+ years of relevant experience, so it is not for freshers."
+      ],
+      "responsibilities": [
+        "Work with the AA&I lead and stakeholders to set project objectives and define requirements, including business rules and data acquisition needs.",
+        "Analyze large, complex data sets to find trends and patterns and produce clear insights.",
+        "Work with stakeholders to build and maintain user-friendly dashboards and visualizations.",
+        "Develop processes and scripts for efficient extraction, transformation and loading (ETL) of data.",
+        "Apply advanced analytic techniques to find trends or provide analytical solutions.",
+        "Find and act on opportunities to improve efficiency with Generative AI frameworks and tools.",
+        "Build relationships with firm-wide stakeholders and find ways to use data analytics tools in Internal Audit."
+      ],
+      "requirements": [
+        "2+ years of relevant work experience.",
+        "Ability to use both traditional analytics and GenAI techniques to analyze complex data and give actionable insights.",
+        "Ability to explain complex technical data concepts in a business context.",
+        "Ability to learn new tools or programming languages and use them to solve business problems.",
+        "Curiosity about data and the ability to present it clearly.",
+        "Strong interpersonal skills to work with Internal Audit and internal clients.",
+        "Added advantage: experience with natural language processing or exposure to Generative AI frameworks and tools (e.g. GPT, GANs)."
+      ],
+      "aboutCompany": "Morgan Stanley is a global financial services firm founded in 1935 that raises, manages and allocates capital for clients in more than 40 countries."
+    },
+    {
       "id": "mphasis-tprm-rc-senior-analyst-bengaluru",
       "company": "Mphasis",
       "role": "TPRM R&C - Senior Analyst (Tableau)",
