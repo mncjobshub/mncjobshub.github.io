@@ -2,6 +2,63 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "sp-global-research-analyst-company-strategies-performance-gurugram",
+      "company": "S&P Global",
+      "role": "Research Analyst - Company Strategies & Performance",
+      "jobId": "333316",
+      "tags": [
+        "Research Analyst",
+        "Energy",
+        "Financial Analyst",
+        "Analyst",
+        "Excel"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "1 to 2 years of experience",
+      "eligibility": "Bachelor's or Master's degree in Energy, Statistics, Engineering, Economics or a related discipline, with typically 1 to 2 years of relevant research and analysis experience in or near the energy, refining or petrochemical industries",
+      "experience": "1 to 2 years",
+      "location": "Gurugram",
+      "workMode": "Not specified",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "Excel",
+        "PowerPoint",
+        "Financial Analysis",
+        "Industry Research",
+        "Energy Markets",
+        "Report Writing",
+        "Financial Modeling"
+      ],
+      "website": "spglobal.com",
+      "postedOn": "2026-12-21",
+      "applyLink": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Gurugram-Haryana/Research-Analyst_333316-1",
+      "summary": "S&P Global Commodity Insights is hiring a Research Analyst for its Company Strategies & Performance team in Gurugram. 1 to 2 years of experience in research and analysis, ideally in energy, refining or petrochemicals.",
+      "description": [
+        "S&P Global is hiring a Research Analyst (job requisition ID 333316) for the Company Strategies & Performance (CSP) team of S&P Global Commodity Insights in Gurugram, Haryana. It is a full-time role, posted on 21 December 2026.",
+        "The CSP team produces operational and financial research on the world's leading refining and petrochemical companies. You will contribute to analytical reports, dashboards, consulting outputs and client-facing events that help energy professionals benchmark company performance and spot strategic trends. The posting calls it an early-career opportunity.",
+        "The typical experience at this level is 1 to 2 years, so freshers should check the requirements on the S&P Global page before applying."
+      ],
+      "responsibilities": [
+        "Do operational and financial research on the portfolios of major refining and petrochemical companies and turn structured data and company filings into publication-ready insight.",
+        "Monitor refinery sector trends, company websites, annual reports and SEC filings, and link them to company strategy and financial performance.",
+        "Collect, analyze and model financial data using S&P Global data sources and in-house models.",
+        "Support fast-turnaround research requests across publications, consulting projects and client presentations.",
+        "Respond to client research queries promptly and professionally.",
+        "Prepare marketing collaterals and news briefs, and meet publication timelines and quality standards."
+      ],
+      "requirements": [
+        "Bachelor's or Master's degree in Energy, Statistics, Engineering, Economics or a related discipline.",
+        "Typically 1 to 2 years of relevant research and analysis experience in or near the energy, refining or petrochemical industries.",
+        "Proficiency in Microsoft Excel, Word and PowerPoint for analytical research and client-ready deliverables.",
+        "Ability to manage multiple tasks and deadlines with attention to detail.",
+        "Professional written and verbal English communication skills.",
+        "Preferred: exposure to the refining or petrochemical industry in a research, analytical or consulting role.",
+        "Preferred: experience with financial or operational databases, and with turning annual reports, SEC filings and databases into structured analytical output.",
+        "Preferred: experience preparing marketing collaterals for research or consulting products."
+      ],
+      "aboutCompany": "S&P Global provides data, benchmarks and research that help businesses and governments make decisions. Its Commodity Insights and S&P Global Energy teams cover energy and commodities markets, including Platts price assessments and CERA research."
+    },
+    {
       "id": "jpmorgan-chase-associate-auto-treasury-finance-bengaluru",
       "company": "JPMorgan Chase",
       "role": "Associate - Auto Treasury Finance",
