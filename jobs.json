@@ -2,6 +2,125 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "jpmorgan-chase-quant-analytics-associate-cards-bengaluru-mumbai",
+      "company": "JPMorgan Chase",
+      "role": "Quant Analytics Associate - Cards",
+      "jobId": "210773697",
+      "tags": [
+        "Data Analyst",
+        "Quant Analytics",
+        "Banking",
+        "Cards",
+        "SQL",
+        "Python",
+        "Tableau",
+        "Experienced"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "3 to 4+ years of experience",
+      "eligibility": "Bachelor's degree in a quantitative field (Computer Science, Operations Research, Mathematics, Engineering, Econometrics, Statistics or similar) with 4+ years of relevant experience, or an advanced degree with 3+ years of experience",
+      "experience": "3 to 4+ years",
+      "location": "Bengaluru and Mumbai",
+      "workMode": "Not specified",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "SQL",
+        "Python",
+        "SAS",
+        "Snowflake",
+        "Databricks",
+        "Tableau",
+        "Alteryx",
+        "Data Mining",
+        "Campaign Analytics"
+      ],
+      "website": "jpmorganchase.com",
+      "postedOn": "2026-12-21",
+      "lastDate": "2026-12-31",
+      "applyLink": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210773697",
+      "summary": "JPMorgan Chase is hiring a Quant Analytics Associate for its Card Data & Analytics team in Bengaluru and Mumbai. 4+ years of experience (3+ with an advanced degree) in SQL, Python or SAS and campaign analytics. Apply before 31 December 2026.",
+      "description": [
+        "JPMorgan Chase is hiring a Quant Analytics Associate - Cards (job ID 210773697) in the Quant Analytics category of Consumer & Community Banking. The locations are Bengaluru (Embassy Tech Village) and Mumbai (Nirlon Knowledge Park, Goregaon East). It is a full-time role, posted on 21 December 2026, and the apply-before date is 31 December 2026.",
+        "You will work in the Card Data & Analytics organization, using data and analytics to accelerate growth, improve campaign performance and deliver actionable insights across the Chase Card portfolio, working closely with business stakeholders.",
+        "The role asks for 4+ years of experience (or 3+ years with an advanced degree), so it is not for freshers."
+      ],
+      "responsibilities": [
+        "Manage and analyze large, complex datasets from multiple sources to build business strategies and insights with measurable outcomes.",
+        "Create accurate and timely analyses on marketing offer performance, trends, campaign performance and subscriber behavior.",
+        "Explain complex analytical results clearly to business partners and senior leaders.",
+        "Develop and maintain operational dashboards for business functions.",
+        "Work with cross-functional teams to understand enterprise trends and the competitive environment and their effect on customer behavior.",
+        "Turn large volumes of data into meaningful insights and actionable strategies.",
+        "Support business growth targets with concise and timely analytics on key trends.",
+        "Work with a high degree of autonomy, managing programs, refining processes and engaging stakeholders."
+      ],
+      "requirements": [
+        "Bachelor's degree in a quantitative field such as Computer Science, Operations Research, Mathematics, Engineering, Econometrics or Statistics with 4+ years of relevant experience, or an advanced degree with 3+ years.",
+        "Strong interpersonal and collaboration skills, and the ability to explain complex mathematical concepts simply.",
+        "Proven record of delivering analytics and insights to all levels of management.",
+        "Hands-on experience with data mining techniques and analytical methods.",
+        "Proficiency in Python or SAS, with experience in Big Data platforms such as Snowflake or Databricks.",
+        "Strong SQL skills and experience with relational databases.",
+        "Experience with data visualization and reporting tools such as Tableau or Alteryx.",
+        "Strong problem-solving skills, and clear written and verbal communication.",
+        "Preferred: expert SQL, R or Python, and exposure to marketing, competitive intelligence or strategic analytics."
+      ],
+      "aboutCompany": "JPMorganChase is a leading global financial institution with a history of over 200 years. It offers investment banking, consumer and small business banking, commercial banking, payments and asset management services under the J.P. Morgan and Chase brands."
+    },
+    {
+      "id": "sutherland-associate-sr-associate-referral-bengaluru",
+      "company": "Sutherland",
+      "role": "Associate / Sr. Associate - Referral",
+      "jobId": "REF44789N",
+      "tags": [
+        "Customer Support",
+        "BPO",
+        "Fresher",
+        "Voice and Chat",
+        "Insurance",
+        "Night Shift"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "2025 pass-outs",
+      "eligibility": "Any full-time UG or PG graduate (Arts, Science, Commerce, Engineering, Pharma, MBA, MCA). 2025 pass-outs can apply.",
+      "experience": "Freshers (2025 pass-outs)",
+      "location": "Bengaluru",
+      "workMode": "On-site",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "English Communication",
+        "Typing",
+        "Customer Service",
+        "Email and Chat Support",
+        "Analytical Skills"
+      ],
+      "website": "sutherlandglobal.com",
+      "postedOn": "2026-12-22",
+      "applyLink": "https://www.jobs.sutherlandglobal.com/job-details/associate-sr-associate-refferal-in-insurance-jobs-1639268",
+      "summary": "Sutherland is hiring Associates / Sr. Associates for a customer support role in Bengaluru (email, chat and social media). Open to any graduate who passed out in 2025. On-site, with shifts including nights.",
+      "description": [
+        "Sutherland is hiring an Associate / Sr. Associate (job ID REF44789N) in Bengaluru. It is a full-time, on-site customer support role. The posting does not show a date or a closing date, so the listing date here is the day we added it. Please apply early.",
+        "You will give customers a good experience through calls, email, chat or social media: resolve issues and inquiries, answer all questions on time, and meet monthly goals for customer satisfaction and productivity.",
+        "Any full-time UG or PG graduate who passed out in 2025 can apply. Candidates must live within 25 km of the office, and should be ready to work shifts including nights. Sutherland says it never asks for payment in exchange for a job, so never pay anyone for this opportunity."
+      ],
+      "responsibilities": [
+        "Resolve requests and inquiries from customers by email, chat or social media.",
+        "Meet contact center statistics and SLAs (contractual metrics).",
+        "Follow the non-disclosure agreement and data security policies.",
+        "Complete upskilling and e-courses required by each program.",
+        "Attend coaching sessions and apply the feedback.",
+        "Keep 100% schedule adherence and no absenteeism, and help reduce program shrinkage."
+      ],
+      "requirements": [
+        "Any full-time UG or PG graduate (Arts, Science, Commerce, Engineering, Pharma, MBA, MCA); 2025 pass-outs can apply.",
+        "Excellent verbal and written English skills.",
+        "Good analytical and typing skills.",
+        "Flexibility to work shifts including nights.",
+        "Must live within a 25 km radius of the office."
+      ],
+      "aboutCompany": "Sutherland is a digital transformation and business process services company that works with brands worldwide across AI, automation, cloud engineering and advanced analytics."
+    },
+    {
       "id": "sp-global-research-analyst-company-strategies-performance-gurugram",
       "company": "S&P Global",
       "role": "Research Analyst - Company Strategies & Performance",
