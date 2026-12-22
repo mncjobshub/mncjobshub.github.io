@@ -2,6 +2,183 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "deloitte-analyst-research-and-insights-strategy-operations-hyderabad",
+      "company": "Deloitte",
+      "role": "Analyst - Research and Insights - Strategy & Operations",
+      "jobId": "375839",
+      "tags": [
+        "Analyst",
+        "Power BI",
+        "Reporting Analyst",
+        "Project Management",
+        "Consulting",
+        "Experienced"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "2+ years of experience",
+      "eligibility": "Master's degree with 2+ years of experience in strategy, operations, analytics, reporting or program management",
+      "experience": "2+ years",
+      "location": "Hyderabad",
+      "workMode": "Not specified",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "Excel",
+        "PowerPoint",
+        "Power BI",
+        "Tableau",
+        "Power Query",
+        "Power Automate",
+        "SharePoint",
+        "Project Management",
+        "Generative AI"
+      ],
+      "website": "deloitte.com",
+      "postedOn": "2026-12-22",
+      "applyLink": "https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/DTTL-EH27-Global-ES-Support-R-I-L25-Analyst-Strategy-Operations-Hyderabad/375839",
+      "summary": "Deloitte is hiring an Analyst for Research & Insights - Strategy & Operations in Hyderabad. Master's degree with 2+ years of experience in analytics, reporting or program management, with Excel, Power BI and Power Automate skills. Shift 11 AM to 8 PM.",
+      "description": [
+        "Deloitte is hiring an Analyst - Research and Insights - Strategy & Operations (requisition code 375839) in Hyderabad. The posting does not show a date or a closing date, so the listing date here is the day we added it. Please apply early.",
+        "The Strategy & Operations (S&O) team sits within Research & Insights and works across four pillars: R&I Transformation & Strategy, Business Intelligence & Impact, Audience Growth & Activation and Delivery Excellence, largely supporting the Global Deloitte Insights organization. The role supports project management, thought leadership activation, stakeholder engagement, transformation initiatives and reporting.",
+        "The shift timing is 11 AM to 8 PM. Deloitte asks for a Master's degree and 2+ years of experience, so this role is not for freshers."
+      ],
+      "responsibilities": [
+        "Support leadership in executing strategic priorities and business objectives, and facilitate governance activities, leadership meetings and stakeholder communications.",
+        "Plan, coordinate and manage projects and operational initiatives, including scope, timelines, dependencies and deliverables.",
+        "Drive process improvements and standard delivery approaches, and build automation for reporting and operations using Excel, Power Query, Power BI, Power Automate and generative AI tools.",
+        "Analyze data and define, track and report KPIs and success metrics through dashboards, pipeline reports, impact reports and scorecards.",
+        "Prepare presentations, reports, newsletters and communications, and manage content repositories, documentation, SharePoint sites and collaboration platforms."
+      ],
+      "requirements": [
+        "Master's degree.",
+        "2+ years of experience in strategy, operations, analytics, reporting or program management.",
+        "Experience using Microsoft Excel and PowerPoint to prepare reports, analyses and presentations.",
+        "Experience using Power BI or Tableau to create dashboards or visualizations.",
+        "Experience using Power Query or Power Automate to automate reporting or operational processes.",
+        "Experience coordinating project scope, timelines, dependencies and deliverables.",
+        "Preferred: MBA, experience supporting senior stakeholders across teams, managing SharePoint sites or content repositories, and using generative AI tools for reporting or operations."
+      ],
+      "aboutCompany": "Deloitte is a global professional services firm. In India its teams work on audit, consulting, technology and marketing support for clients and for Deloitte itself."
+    },
+    {
+      "id": "ey-risk-analytics-audit-analytics-senior-bengaluru",
+      "company": "EY",
+      "role": "Risk Analytics - Audit Analytics - Senior",
+      "jobId": "1752969",
+      "tags": [
+        "Data Analyst",
+        "Risk Analytics",
+        "Audit Analytics",
+        "SQL",
+        "Python",
+        "Power BI",
+        "Experienced"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "Senior level (years of experience not stated)",
+      "eligibility": "Strong hands-on SQL, Python and Power BI skills; years of experience are not stated in the posting",
+      "experience": "Senior level (years not stated)",
+      "location": "Bengaluru",
+      "workMode": "Not specified",
+      "salary": "Competitive (not disclosed)",
+      "skills": [
+        "SQL",
+        "Python",
+        "Power BI",
+        "ETL",
+        "Databricks",
+        "Snowflake",
+        "Audit Analytics",
+        "Continuous Controls Monitoring",
+        "GenAI"
+      ],
+      "website": "ey.com",
+      "postedOn": "2026-12-15",
+      "applyLink": "https://careers.ey.com/ey/job/Bengaluru-Risk-Analytics-Audit-Analytics-Senior-KA-560016/1448753633/",
+      "summary": "EY GDS is hiring a Senior in Risk Analytics - Audit Analytics in Bengaluru. Hands-on SQL, Python, Power BI and ETL work on internal audit, risk and controls analytics, with Databricks or Snowflake.",
+      "description": [
+        "EY is hiring a Senior - Audit Analytics (requisition ID 1752969) in Risk Analytics at EY Global Delivery Services in Bengaluru. The posting lists other locations as anywhere in the country. It was posted on 15 December 2026.",
+        "You will support data analytics solutions across Internal Audit, risk and controls engagements. You will work with large enterprise datasets to build, validate and visualize analytics that find risk indicators, control exceptions and process improvement opportunities, and you can contribute to automation, Continuous Controls Monitoring (CCM) and AI/GenAI-enabled analytics.",
+        "The posting does not state years of experience. It is a Senior-level role, so it is not for freshers."
+      ],
+      "responsibilities": [
+        "Do data extraction, transformation, profiling and analysis using SQL, Python and ETL tools.",
+        "Develop and run audit analytics, exception testing and risk-based analytical procedures across enterprise processes.",
+        "Build interactive dashboards and reports in Power BI to share findings, exceptions and risk insights.",
+        "Work with large, complex datasets on platforms such as Databricks and/or Snowflake.",
+        "Do data quality checks, reconciliations and validation so analytical outputs are complete and accurate.",
+        "Turn audit, risk and business requirements into analytical logic, data requirements and test scenarios.",
+        "Work with Internal Audit, business, technology and data teams to understand processes and find data sources.",
+        "Document data logic, transformation steps, assumptions and procedures so work can be repeated and audited.",
+        "Support technology-enabled Internal Audit transformation, including analytics, automation and Continuous Controls Monitoring.",
+        "Find opportunities to use AI/GenAI and Large Language Models in analytics, audit and risk management."
+      ],
+      "requirements": [
+        "Strong hands-on SQL, including complex queries, joins, aggregations and data profiling.",
+        "Strong hands-on Python for data analysis, transformation, statistical modelling and automation.",
+        "Strong understanding of ETL concepts and working with data from multiple source systems.",
+        "Hands-on experience building dashboards and reports in Power BI.",
+        "Experience with data warehousing and modern data platforms such as Databricks and/or Snowflake.",
+        "Strong data analysis, reconciliation and problem-solving skills with large, complex datasets.",
+        "Strong communication and documentation skills.",
+        "Exposure to AI/GenAI solutions and Large Language Models.",
+        "Good to have: knowledge of Procure-to-Pay, Order-to-Cash, Travel & Expense, ITGC and SOX controls, risks, controls and KRIs, and enterprise systems such as SAP, Oracle or Workday."
+      ],
+      "aboutCompany": "EY is a global professional services firm. Its teams in over 150 countries work across assurance, consulting, law, strategy, tax and transactions to help clients grow, transform and operate."
+    },
+    {
+      "id": "ey-analyst-forensics-discovery-mumbai",
+      "company": "EY",
+      "role": "Analyst - Forensics - National - ASU - Forensics - Discovery",
+      "jobId": "1772188",
+      "tags": [
+        "Data Analyst",
+        "Forensics",
+        "Python",
+        "SQL",
+        "Consulting",
+        "Experienced"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "2+ years of experience in data analysis",
+      "eligibility": "B.Tech in Computer Science, BCA, M.Sc in Data Science or MCA (or a certification in Data Analytics), with 2+ years of data analysis experience",
+      "experience": "2+ years",
+      "location": "Mumbai",
+      "workMode": "Not specified",
+      "salary": "Competitive (not disclosed)",
+      "skills": [
+        "Python",
+        "SQL",
+        "Data Analysis",
+        "Data Integration",
+        "Big Data Analytics",
+        "Data Validation",
+        "Forensic Analytics"
+      ],
+      "website": "ey.com",
+      "postedOn": "2026-12-21",
+      "applyLink": "https://careers.ey.com/ey/job/Mumbai-Analyst-Forensics-National-ASU-Forensics-Discovery-Mumbai-MH-400028/1468074433/",
+      "summary": "EY is hiring an Analyst in Forensics - Discovery (Forensic & Integrity Services) in Mumbai. 2+ years of data analysis experience with Python and SQL, for BTech CS, BCA, MSc Data Science or MCA graduates.",
+      "description": [
+        "EY is hiring an Analyst - National - ASU - Forensics - Discovery (requisition ID 1772188) in Mumbai. It was posted on 21 December 2026.",
+        "EY Forensic & Integrity Services helps organizations protect and restore enterprise and financial reputation, and helps companies and their legal counsel investigate facts, resolve disputes and manage regulatory challenges. In this role you will use Python and SQL to analyze and manipulate structured data in support of forensic investigations.",
+        "EY asks for 2+ years of data analysis experience, so this role is not for freshers."
+      ],
+      "responsibilities": [
+        "Analyze and manipulate structured data using Python and SQL to support forensic investigations.",
+        "Use general consulting skills to deliver data-driven insights in a forensic consulting environment.",
+        "Handle large datasets and do detailed data exploration and validation.",
+        "Learn and adapt quickly to new technologies, including big data analytics and data integration tools."
+      ],
+      "requirements": [
+        "Qualification: B.Tech in Computer Science, Bachelor of Computer Applications, M.Sc in Data Science, MCA, or a certification in Data Analytics.",
+        "Data analysis experience of 2+ years.",
+        "Proficiency in Python and SQL, with strong analytical and problem-solving skills.",
+        "Ability to work collaboratively across multiple client departments while following commercial and legal requirements.",
+        "A practical approach to complex problems, and an agile, curious and adaptable mindset."
+      ],
+      "aboutCompany": "EY is a global professional services firm. Its teams in over 150 countries work across assurance, consulting, law, strategy, tax and transactions to help clients grow, transform and operate."
+    },
+    {
       "id": "jpmorgan-chase-quant-analytics-associate-cards-bengaluru-mumbai",
       "company": "JPMorgan Chase",
       "role": "Quant Analytics Associate - Cards",
