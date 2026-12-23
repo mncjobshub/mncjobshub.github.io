@@ -2,6 +2,65 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "american-express-analyst-data-science-cfr-gurugram-bengaluru",
+      "company": "American Express",
+      "role": "Analyst - Data Science",
+      "jobId": "26018343",
+      "tags": [
+        "Data Scientist",
+        "Data Analyst",
+        "Analyst",
+        "Fresher"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "0 to 30 months of experience",
+      "eligibility": "MBA or Master's degree in Economics, Statistics, Computer Science or a related field, with 0 to 30 months of experience in analytics or big data",
+      "experience": "0 to 30 months",
+      "location": "Gurugram, Bengaluru",
+      "workMode": "Hybrid (day shift)",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "SAS",
+        "R",
+        "Python",
+        "Hive",
+        "Spark",
+        "SQL",
+        "Machine Learning",
+        "Predictive Modelling",
+        "Decision Trees",
+        "Big Data"
+      ],
+      "website": "americanexpress.com",
+      "postedOn": "2026-12-22",
+      "lastDate": "2026-12-30",
+      "applyLink": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018343",
+      "summary": "American Express is hiring an Analyst - Data Science in Gurugram and Bengaluru for its Credit and Fraud Risk team. 0 to 30 months of experience, MBA or Master's degree. Hybrid. Apply by 30 December 2026.",
+      "description": [
+        "American Express is hiring an Analyst - Data Science (job ID 26018343) in Gurugram and Bengaluru. It is a full-time, hybrid, day-shift role in the Credit and Fraud Risk (CFR) Analytics and Data Science team, posted on 22 December 2026. American Express lists 30 December 2026 as the apply-before date, so apply soon.",
+        "The role is about developing, deploying and validating predictive models and using them in economic logic to make profitable decisions across risk, fraud and marketing. You will analyze large amounts of data, use Amex network closed-loop data and build new approaches using big data and machine learning.",
+        "The experience asked is 0 to 30 months, so early-career candidates and freshers with an MBA or a Master's degree can apply. This is a separate opening from the earlier Analyst - Data Science listing (job ID 26017301)."
+      ],
+      "responsibilities": [
+        "Understand the core business of American Express and the levers behind its decisions.",
+        "Analyze large amounts of data to find business insights and create new solutions.",
+        "Use closed-loop data from the Amex network to make decisions smarter and more relevant.",
+        "Develop better approaches using big data and machine learning.",
+        "Explain business findings clearly to leadership and key partners across prospect and customer areas.",
+        "Stay aware of developments in finance, payments and analytics."
+      ],
+      "requirements": [
+        "MBA or Master's degree in Economics, Statistics, Computer Science or a related field.",
+        "0 to 30 months of experience in analytics or big data work.",
+        "Skills in SAS, R, Python, Hive, Spark and SQL.",
+        "Knowledge of supervised and unsupervised techniques such as decision trees, neural models, Bayesian models and attribute engineering.",
+        "Ability to work in a team, drive project results and work with global cross-functional partners.",
+        "Strong communication and interpersonal skills, and an innovative, fast-learning approach.",
+        "Preferred: expertise in coding, algorithms and high-performance computing."
+      ],
+      "aboutCompany": "American Express is a global payments and financial services company. Its Credit and Fraud Risk team uses analytics and data science to manage credit and fraud risk for millions of customers."
+    },
+    {
       "id": "deloitte-analyst-research-and-insights-strategy-operations-hyderabad",
       "company": "Deloitte",
       "role": "Analyst - Research and Insights - Strategy & Operations",
