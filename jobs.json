@@ -2,6 +2,62 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "paytm-talent-acquisition-intern-field-recruitment-south-india-remote",
+      "company": "Paytm",
+      "role": "Talent Acquisition Intern - Field Recruitment (South India)",
+      "tags": [
+        "Internship",
+        "Fresher",
+        "HR",
+        "Recruitment",
+        "Remote",
+        "Fintech"
+      ],
+      "employmentType": "INTERN",
+      "batch": "Students and recent graduates (0 to 1 year)",
+      "eligibility": "Pursuing or recently completed a Bachelor's or Master's degree in Human Resources, Business Administration or a related discipline. Fluent in English and at least one of Malayalam, Tamil, Kannada or Telugu.",
+      "experience": "0 to 1 year (students and recent graduates)",
+      "location": "Bengaluru (Remote across India)",
+      "workMode": "Remote",
+      "salary": "Stipend not disclosed by the company",
+      "skills": [
+        "Recruitment",
+        "Sourcing",
+        "Telephonic Screening",
+        "Excel / Google Sheets",
+        "ATS",
+        "Communication",
+        "Malayalam / Tamil / Kannada / Telugu"
+      ],
+      "website": "paytm.com",
+      "postedOn": "2026-12-24",
+      "applyLink": "https://jobs.lever.co/paytm/572e7bf8-6a5b-4393-b550-f66fa409fb02",
+      "summary": "Paytm is hiring a Talent Acquisition Intern for field recruitment across South India. 3-month remote internship for students and recent graduates who are fluent in Malayalam, Tamil, Kannada or Telugu. Immediate joiners.",
+      "description": [
+        "Paytm is hiring a Talent Acquisition Intern - Field Recruitment (South India). The listing shows Bengaluru, Karnataka and the role is remote in India. It is a 3-month, full-time remote internship in HR - Recruitment, for immediate joiners. The posting does not show a date, a closing date or a stipend, so the listing date here is the day we added it.",
+        "You will drive high-volume frontline hiring across key South Indian markets: source, screen and onboard frontline talent with regional recruiters and field sales leaders. You get hands-on exposure to bulk and field hiring, candidate conversion and AI-enabled sourcing in a fast-paced fintech company.",
+        "Students and recent graduates (0 to 1 year) can apply, so freshers are welcome. You need fluency in English plus at least one of Malayalam, Tamil, Kannada or Telugu."
+      ],
+      "responsibilities": [
+        "Build regional talent pipelines for frontline field roles through job portals, social channels, local networks and referral drives across South India.",
+        "Do high-volume first telephonic screenings in Malayalam, Tamil, Kannada or Telugu to check communication, field readiness and role fit.",
+        "Coordinate virtual interviews and field hiring drives between candidates and regional sales managers.",
+        "Maintain candidate databases, daily sourcing trackers and conversion funnels on an ATS and internal dashboards.",
+        "Keep candidates engaged from offer rollout to Day-1 onboarding to reduce drop-offs and improve joining ratios.",
+        "Use AI tools to improve candidate outreach messages, organize sourcing databases and summarize screening feedback."
+      ],
+      "requirements": [
+        "Pursuing or recently completed a Bachelor's or Master's degree in Human Resources, Business Administration or a related discipline.",
+        "Conversational fluency in English and strong verbal fluency in at least one of Malayalam, Tamil, Kannada or Telugu.",
+        "Strong interpersonal, communication and follow-up skills, and comfort handling high-volume candidate calls.",
+        "Ability to join immediately and commit to a full-time, 3-month remote internship.",
+        "Preferred: internship or project experience in recruitment, field hiring, sales support or customer-facing roles.",
+        "Preferred: familiarity with job portals (Naukri, WorkIndia, Apna, LinkedIn), MS Excel or Google Sheets, and basic ATS.",
+        "Preferred: strong interest in a career in Talent Acquisition or HR Operations, and an AI-first mindset."
+      ],
+      "aboutCompany": "Paytm is an Indian mobile payments and financial services company that builds technology to help small businesses with payments and commerce."
+    },
+    {
       "id": "american-express-analyst-data-science-cfr-gurugram-bengaluru",
       "company": "American Express",
       "role": "Analyst - Data Science",
