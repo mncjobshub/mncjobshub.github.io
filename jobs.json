@@ -2,6 +2,69 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "pwc-rr-data-analyst-banking-operations-associate-bengaluru",
+      "company": "PwC",
+      "role": "R&R Data Analyst - Banking Operations (Associate)",
+      "jobId": "777030WD",
+      "tags": [
+        "Data Analyst",
+        "Banking Operations",
+        "AML",
+        "SQL",
+        "Python",
+        "Tableau",
+        "Associate"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "2+ years (4–6 years in analytics also mentioned)",
+      "eligibility": "Bachelor's degree in a quantitative field (Data Analytics, Computer Science, Statistics, Mathematics, Economics, Engineering). At least 2 years of experience.",
+      "experience": "2+ years minimum (4–6 years in analytics environments mentioned)",
+      "location": "Bengaluru",
+      "workMode": "Not specified",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "SQL",
+        "Python",
+        "Pandas",
+        "Airflow",
+        "Tableau",
+        "Looker",
+        "BigQuery",
+        "AML / KYC",
+        "AI Tools"
+      ],
+      "website": "pwc.com",
+      "postedOn": "2026-12-25",
+      "applyLink": "https://jobs-ta.pwc.com/global/en/job/PACPACGLOBAL777030WDEXTERNALENGLOBAL/R-R-Data-Analyst-Banking-Operations-Associate-Bangalore",
+      "summary": "PwC Acceleration Center India is hiring a Data Analyst for Banking Operations (Associate) in Bengaluru, supporting anti-money laundering and sanctions compliance. Needs SQL, Python, Tableau/Looker and 2+ years of experience.",
+      "description": [
+        "PwC Acceleration Center India is hiring a Banking Operations Data Analyst (Associate) in Bengaluru (job ID 777030WD), in the Regulatory and Compliance category. The role sits in the Advisory practice and supports anti-money laundering (AML) and sanctions compliance.",
+        "This is a client-facing role in managed services work involving transaction monitoring, know your customer (KYC) reviews, investigations and regulatory reporting. You will help identify patterns, assess compliance risks and organize information that supports client decisions and regulatory controls.",
+        "The posting lists both a minimum of 2 years of experience and 4–6 years in high-velocity analytics environments (banking or fintech a plus). It also asks for availability for meaningful overlap with US business hours. Check the PwC page for the latest details before applying."
+      ],
+      "responsibilities": [
+        "Run deep-dive analyses across banking operations functions and turn vague business questions into data-backed conclusions.",
+        "Build and maintain Python-based ETL data pipelines following team best practices.",
+        "Build and maintain clean dashboards for operations teams.",
+        "Own the code you write, contribute to the team's shared library and take part in code reviews.",
+        "Validate new and existing data sources so they accurately represent the processes they support.",
+        "Use AI tools such as Claude and Claude Code for development, debugging, documentation and exploratory analysis, and validate the AI output carefully.",
+        "Analyze banking transaction data to spot patterns and support suspicious activity investigations.",
+        "Support KYC reviews, sanctions compliance reviews and preparation of inputs for regulatory reporting."
+      ],
+      "requirements": [
+        "Bachelor's degree, preferably in a quantitative field such as Data Analytics, Computer Science, Statistics, Mathematics, Economics or Engineering.",
+        "At least 2 years of experience; 4–6 years in high-velocity analytics environments (banking or fintech a significant plus).",
+        "Expert-level SQL, including window functions, complex joins and optimization for large datasets.",
+        "Strong Python for data analysis (Pandas or similar) and working knowledge of Airflow.",
+        "Hands-on experience using LLM-based tools such as Claude or Claude Code, with the ability to validate AI-generated output.",
+        "Dashboard experience in Tableau, Looker or similar tools.",
+        "Strong written and spoken English; able to explain complex data to non-technical audiences.",
+        "Availability for overlap with US business hours."
+      ],
+      "aboutCompany": "PwC is a global professional services network offering assurance, tax and advisory services. Its Acceleration Center India supports client work for global teams."
+    },
+    {
       "id": "citi-cash-and-trade-proc-analyst-1-regulatory-reporting-mumbai",
       "company": "Citi",
       "role": "Cash and Trade Proc Analyst 1 - C09 (Regulatory Reporting)",
