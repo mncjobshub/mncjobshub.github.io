@@ -2,6 +2,67 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "apple-technical-analyst-ets-bengaluru",
+      "company": "Apple",
+      "role": "Technical Analyst - ETS",
+      "jobId": "200702178-0321",
+      "tags": [
+        "Data Analyst",
+        "Technical Support",
+        "SQL",
+        "Supply Chain",
+        "Analyst"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "0 to 2 years of experience",
+      "eligibility": "0 to 2 years in a technical support, business analysis or data analyst role in a large enterprise environment, with good SQL skills. BS or MS in Computer Science, Information Systems, Data Science or a related field is preferred; equivalent experience is considered.",
+      "experience": "0 to 2 years",
+      "location": "Bengaluru",
+      "workMode": "Not specified",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "SQL",
+        "Excel",
+        "Data Analysis",
+        "Root Cause Analysis",
+        "Python",
+        "Linux",
+        "Data Visualization",
+        "Documentation"
+      ],
+      "website": "apple.com",
+      "postedOn": "2026-12-25",
+      "applyLink": "https://jobs.apple.com/en-us/details/200702178-0321/technical-analyst-ets",
+      "summary": "Apple is hiring a Technical Analyst for Enterprise Technology Services (IS&T) in Bengaluru. 0 to 2 years of experience in technical support, business analysis or data analysis, with good SQL skills.",
+      "description": [
+        "Apple is hiring a Technical Analyst - ETS (role number 200702178-0321) in Bengaluru, Karnataka, in the Software and Services team. It is a full-time role (40 hours a week), posted on the Apple jobs site on 25 December 2026.",
+        "The role is in Enterprise Technology Services (ETS), part of Apple's Information Systems and Technology (IS&T) organization. You will support the internal Apple teams and external manufacturing partners who rely on Apple's manufacturing data platform for business decisions, and learn how Apple's supply chain works from the inside.",
+        "Apple asks for 0 to 2 years of experience in a technical support, business analysis or data analyst role, so early-career candidates can apply. It does not say that freshers can apply, so read the requirements on the Apple page before applying."
+      ],
+      "responsibilities": [
+        "Own the full lifecycle of support requests: understand the user's problem, investigate, find the root cause, resolve it and document it clearly.",
+        "Communicate clearly with internal Apple engineering and operations teams and external manufacturing partners, and turn technical findings into clear actions.",
+        "Take ownership of complex, cross-functional issues on a large-scale data platform and drive them forward even when the full picture is not clear.",
+        "Spot patterns across issues, such as data quality problems and recurring failures, and work with DevOps/SRE and engineering teams to fix root causes.",
+        "Analyze and interpret data to support business decisions, keeping accuracy high, and prepare clear reports and visualizations.",
+        "Gather requirements and contribute to platform improvements by talking directly to customers about their workflows and needs.",
+        "Create and maintain documentation such as SOPs, process flows and knowledge base content.",
+        "Work with testing and engineering teams on UAT, release validation and feature feedback.",
+        "Contribute to continuous improvement with data, observations and ideas.",
+        "There is an opportunity to travel and work on-site with customers across EMEA and beyond."
+      ],
+      "requirements": [
+        "0 to 2 years in a technical support, business analysis or data analyst role in a large enterprise environment (L2/L3 support experience is a strong indicator).",
+        "Good SQL skills, including complex queries on large datasets to extract, analyze and validate data.",
+        "Clear written and verbal communication, adapted for engineers, operations teams and senior leaders.",
+        "An analytical mindset: form a structured hypothesis from incomplete information and reach a conclusion.",
+        "Experience preparing reports and analysis in Excel or similar tools.",
+        "Preferred: data visualization tools, Python scripting, big data or distributed systems (Kafka, Elasticsearch, Druid), Linux/Unix, and cloud platforms (AWS, GCP).",
+        "Preferred: use of AI tools at work, knowledge of manufacturing or supply chain environments, GDPR awareness, API/MCP integrations, UAT processes, and a BS or MS in Computer Science, Information Systems or Data Science."
+      ],
+      "aboutCompany": "Apple's Information Systems and Technology (IS&T) organisation builds the enterprise and customer technology systems behind Apple's products and services. Apple states that accessibility is a fundamental human right and says this is reflected in its culture, benefits and digital tools."
+    },
+    {
       "id": "paytm-talent-acquisition-intern-field-recruitment-south-india-remote",
       "company": "Paytm",
       "role": "Talent Acquisition Intern - Field Recruitment (South India)",
