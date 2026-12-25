@@ -2,6 +2,63 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "citi-cash-and-trade-proc-analyst-1-regulatory-reporting-mumbai",
+      "company": "Citi",
+      "role": "Cash and Trade Proc Analyst 1 - C09 (Regulatory Reporting)",
+      "jobId": "261016016",
+      "tags": [
+        "Regulatory Reporting",
+        "Banking",
+        "Operations",
+        "Analyst",
+        "Finance"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "Relevant experience preferred (years not stated)",
+      "eligibility": "Bachelor's or university degree (or equivalent experience). Previous relevant experience is preferred; years of experience are not stated.",
+      "experience": "Relevant experience preferred (years not stated)",
+      "location": "Mumbai",
+      "workMode": "Hybrid",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "Regulatory Reporting",
+        "Data Analysis",
+        "Financial Regulations",
+        "Documentation",
+        "Process Improvement",
+        "Communication"
+      ],
+      "website": "citigroup.com",
+      "postedOn": "2026-12-24",
+      "applyLink": "https://jobs.citi.com/job/-/-/287/104998493904",
+      "summary": "Citi is hiring a Cash and Trade Proc Analyst 1 (Regulatory Reporting Analyst) in Mumbai, in Cash Management operations. Prepare and file bank regulatory reports. Bachelor's degree, relevant experience preferred. Hybrid.",
+      "description": [
+        "Citi is hiring a Cash and Trade Proc Analyst 1 - C09 in Mumbai, Maharashtra (job req ID 261016016). The posting describes the role as a Regulatory Reporting Analyst in the Operations - Transaction Services job family group, Cash Management family. It is a full-time hybrid role, posted on the Citi career site on 24 December 2026.",
+        "The Regulatory Reporting Analyst is a developing professional role. You will prepare and file bank regulatory reports based on set metrics or KPIs, keep the reports accurate, timely and complete, and track changes in regulatory requirements.",
+        "The posting says previous relevant experience is preferred but does not state years of experience or say that freshers can apply, so check the requirements on the Citi page before applying."
+      ],
+      "responsibilities": [
+        "Prepare and file bank regulatory reports based on predefined metrics or KPIs, in line with the frequency and timelines set by the regulator.",
+        "Make sure regulatory reports are accurate, timely and complete.",
+        "Work with stakeholders to change processes, improve productivity and make reporting more efficient.",
+        "Track changes in regulatory requirements and update process notes, with proper documentation and approvals.",
+        "Analyze data and find the factors behind variances.",
+        "Give insights on the process and suggest improvements or automation.",
+        "Keep detailed records of reports submitted and queries received from the regulator.",
+        "Stay informed about industry practices and use them in the reporting process.",
+        "Identify and reduce risks and issues while following internal and regulatory requirements.",
+        "Analyze data to monitor data quality and completeness."
+      ],
+      "requirements": [
+        "Bachelor's or university degree, or equivalent experience.",
+        "Previous relevant experience is preferred.",
+        "Basic understanding of financial industry regulations.",
+        "Effective verbal and written communication skills.",
+        "Effective analytical skills and attention to detail."
+      ],
+      "aboutCompany": "Citi is a global bank serving consumers, businesses and governments."
+    },
+    {
       "id": "apple-technical-analyst-ets-bengaluru",
       "company": "Apple",
       "role": "Technical Analyst - ETS",
