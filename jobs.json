@@ -2,6 +2,58 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "aditya-birla-sun-life-insurance-trainee-finance-and-planning-thane",
+      "company": "Aditya Birla Sun Life Insurance",
+      "role": "Trainee - Finance & Planning (Accounts)",
+      "jobId": "ABG108984",
+      "tags": [
+        "Trainee",
+        "Finance",
+        "Planning",
+        "Business Analysis",
+        "Insurance",
+        "Excel"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "1–2 years of experience",
+      "eligibility": "Minimum qualification listed: Chartered Accountant. The description also mentions a Bachelor's degree in Business, Finance or a related field. 1–2 years of experience.",
+      "experience": "1–2 years",
+      "location": "Thane",
+      "workMode": "Not specified",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "Business Planning",
+        "Business Analysis",
+        "KPI Tracking",
+        "Excel",
+        "Reporting",
+        "Communication"
+      ],
+      "website": "adityabirlacapital.com",
+      "postedOn": "2026-07-31",
+      "lastDate": "2027-01-27",
+      "applyLink": "https://abgcareers.peoplestrong.com/job/detail/ABG108984",
+      "summary": "AB Sun Life Insurance is hiring a Trainee in Finance & Planning (CFO's Office, Accounts) at G-Corp Tech Park, Thane. 1–2 years of experience, Excel and analysis skills. Apply before 27 Jan 2027.",
+      "description": [
+        "AB Sun Life Insurance Co Ltd (Aditya Birla Group, Financial Services) is hiring a Trainee (grade TR) for the Finance & Planning team under the CFO's Office, in the Accounts department (job ID ABG108984). The worksite is G-Corp Tech Park, Thane, Maharashtra. There is 1 position.",
+        "The role supports business planning and strategic initiatives, tracks KPIs and prepares performance reports. The posting was published on 31 Jul 2026 and the end date is 27 Jan 2027.",
+        "The posting asks for 1–2 years of experience and lists Chartered Accountant as the minimum qualification, while the description mentions a Bachelor's degree in Business, Finance or a related field. It does not say freshers can apply, so confirm the eligibility on the official page before applying."
+      ],
+      "responsibilities": [
+        "Support business planning and strategic initiatives.",
+        "Analyze performance and prepare reports.",
+        "Track KPIs and provide business insights.",
+        "Work with cross-functional teams to drive growth."
+      ],
+      "requirements": [
+        "Minimum qualification listed in the posting: Chartered Accountant.",
+        "Bachelor's degree in Business, Finance or a related field (as stated in the job description).",
+        "1–2 years of experience; experience in planning, strategy or business analysis.",
+        "Strong analytical, communication and Excel skills."
+      ],
+      "aboutCompany": "AB Sun Life Insurance Co Ltd is a life insurance company in the financial services business of the Aditya Birla Group. This role sits in its Finance & Planning team under the CFO's Office."
+    },
+    {
       "id": "accenture-ai-ml-computational-science-senior-analyst-demand-planning-bengaluru",
       "company": "Accenture",
       "role": "AI/ML Computational Science Senior Analyst (Demand Planning Analytics)",
