@@ -2,6 +2,70 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "accenture-ai-ml-computational-science-senior-analyst-demand-planning-bengaluru",
+      "company": "Accenture",
+      "role": "AI/ML Computational Science Senior Analyst (Demand Planning Analytics)",
+      "jobId": "R00382760",
+      "tags": [
+        "Demand Planning",
+        "Forecasting",
+        "Supply Chain",
+        "Power BI",
+        "Senior Analyst",
+        "Experienced"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "2–5 years (skills section asks for 3+ years)",
+      "eligibility": "Any graduate. Bachelor's degree in Supply Chain, Operations, Business, Statistics, Economics, Engineering or a related field, or equivalent experience. 2–5 years of experience.",
+      "experience": "2–5 years (3+ years in demand planning or forecasting mentioned)",
+      "location": "Bengaluru",
+      "workMode": "Not specified",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "Demand Planning",
+        "Statistical Forecasting",
+        "WMAPE",
+        "Forecast Accuracy",
+        "Power BI",
+        "Microsoft Excel",
+        "SAP",
+        "Logility DP"
+      ],
+      "website": "accenture.com",
+      "postedOn": "2026-12-26",
+      "applyLink": "https://www.accenture.com/in-en/careers/jobdetails?id=R00382760_en",
+      "summary": "Accenture is hiring an AI/ML Computational Science Senior Analyst for a Demand Planning Analytics offering in Bengaluru. Needs 2–5 years of experience in forecasting, WMAPE and forecast-accuracy analysis, Excel and Power BI.",
+      "description": [
+        "Accenture is hiring an AI/ML Computational Science Senior Analyst (job no. R00382760) in Bengaluru. It is a full-time role. The posting itself describes the work as a Demand Planning Senior Analyst in a Demand Planning Analytics offering.",
+        "The Accenture team supports the client's demand planning across brand processes. It delivers forecast execution, analytics, exception management and continuous improvement within the client's guardrails and thresholds. The client keeps final forecast sign-off.",
+        "The process covers pre-season, carryover, long-range, new-product and in-season forecasting, size profiling, demand segmentation, alert management and forecast-accuracy analysis, using Logility DP and Power BI. The posting header says 2–5 years of experience, while the skills section asks for 3+ years. The posting does not say freshers can apply, so check the Accenture page before applying."
+      ],
+      "responsibilities": [
+        "Run assigned demand planning workstreams with limited supervision, meeting SLA and quality standards.",
+        "Guide junior analysts on procedures, tools and data validation, and review their work.",
+        "Maintain demand planning procedures, SOPs and training materials, and follow account controls.",
+        "Collect, clean, normalize and validate demand planning inputs from approved data sources.",
+        "Calculate and report forecasting KPIs: forecast accuracy, WMAPE, bias, service level and cumulative forecast error.",
+        "Do 7-month and 3-month root-cause analysis and produce accuracy reports, dashboards and sell-in and sell-through analysis.",
+        "Review statistical model performance, tune approved forecasting parameters and recommend improvements.",
+        "Run client carryover forecasting and Logility DP batch updates using approved models.",
+        "Review NetPosition supportability and escalate exceptions.",
+        "Set up and maintain size profiles, and monitor their accuracy.",
+        "Monitor Logility DP and Power BI alerts, resolve standard exceptions within SLA and escalate larger risks with facts, impact and recommendations.",
+        "Do demand segmentation by classifying and clustering SKUs, and support pre-season forecasting and new-style setup."
+      ],
+      "requirements": [
+        "Any graduate; Bachelor's degree in Supply Chain, Operations, Business, Statistics, Economics, Engineering or a related field, or equivalent experience.",
+        "2–5 years of experience; 3+ years of demand planning, forecasting, S&OP or supply-chain analytics experience is mentioned in the skills section.",
+        "Statistical forecasting, WMAPE, bias and forecast-accuracy analysis.",
+        "Microsoft Excel, Power BI, SAP, M3 and SharePoint.",
+        "Ability to work independently, manage your own workload, review work for quality and guide junior team members.",
+        "Able to work within client guardrails, approvals and SLAs.",
+        "Nice to have: Logility DP, apparel or retail planning, S&OP, and automation or AI-enabled demand sensing."
+      ],
+      "aboutCompany": "Accenture is a global business reinvention and technology company. It says it has approximately 814,000 people and serves more than 9,000 clients. It states that no one is ever required to pay for employment at Accenture. If anyone asks you for money, do not respond and report it to india.fc.check@accenture.com."
+    },
+    {
       "id": "pwc-rr-data-analyst-banking-operations-associate-bengaluru",
       "company": "PwC",
       "role": "R&R Data Analyst - Banking Operations (Associate)",
