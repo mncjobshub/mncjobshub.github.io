@@ -2,6 +2,62 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "etraveli-group-data-analyst-i-mumbai",
+      "company": "Etraveli Group",
+      "role": "Data Analyst-I",
+      "tags": [
+        "Data Analyst",
+        "SQL",
+        "Qlik Sense",
+        "Power BI",
+        "Customer Service",
+        "Experienced"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "3–5 years of experience",
+      "eligibility": "3–5 years of hands-on experience in a Data Analysis, Business Intelligence or Operational Reporting role (BPO or contact centre experience is an advantage).",
+      "experience": "3–5 years",
+      "location": "Mumbai",
+      "workMode": "Not specified",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "SQL",
+        "Qlik Sense",
+        "QlikView",
+        "Power BI",
+        "Tableau",
+        "Looker Studio",
+        "Excel",
+        "Google Sheets",
+        "KPI Reporting"
+      ],
+      "website": "etraveligroup.com",
+      "postedOn": "2026-12-27",
+      "applyLink": "https://etraveligroup.teamtailor.com/jobs/8483961-data-analyst-i",
+      "summary": "Etraveli Group is hiring a Data Analyst-I in Mumbai for its Customer Services department. Needs 3–5 years of experience, strong SQL, Qlik Sense or other BI tools and advanced Excel.",
+      "description": [
+        "Etraveli Group is hiring a Data Analyst-I in Mumbai for its Customer Services department. The department works on improving the customer experience through automation, process optimization and quality governance.",
+        "You will give actionable insights and reporting to global stakeholders across the Customer Services organization, so they can make data-driven decisions. The work includes KPI reporting, dashboards in Qlik Sense and SQL-based data extraction.",
+        "The posting asks for 3–5 years of experience, so this role is not for freshers. The posting does not state the work mode, salary or a closing date, so check the Etraveli careers page before you apply."
+      ],
+      "responsibilities": [
+        "Monitor, analyse and report on core Customer Service KPIs and operational metrics on a daily, weekly and monthly basis.",
+        "Design, build and maintain interactive productivity dashboards for cross-functional teams using BI tools such as Qlik Sense.",
+        "Write efficient SQL queries to extract, transform and model complex datasets from relational databases for ad-hoc and routine requests.",
+        "Work with global business leads to understand data needs, manage the reporting request queue and explain insights to technical and non-technical audiences.",
+        "Identify operational trends, inefficiencies and data quality gaps to help leadership drive automation and workflow improvements."
+      ],
+      "requirements": [
+        "3–5 years of hands-on experience in a data analysis, business intelligence or operational reporting role; BPO or contact centre experience is highly advantageous.",
+        "Strong experience writing complex SQL queries for extraction, aggregation and analysis.",
+        "Hands-on experience building reports and dashboards in Qlik Sense or QlikView, Power BI, Tableau or Looker Studio (preferred).",
+        "Advanced Excel and Google Sheets skills, including INDEX/MATCH, XLOOKUP, nested logic, pivot tables and data modelling.",
+        "Ability to clean, manipulate and draw insights from large, complex, unaggregated datasets.",
+        "Self-driven, comfortable in a fast-paced environment, and good communication with global stakeholders."
+      ],
+      "aboutCompany": "Etraveli Group is a global flight technology provider that sells flights and delivers flight content and fintech products. It partners with platforms such as Booking.com, Google Flights, Skyscanner and Kayak, and runs its own travel brands including Gotogate, Mytrip and Flightnetwork. It says it has more than 3,200 people, with major offices in Sweden (HQ), Greece, India, Canada, Israel, Poland, the UK and Uruguay."
+    },
+    {
       "id": "aditya-birla-sun-life-insurance-trainee-finance-and-planning-thane",
       "company": "Aditya Birla Sun Life Insurance",
       "role": "Trainee - Finance & Planning (Accounts)",
