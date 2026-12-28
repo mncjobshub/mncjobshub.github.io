@@ -2,6 +2,43 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "revature-junior-trainer-india",
+      "company": "Revature",
+      "role": "Junior Trainer",
+      "tags": [
+        "Junior Trainer",
+        "Training",
+        "Fresher",
+        "Any Graduate"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "Freshers eligible",
+      "eligibility": "Any branch graduate. Freshers are eligible.",
+      "experience": "Freshers",
+      "location": "India",
+      "workMode": "Not specified",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "Training"
+      ],
+      "website": "revature.com",
+      "postedOn": "2026-12-28",
+      "applyLink": "https://revature.com/revature-junior-trainer-candidature-confirmation-form",
+      "summary": "Revature is hiring Junior Trainers. Any branch graduate can apply and freshers are eligible. Apply through Revature's official candidature confirmation form before hiring closes.",
+      "description": [
+        "Revature is hiring for the Junior Trainer role. Graduates from any branch can apply, and freshers are eligible.",
+        "Applications are taken through Revature's official candidature confirmation form. The form page does not list the job location, experience, salary, job description or a closing date, so we show only what is confirmed. The posting says to apply before hiring closes, so apply early.",
+        "Check the form page for the latest details before you apply."
+      ],
+      "responsibilities": [],
+      "requirements": [
+        "Graduate in any branch.",
+        "Freshers are eligible."
+      ],
+      "aboutCompany": "Revature is a technology training and talent company. This listing is for its Junior Trainer role, and applications go through Revature's own candidature form.",
+      "logo": "assets/logos/revature.png"
+    },
+    {
       "id": "etraveli-group-data-analyst-i-mumbai",
       "company": "Etraveli Group",
       "role": "Data Analyst-I",
