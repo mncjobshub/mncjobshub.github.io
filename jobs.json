@@ -2,6 +2,48 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "hcltech-graduate-trainee-global-service-desk-pan-india",
+      "company": "HCLTech",
+      "role": "Graduate Trainee - Global Service Desk",
+      "tags": [
+        "Graduate Trainee",
+        "Fresher",
+        "Service Desk",
+        "IT Support",
+        "Any Graduate",
+        "Pan India"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "2024, 2025 and 2026 graduates",
+      "eligibility": "Any UG degree (fresher graduate). Graduation passing year 2024, 2025 or 2026. 60% and above is the percentage eligibility criteria.",
+      "experience": "Freshers",
+      "location": "Pan India",
+      "workMode": "Not specified",
+      "salary": "As per the standard HCLTech grid (not disclosed)",
+      "skills": [
+        "Global Service Desk"
+      ],
+      "website": "hcltech.com",
+      "postedOn": "2026-12-29",
+      "applyLink": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=N-edGDrJWk-LaG9MqZQZEs7ZQa-jV8dKqgLxmHVlbZZUMTBJN0pXVzZPNzFGUjBPRFlGMUNSM1JZSi4u",
+      "summary": "HCLTech is taking registrations for Graduate Trainees in the Global Service Desk, Pan India. Any UG graduate of the 2024, 2025 or 2026 batch with 60% and above can apply. There is a 12-month service agreement.",
+      "description": [
+        "HCLTech has opened a candidate registration form for the Graduate Trainee role in the Global Service Desk. The location is Pan India.",
+        "Any fresher graduate with a UG degree who passed out in 2024, 2025 or 2026 can apply. The percentage eligibility criteria is 60% and above, and the CTC is offered as per the standard HCLTech grid.",
+        "The role comes with a 12-month service agreement (as applicable). If you leave before completing 12 months, you are liable to pay Rs 50,000 to the organization. Read this condition carefully before you apply.",
+        "The form does not give a closing date, work mode or detailed job duties, so check the instructions on the form before you fill it in."
+      ],
+      "responsibilities": [],
+      "requirements": [
+        "Any UG degree (fresher graduate).",
+        "Graduation passing year: 2024, 2025 or 2026.",
+        "60% and above, as per the percentage eligibility criteria.",
+        "Willingness to sign a 12-month service agreement (as applicable); leaving earlier means paying Rs 50,000 to the organization.",
+        "Role: Global Service Desk. Location: Pan India."
+      ],
+      "aboutCompany": "HCLTech is a global technology company. This listing is for a Graduate Trainee role in its Global Service Desk, and applications go through HCLTech's candidate registration form."
+    },
+    {
       "id": "revature-junior-trainer-india",
       "company": "Revature",
       "role": "Junior Trainer",
