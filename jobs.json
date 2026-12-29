@@ -2,6 +2,68 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "kpmg-servicenow-associate-consultant-bengaluru",
+      "company": "KPMG",
+      "role": "ServiceNow Associate Consultant",
+      "jobId": "30052798",
+      "tags": [
+        "ServiceNow",
+        "ITSM",
+        "CMDB",
+        "Integrations",
+        "REST API",
+        "Associate Consultant"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "B.Tech, BCA or MCA",
+      "eligibility": "B.Tech, BCA or MCA. Prior working experience in the ServiceNow tool is required.",
+      "experience": "Prior ServiceNow experience required (years not specified)",
+      "location": "Bengaluru",
+      "workMode": "Not specified",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "ServiceNow",
+        "ITSM",
+        "CMDB",
+        "SAM",
+        "REST API",
+        "JSON",
+        "JavaScript",
+        "HTML",
+        "XML",
+        "ITIL"
+      ],
+      "website": "kpmg.com",
+      "postedOn": "2026-12-17",
+      "lastDate": "2027-01-05",
+      "applyLink": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30052798",
+      "summary": "KPMG is hiring a ServiceNow Associate Consultant in Bengaluru. Work on ITSM, integrations, CMDB and SAM on the ServiceNow platform. B.Tech, BCA or MCA with prior ServiceNow experience. Apply before 5 Jan 2027.",
+      "description": [
+        "KPMG is hiring a ServiceNow Associate Consultant (job ID 30052798). The role is to develop technical solutions on the ServiceNow platform that meet the business needs of the IT department and beyond. It is a full-time job.",
+        "The work covers ITSM, integrations, CMDB, SAM and other ServiceNow modules. You will also help other developers integrate existing systems with ServiceNow, create technical design documents and write unit test cases.",
+        "The posting lists Bengaluru (Bangalore, Karnataka) as the location at the top, while the Job Info section shows Salarpuria Knowledge City, Hyderabad. It was posted on 17 Dec 2026 and the apply-before date is 5 Jan 2027. The post does not say how many years of experience are needed, so check the KPMG page before you apply."
+      ],
+      "responsibilities": [
+        "Develop ITSM, integrations, CMDB, SAM and other modules on the ServiceNow platform.",
+        "Follow best development practices during support and development.",
+        "Support other developers in integrating existing systems with ServiceNow.",
+        "Create technical design documents and write unit test cases.",
+        "Do ServiceNow upgrades and follow the upgrade process.",
+        "Work in the second shift in India when required."
+      ],
+      "requirements": [
+        "B.Tech, BCA or MCA.",
+        "Prior working experience in the ServiceNow tool; strong hands-on experience in support or development.",
+        "ServiceNow integration with SaaS and external applications using REST API, web services and JSON.",
+        "Knowledge of web technologies such as XML, HTML and JavaScript.",
+        "Good knowledge of the ServiceNow upgrade process.",
+        "Ability to work in a changing environment, under pressure and with tight timelines.",
+        "Strong communication, collaboration and analytical skills; able to work independently and in a team.",
+        "Desired: Certified System Administrator and ITIL certifications. Preferred: other ServiceNow certifications."
+      ],
+      "aboutCompany": "KPMG is a global professional services firm that offers audit, tax and advisory services. This listing is for a ServiceNow Associate Consultant role, and applications go through KPMG's careers site."
+    },
+    {
       "id": "hcltech-graduate-trainee-global-service-desk-pan-india",
       "company": "HCLTech",
       "role": "Graduate Trainee - Global Service Desk",
