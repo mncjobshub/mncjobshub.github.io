@@ -2,6 +2,171 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "google-sales-strategy-and-operations-analyst-google-cloud-bengaluru",
+      "company": "Google",
+      "role": "Sales Strategy and Operations Analyst, Google Cloud",
+      "tags": [
+        "Sales Operations",
+        "Business Strategy",
+        "SQL",
+        "Business Intelligence",
+        "Google Cloud",
+        "Experienced"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "4+ years of experience",
+      "eligibility": "Bachelor's degree or equivalent practical experience. 4 years of experience in sales operations, sales finance, planning, consulting, investment banking or similar data-driven business roles.",
+      "experience": "4+ years (5 years preferred)",
+      "location": "Bengaluru",
+      "workMode": "Not specified",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "SQL",
+        "Business Intelligence",
+        "Spreadsheet Modeling",
+        "Dashboards",
+        "Sales Performance Metrics",
+        "Business Strategy"
+      ],
+      "website": "google.com",
+      "postedOn": "2026-12-30",
+      "applyLink": "https://www.google.com/about/careers/applications/jobs/results/81771579876221638-sales-strategy-and-operations-analyst/",
+      "summary": "Google is hiring a Sales Strategy and Operations Analyst for Google Cloud in Bengaluru. Needs 4+ years in sales operations, planning or similar roles, plus SQL or BI tools and sales metrics modeling.",
+      "description": [
+        "Google is hiring a Sales Strategy and Operations Analyst for Google Cloud in Bengaluru, Karnataka. The role sits in the Business Strategy & Operations organization, which gives business-critical insights using analytics and helps align company priorities with day-to-day operations.",
+        "You will give investigative insights to Google Cloud Sales leadership, work with Sales, Operations, Business Intelligence and Finance teams, and manage spreadsheet models and dashboards for sales performance metrics.",
+        "The minimum requirement is 4 years of experience, so this role is not for freshers. The posting does not give a posting date, closing date, work mode or salary, so check the Google Careers page for the latest details."
+      ],
+      "responsibilities": [
+        "Influence executive-level decisions with deep, scalable and actionable investigative insights into core business decisions.",
+        "Structure and communicate complex, ambiguous business issues to advise the Google Cloud Sales leadership team.",
+        "Build a network across Sales, Operations, Business Intelligence and Finance to resolve investigative and operational questions.",
+        "Design scalable processes to reduce inefficiencies.",
+        "Manage spreadsheet modeling and dashboard creation for sales performance metrics."
+      ],
+      "requirements": [
+        "Bachelor's degree or equivalent practical experience.",
+        "4 years of experience in sales operations, sales finance, planning, consulting, investment banking or similar data-driven business roles.",
+        "Experience with SQL and other database, scripting or business intelligence tools.",
+        "Experience modeling enterprise sales performance metrics such as consumption-based business and bookings.",
+        "Preferred: 5 years of experience in similar roles.",
+        "Preferred: strong investigative and communication skills, and the ability to explain and defend clear insights from complex analysis.",
+        "Preferred: strong business judgment and the ability to influence business leadership.",
+        "English proficiency is required for all Google roles unless the posting says otherwise."
+      ],
+      "aboutCompany": "Google is a global technology company known for Search, Android, Cloud and YouTube. Google Cloud helps organizations digitally transform their business, and says customers in more than 200 countries and territories use it."
+    },
+    {
+      "id": "accenture-measurement-and-reporting-associate-bengaluru",
+      "company": "Accenture",
+      "role": "Measurement and Reporting Associate",
+      "jobId": "AIOC-S01682131",
+      "tags": [
+        "Reporting Analytics",
+        "Business Reporting",
+        "Governance",
+        "Excel",
+        "MIS",
+        "Associate"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "Any graduate (0–2 years; also stated as 1 to 3 years)",
+      "eligibility": "Any graduation. The posting header says 0–2 years of experience and the description says 1 to 3 years.",
+      "experience": "0–2 years (description also says 1 to 3 years)",
+      "location": "Bengaluru",
+      "workMode": "Not specified",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "Reporting Analytics",
+        "MS Excel",
+        "Advanced Excel Formulas",
+        "PowerPoint",
+        "KPI Reporting",
+        "SLA Reporting"
+      ],
+      "website": "accenture.com",
+      "postedOn": "2026-12-30",
+      "applyLink": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01682131_en",
+      "summary": "Accenture is hiring a Measurement and Reporting Associate in Bengaluru for Business Reporting & Governance. Any graduate can apply. Needs advanced Excel, PowerPoint and experience reporting operational KPIs.",
+      "description": [
+        "Accenture is hiring a Measurement and Reporting Associate (job no. AIOC-S01682131) in Bengaluru. It is a full-time role in the Business Reporting & Governance vertical, with Reporting Analytics as the primary skill.",
+        "The Governance team sets up tracking for SLAs, KPIs and other day-to-day operations. It is also responsible for contractual compliance, including governance, reporting, incident management, change management and survey management, while driving automation and analytics.",
+        "The posting header says 0–2 years of experience, but the description says 1 to 3 years. It does not say that freshers can apply, so check the Accenture page before applying. The work schedule preference is India (IST)."
+      ],
+      "responsibilities": [
+        "Publish daily, weekly or monthly reports on time and with accuracy.",
+        "Support delivery of ad hoc reports.",
+        "Identify opportunities to automate reports."
+      ],
+      "requirements": [
+        "Any graduation.",
+        "Primary skill: Reporting Analytics.",
+        "Experience in reporting contractual metrics and operational KPIs.",
+        "Proficient in MS Office, with advanced knowledge of Excel formulas.",
+        "Ability to create meaningful presentations in PowerPoint.",
+        "Decent communication skills with professional presence.",
+        "Adaptability to change and ability to work across a heavily matrixed organization."
+      ],
+      "aboutCompany": "Accenture is a global business reinvention and technology company. It says it has approximately 814,000 people and serves more than 9,000 clients. It states that no one is ever required to pay for employment at Accenture. If anyone asks you for money, do not respond and report it to india.fc.check@accenture.com."
+    },
+    {
+      "id": "ey-risk-analyst-supplier-risk-assurance-bengaluru",
+      "company": "EY",
+      "role": "Risk Analyst - Supplier Risk Assurance (Associate)",
+      "jobId": "1772822",
+      "tags": [
+        "Risk Analyst",
+        "Information Security",
+        "Third Party Risk",
+        "ISO 27001",
+        "IT Risk",
+        "Associate"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "Bachelor's degree in computer science or a related field",
+      "eligibility": "Bachelor's degree or higher in computer science or a related discipline such as engineering, or equivalent experience. Experience in information security, IT risk management, internal audit or compliance.",
+      "experience": "Not specified (experience in information security, IT risk, internal audit or compliance required)",
+      "location": "Bengaluru",
+      "workMode": "Not specified",
+      "salary": "Competitive (amount not disclosed)",
+      "skills": [
+        "Information Security",
+        "IT Risk Management",
+        "ISO 27001",
+        "NIST",
+        "SOC",
+        "Spotfire",
+        "Excel",
+        "SharePoint"
+      ],
+      "website": "ey.com",
+      "postedOn": "2026-12-29",
+      "applyLink": "https://careers.ey.com/ey/job/Bengaluru-Risk-Analyst-KA-560048/1469548533/",
+      "summary": "EY is hiring a Risk Analyst for its Supplier Risk Assurance team (Global Information Security) in Bengaluru. Needs a computer science or related degree and experience in information security, IT risk, internal audit or compliance.",
+      "description": [
+        "EY is hiring a Risk Analyst (requisition ID 1772822) in Bengaluru for the Supplier Risk Assurance program in EY Technology's Global Information Security team. The job title inside the posting is Supplier Risk Assurance Analyst – Associate. The posting is dated 29 Dec 2026.",
+        "The program checks and monitors information security risk from the firm's use of third-party technology suppliers. It measures risk against EY security controls, industry standards, regulations and laws, and advises engagement managers, the procurement team and the Legal team on how to treat the risk.",
+        "You will do inherent risk assessments, vendor research, reporting, data analytics and stakeholder communication. The posting does not say how many years of experience are needed, and it does not state the work mode or a closing date. Check the EY careers page before you apply."
+      ],
+      "responsibilities": [
+        "Conduct inherent risk assessments of third-party technology suppliers.",
+        "Do vendor research and reporting.",
+        "Do data analytics to inform risk decisions.",
+        "Communicate with stakeholders such as engagement managers, procurement and Legal teams.",
+        "Handle other tasks needed for the Supplier Risk Assurance mission."
+      ],
+      "requirements": [
+        "Bachelor's degree or higher in computer science or a related field such as engineering, or equivalent experience.",
+        "Experience in any of: information security, IT risk management, internal audit or compliance.",
+        "Awareness of information security controls such as ISO 27001, NIST or SOC.",
+        "Strong analytical skills to turn technical data, survey results and project information into risk decisions.",
+        "Strong oral and written English communication and the ability to handle multiple, shifting priorities.",
+        "Nice to have: working knowledge of data analytics tools such as Spotfire and Excel, and Microsoft Office and SharePoint.",
+        "Nice to have: experience, skills or education in information security technical areas."
+      ],
+      "aboutCompany": "EY is a global professional services firm. Its teams in over 150 countries work across assurance, consulting, law, strategy, tax and transactions to help clients grow, transform and operate."
+    },
+    {
       "id": "kpmg-servicenow-associate-consultant-bengaluru",
       "company": "KPMG",
       "role": "ServiceNow Associate Consultant",
