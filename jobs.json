@@ -2,6 +2,67 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "amazon-data-scientist-international-seller-services-bengaluru-hyderabad",
+      "company": "Amazon",
+      "role": "Data Scientist, International Seller Services",
+      "jobId": "10637635",
+      "tags": [
+        "Data Scientist",
+        "Machine Learning",
+        "Python",
+        "Statistics",
+        "Deep Learning",
+        "Experienced"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "Master's degree in STEM, 2+ years of experience",
+      "eligibility": "Master's degree in Science, Technology, Engineering or Mathematics (STEM), or experience working in STEM. 2+ years as a data or research scientist, statistician or quantitative analyst in an internet-based company with complex and big data sources.",
+      "experience": "2+ years",
+      "location": "Bengaluru and Hyderabad",
+      "workMode": "Not specified",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "Python",
+        "SQL",
+        "Machine Learning",
+        "Deep Learning",
+        "TensorFlow",
+        "PyTorch",
+        "LangChain",
+        "Spark",
+        "Redshift",
+        "Statistics"
+      ],
+      "website": "amazon.jobs",
+      "postedOn": "2026-12-29",
+      "applyLink": "https://www.amazon.jobs/jobs/10637635/data-scientist-international-seller-services",
+      "summary": "Amazon is hiring a Data Scientist for International Seller Services in Bengaluru and Hyderabad. Needs a Master's degree in STEM, 2+ years of experience, Python, SQL and machine learning.",
+      "description": [
+        "Amazon is hiring a Data Scientist for its International Seller Services (ISS) team in Bengaluru and Hyderabad (job ID 10637635). It is a full-time role, posted on 29 Dec 2026.",
+        "You will apply statistics, machine learning and data analysis to well-defined business problems, work with large datasets from multiple sources, build and validate models, and create metrics that measure the impact of your work.",
+        "The ISS team helps sellers across EU5, China, Japan, Australia, Brazil and Turkey make their selection available to customers globally. The posting prefers experience with scalable agentic, reinforcement learning or forecasting products. It does not give a closing date, so check the Amazon page before applying."
+      ],
+      "responsibilities": [
+        "Build and validate models and create metrics that measure the impact of your work.",
+        "Work with large-scale datasets from multiple sources, and review data pipelines and model performance.",
+        "Write queries, refine features and test new modeling approaches.",
+        "Meet business partners to understand their problems and present findings.",
+        "Take part in design and scoping discussions and code reviews, and explore how generative AI can help your work.",
+        "Turn informal customer requirements into clear problem definitions and ML products."
+      ],
+      "requirements": [
+        "Master's degree in statistics, computer science or ML-related fields (Master's in STEM, or experience working in STEM).",
+        "2+ years as a data or research scientist, statistician or quantitative analyst in an internet-based company with complex and big data sources.",
+        "1+ years of experience with data querying languages (e.g. SQL), scripting languages (e.g. Python) or statistical software (e.g. R, SAS, Matlab).",
+        "1+ years of creating or contributing to mathematical textbooks, research papers or educational content.",
+        "Clear, structured and modular Python scripts; experience with ML and deep learning frameworks such as TensorFlow, Keras and PyTorch, and agentic frameworks such as LangChain and CrewAI.",
+        "Experience building data pipelines and querying Spark, Hive, Redshift or similar large data warehouses.",
+        "Preferred: Ph.D. in STEM, knowledge of SPSS, SAS or R, and experience with Hadoop, Spark or Hive.",
+        "Preferred: experience working with or evaluating AI systems, and clear written and verbal communication."
+      ],
+      "aboutCompany": "Amazon is one of the world's largest online retail and technology companies. The International Seller Services team helps sellers across EU5, China, Japan, Australia, Brazil and Turkey make their selection available to customers around the world."
+    },
+    {
       "id": "google-sales-strategy-and-operations-analyst-google-cloud-bengaluru",
       "company": "Google",
       "role": "Sales Strategy and Operations Analyst, Google Cloud",
