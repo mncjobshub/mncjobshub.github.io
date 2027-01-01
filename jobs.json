@@ -2,6 +2,229 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "amazon-business-intelligence-engineer-amazon-last-mile-hyderabad",
+      "company": "Amazon",
+      "role": "Business Intelligence Engineer, Amazon Last Mile",
+      "jobId": "10408712",
+      "tags": [
+        "Business Intelligence",
+        "BI Engineer",
+        "SQL",
+        "Python",
+        "Tableau",
+        "Logistics",
+        "Experienced"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "3+ years of experience",
+      "eligibility": "Bachelor's degree or above in business administration, finance, economics, computer science, data science, engineering or a related field, or 2+ years of Amazon RME (BB/3P) full-time exempt experience. 3+ years of analyzing and interpreting data.",
+      "experience": "3+ years",
+      "location": "Hyderabad",
+      "workMode": "Not specified",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "SQL",
+        "Python",
+        "Tableau",
+        "QuickSight",
+        "Redshift",
+        "ETL",
+        "Data Modeling",
+        "Statistical Analysis",
+        "Excel"
+      ],
+      "website": "amazon.jobs",
+      "postedOn": "2026-05-01",
+      "applyLink": "https://www.amazon.jobs/jobs/10408712/business-intelligence-engineer-amazon-last-mile",
+      "summary": "Amazon is hiring a Business Intelligence Engineer for its Last Mile Routing & Planning team in Hyderabad. Needs 3+ years of data analysis, 2+ years of Tableau or QuickSight, SQL and Python.",
+      "description": [
+        "Amazon is hiring a Business Intelligence Engineer for Amazon Last Mile in Hyderabad (job ID 10408712). It is a full-time role, posted on 1 May 2026.",
+        "The Last Mile Routing & Planning organization builds software, algorithms and tools for home delivery. You will work with product managers, data scientists and software engineers, and use data and analytics to improve the scale, efficiency and quality of the routes built for drivers.",
+        "You will present analyses, plans and recommendations to senior leadership. The posting does not give a closing date or work mode, so check the Amazon page before applying."
+      ],
+      "responsibilities": [
+        "Create actionable business insights using analytical and statistical rigor to answer business questions and improve operations.",
+        "Work with product managers, software engineering, data science and data engineering partners to design and develop analytic capabilities.",
+        "Define and govern key business metrics, and build automated dashboards and self-service analytics.",
+        "Handle ambiguity to build analytic solutions and shape work for junior team members."
+      ],
+      "requirements": [
+        "3+ years of analyzing and interpreting data with Redshift, Oracle, NoSQL or similar.",
+        "2+ years of Tableau Desktop, QuickSight or other data visualization software.",
+        "Bachelor's degree or above in business administration, finance, economics, computer science, data science, engineering or a related field, or 2+ years of Amazon RME (BB/3P) full-time exempt experience.",
+        "Experience with data modeling, warehousing and building ETL pipelines.",
+        "Experience with statistical packages such as R, SAS or Matlab.",
+        "Experience using SQL to pull data from a database or warehouse, and Python scripting to process data for modeling.",
+        "Preferred: Master's degree in BI, finance, engineering, statistics, computer science, mathematics or a similar field.",
+        "Preferred: advanced Excel (pivot tables, macros, VBA), AWS (EC2, DynamoDB, S3, Redshift), data mining and ETL experience, and experience recommending new business metrics."
+      ],
+      "aboutCompany": "Amazon is one of the world's largest online retail and technology companies. The Last Mile Routing & Planning team builds the software, algorithms and tools behind Amazon's home delivery."
+    },
+    {
+      "id": "citi-risk-reporting-2lod-lead-analyst-vice-president-mumbai-chennai",
+      "company": "Citi",
+      "role": "Risk Reporting 2LOD Lead Analyst, Vice President",
+      "jobId": "261015488",
+      "tags": [
+        "Risk Analytics",
+        "Credit Risk",
+        "Risk Reporting",
+        "Vice President",
+        "Hybrid",
+        "Experienced"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "8+ years of experience",
+      "eligibility": "Bachelor's or master's degree in business, analytics, finance, economics, computer science or a related analytical field. 8+ years of progressive financial services experience.",
+      "experience": "8+ years",
+      "location": "Mumbai and Chennai",
+      "workMode": "Hybrid",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "Credit Risk",
+        "Risk Analytics",
+        "Management Reporting",
+        "Business Intelligence",
+        "Governance",
+        "Analytical Thinking"
+      ],
+      "website": "citigroup.com",
+      "postedOn": "2026-12-31",
+      "applyLink": "https://jobs.citi.com/job/-/-/287/105275339552",
+      "summary": "Citi is hiring a Vice President, Risk Reporting 2LOD Lead Analyst in Mumbai and Chennai (hybrid). Needs 8+ years in financial services with a focus on credit risk, analytics or business intelligence.",
+      "description": [
+        "Citi is hiring a Vice President for Risk Reporting 2LOD (internal title: Risk Analytics and Measures 2LOD) in Mumbai and Chennai (requisition 261015488). It is a full-time, hybrid role posted on 31 Dec 2026, with three days in the office and two days remote.",
+        "The role sits in Citi's Consumer Cards Risk and Wealth Risk organization. You will lead global retail credit risk analytics and measurement, own end-to-end delivery of risk analytics, partner with technology teams on compliant reporting solutions, and help digitize how Citi measures and monitors risk.",
+        "The posting requires 8+ years of experience, so this role is not for freshers. It does not give a closing date, so check the Citi page before applying."
+      ],
+      "responsibilities": [
+        "Deliver timely, high-quality and compliant risk analytics and measures.",
+        "Lead the redesign of risk analytics and reporting products to modernize data sources, aggregation methods and reporting tools.",
+        "Work with risk policy owners and stakeholders in the first and second lines of defense to simplify and digitize analytics products.",
+        "Build analytics skills in India-based teams through cross-training and mentorship.",
+        "Prepare executive materials and analyses for the Board, Risk Committees and regulators.",
+        "Design and distribute global risk analytics to help monitor exposure and evaluate business results.",
+        "Address emerging risk monitoring and regulatory requirements with independent and in-country risk teams.",
+        "Evaluate the risk impact of business decisions and escalate control issues."
+      ],
+      "requirements": [
+        "Bachelor's or master's degree in business, analytics, finance, economics, computer science or a related analytical field.",
+        "8+ years of progressive financial services experience, focused on credit risk, enterprise analytics, business intelligence or advanced data analytics.",
+        "Deep knowledge of consumer credit risk and the governance and monitoring practices used for retail risk exposures.",
+        "Ability to turn complex data into clear insights for senior executives.",
+        "Leadership in risk analytics, business intelligence or data management, with experience delivering complex data aggregation projects.",
+        "Confident communication with senior leadership, and the ability to handle ambiguity in a fast-paced environment.",
+        "Nice to have: experience working with technology teams in a software development lifecycle, and familiarity with risk data sources such as Pearl and Optima."
+      ],
+      "aboutCompany": "Citi is a global bank serving consumers, businesses and governments. Its Risk Management organization oversees risk-taking activities and assesses risks independently of the front line units."
+    },
+    {
+      "id": "amazon-business-research-analyst-i-rbs-tech-bengaluru",
+      "company": "Amazon",
+      "role": "Business Research Analyst - I, RBS Tech",
+      "jobId": "10500643",
+      "tags": [
+        "Research Analyst",
+        "Machine Learning",
+        "LLM",
+        "Python",
+        "SQL",
+        "GenAI"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "Bachelor's degree in a quantitative or STEM field",
+      "eligibility": "Bachelor's degree, in a quantitative or STEM discipline (Science, Technology, Engineering, Mathematics). Relevant experience solving business problems with AI/ML or GenAI and LLMs through prompt engineering.",
+      "experience": "Relevant AI/ML or GenAI experience (years not specified)",
+      "location": "Bengaluru",
+      "workMode": "Not specified",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "Python",
+        "SQL",
+        "Machine Learning",
+        "LLM Prompt Engineering",
+        "GenAI",
+        "Model Evaluation"
+      ],
+      "website": "amazon.jobs",
+      "postedOn": "2026-08-13",
+      "applyLink": "https://www.amazon.jobs/jobs/10500643/business-research-analyst--i-rbs-tech",
+      "summary": "Amazon is hiring a Business Research Analyst - I (Level 4) in RBS Tech, Bengaluru, to build classical ML models and LLM-based solutions in Python. Needs a quantitative or STEM bachelor's degree and relevant AI/ML experience.",
+      "description": [
+        "Amazon is hiring a Business Research Analyst - I in its Retail Business Systems (RBS) Tech team in Bengaluru (job ID 10500643). It is a full-time role at Level 4 Research Analyst, posted on 13 Aug 2026.",
+        "You will implement classical ML models and LLM-based inference for defined problems, and work closely with senior scientists and engineers on model development, evaluation and optimization.",
+        "The posting asks for relevant experience with AI/ML or GenAI but does not say how many years, and it does not say that freshers can apply. It does not give a closing date, so check the Amazon page before applying."
+      ],
+      "responsibilities": [
+        "Implement machine learning models (classification and regression) using Python and ML frameworks.",
+        "Develop and improve LLM prompts using few-shot, chain-of-thought and instruction-based techniques.",
+        "Run offline evaluations, benchmarking and testing of LLM and ML outputs.",
+        "Work with engineers to deploy models to production and monitor performance.",
+        "Document experiments and results, and take part in weekly sprint planning and model reviews."
+      ],
+      "requirements": [
+        "Bachelor's degree, in a quantitative or STEM discipline.",
+        "Relevant experience solving real-world business problems with AI/ML, or applying GenAI and LLMs through prompt engineering.",
+        "Strong hands-on programming skills in Python and SQL.",
+        "Strong analytical thinking and the ability to solve business problems creatively.",
+        "Clear data, written and verbal communication, and the ability to work with multiple tech and business teams.",
+        "Preferred: understanding of ML concepts including model development, hyper-parameter tuning and deployment.",
+        "Preferred: knowledge of data modeling and data pipeline design, and experience with statistical and correlation analysis."
+      ],
+      "aboutCompany": "Amazon is one of the world's largest online retail and technology companies. The Retail Business Systems (RBS) group supports Amazon's online product lifecycle and buying operations, including catalog quality and selection."
+    },
+    {
+      "id": "ey-senior-analyst-forensics-discovery-national-mumbai",
+      "company": "EY",
+      "role": "Senior Analyst - Forensics - National - ASU - Forensics - Discovery",
+      "jobId": "1774877",
+      "tags": [
+        "Forensics",
+        "Python",
+        "SQL",
+        "Data Analytics",
+        "AI/ML",
+        "Senior Analyst"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "2+ years of data analysis experience",
+      "eligibility": "B.Tech in Computer Science, BCA, M.Sc in Data Science, MCA or a certification in Data Analytics. 2+ years of data analysis experience.",
+      "experience": "2+ years (data analysis)",
+      "location": "Mumbai",
+      "workMode": "Not specified",
+      "salary": "Competitive (amount not disclosed)",
+      "skills": [
+        "Python",
+        "SQL",
+        "Data Analysis",
+        "AI and Machine Learning",
+        "Forensic Data Analysis",
+        "Databases"
+      ],
+      "website": "ey.com",
+      "postedOn": "2026-12-31",
+      "applyLink": "https://careers.ey.com/ey/job/Mumbai-Senior-Analyst-Forensics-National-ASU-Forensics-Discovery-Mumbai-MH-400028/1469932633/",
+      "summary": "EY is hiring a Senior Analyst for Forensics (Discovery) in Mumbai. Needs 2+ years of data analysis experience, Python and SQL, and a B.Tech CS, BCA, M.Sc Data Science or MCA degree.",
+      "description": [
+        "EY is hiring a Senior Analyst in its National, ASU - Forensics - Discovery team in Mumbai (requisition 1774877). The posting is dated 31 Dec 2026.",
+        "EY Forensic & Integrity Services helps organizations protect and restore their financial and brand reputation, and helps companies and their legal counsel investigate facts, resolve disputes and manage regulatory challenges. This role focuses on using Python, SQL, analytics and AI or machine learning on forensic data.",
+        "The posting asks for 2+ years of data analysis experience. It does not state the work mode or a closing date, so check the EY page before applying."
+      ],
+      "responsibilities": [
+        "Use Python for forensic data analysis and investigative scenarios.",
+        "Apply AI and machine learning techniques to pull insights from complex datasets in forensic contexts.",
+        "Find patterns and anomalies in digital evidence using analytics.",
+        "Use SQL and database concepts to query and work with structured data for discovery and investigations."
+      ],
+      "requirements": [
+        "One of: B.Tech in Computer Science, Bachelor of Computer Applications, M.Sc in Data Science, Master of Computer Applications, or a certification in Data Analytics.",
+        "Data analysis experience of 2+ years.",
+        "Strong Python skills applied to data analysis, and familiarity with SQL and databases.",
+        "Curious, detail-oriented mindset, and the ability to work with teams across client departments."
+      ],
+      "aboutCompany": "EY is a global professional services firm. Its Forensic & Integrity Services team helps organizations investigate facts, resolve disputes and manage regulatory challenges."
+    },
+    {
       "id": "amazon-data-scientist-international-seller-services-bengaluru-hyderabad",
       "company": "Amazon",
       "role": "Data Scientist, International Seller Services",
