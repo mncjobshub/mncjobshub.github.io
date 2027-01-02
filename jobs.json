@@ -2,6 +2,118 @@
   "_readme": "To add a job, paste a new object into the 'jobs' array. 'id' must be a unique slug (lowercase, hyphens). Dates use YYYY-MM-DD and lastDate is optional. The company logo is picked up automatically from the apply link; see README.md for the optional 'website' and 'logo' fields.",
   "jobs": [
     {
+      "id": "deloitte-services-support-associate-contact-center-hyderabad",
+      "company": "Deloitte",
+      "role": "Services Support Associate, Contact Center",
+      "jobId": "378259",
+      "tags": [
+        "Contact Center",
+        "IT Support",
+        "Service Desk",
+        "Jira",
+        "Rotating Shifts",
+        "Associate"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "Any graduate",
+      "eligibility": "Bachelor's degree in any discipline. Must be able to work a rotating 24/7 shift schedule.",
+      "experience": "Not specified (contact center, service desk or application support experience preferred)",
+      "location": "Hyderabad",
+      "workMode": "Not specified",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "Customer Support",
+        "Service Desk",
+        "Ticketing",
+        "Jira",
+        "Confluence",
+        "Troubleshooting"
+      ],
+      "website": "deloitte.com",
+      "postedOn": "2027-01-02",
+      "applyLink": "https://usijobs.deloitte.com/en_US/careersUSI/JobDetail?jobId=378259",
+      "summary": "Deloitte is hiring a Services Support Associate for its Contact Center in Hyderabad. Any graduate can apply. The role handles support calls, chats, emails and tickets on rotating 24/7 shifts.",
+      "description": [
+        "Deloitte is hiring a Firm Services Support Associate, Contact Center in Hyderabad (requisition 378259) for its Ascend & Enterprise Tools Support team. The shift timing is rotating 24/7.",
+        "You will handle inbound support contacts by calls, chats, emails and tickets for tools such as Ascend, PMOne, Jira, Confluence, Octane and DTAPP. You will troubleshoot using knowledge articles, log and close tickets, and pass on issues outside your scope to senior support teams.",
+        "The posting asks for any bachelor's degree and the ability to work rotating 24/7 shifts. Experience in a contact center, service desk or application support role is only preferred. The posting does not say that freshers can apply, and it has no posting date or closing date, so check the Deloitte page before applying."
+      ],
+      "responsibilities": [
+        "Handle inbound support contacts through calls, chats, emails and tickets for Ascend, PMOne, Jira, Confluence, Octane and DTAPP.",
+        "Triage, troubleshoot and resolve issues using knowledge articles and documented procedures, and escalate issues outside the role's scope.",
+        "Log, update and close support tickets in service management tools, and communicate status and next steps.",
+        "Meet quality, customer satisfaction, schedule adherence, contact-handling and productivity metrics.",
+        "Complete application and process training, take part in coaching, contribute knowledge articles and support volume spikes and new-hire nesting.",
+        "Work with your reporting manager on skill development towards a Senior Support Specialist role."
+      ],
+      "requirements": [
+        "Bachelor's degree in any discipline.",
+        "Ability to work a rotating 24/7 shift schedule.",
+        "Preferred: experience in a contact center, service desk or application support role.",
+        "Preferred: experience using Jira or Confluence."
+      ],
+      "aboutCompany": "Deloitte is a global professional services firm. In India its teams work on audit, consulting, technology and marketing support for clients and for Deloitte itself."
+    },
+    {
+      "id": "jpmorgan-cb-risk-reporting-analyst-bengaluru",
+      "company": "JPMorgan Chase",
+      "role": "CB Risk Reporting Analyst",
+      "jobId": "210777722",
+      "tags": [
+        "Risk Reporting",
+        "SQL",
+        "Alteryx",
+        "Python",
+        "AWS",
+        "Banking",
+        "Evening Shift"
+      ],
+      "employmentType": "FULL_TIME",
+      "batch": "2–5 years of experience",
+      "eligibility": "BS/BA degree or equivalent experience. 2 to 5 years of expertise in SQL, Alteryx, Python, AWS, SQL Server Management Studio, Azure Data Studio and MS Office.",
+      "experience": "2–5 years",
+      "location": "Bengaluru",
+      "workMode": "Not specified",
+      "salary": "Not disclosed by the company",
+      "skills": [
+        "SQL",
+        "Alteryx",
+        "Python",
+        "AWS",
+        "SQL Server Management Studio",
+        "Azure Data Studio",
+        "Data Analysis",
+        "MS Office"
+      ],
+      "website": "jpmorganchase.com",
+      "postedOn": "2026-08-24",
+      "applyLink": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210777722",
+      "summary": "JPMorganChase is hiring a CB Risk Reporting Analyst in the Commercial & Investment Bank at Embassy Tech Village, Bengaluru. Needs 2–5 years with SQL, Alteryx, Python and AWS. Evening shift.",
+      "description": [
+        "JPMorganChase is hiring a CB Risk Reporting Analyst in its Commercial & Investment Bank (job ID 210777722) at Embassy Tech Village, Bengaluru. It is a full-time role with an evening shift, posted on 24 Aug 2026.",
+        "You will work with different lines of business, turn their challenges into clear reports, work on existing and ad hoc reports, and help find new capabilities. The role is in CRE business analysis and risk reporting.",
+        "The candidate should be open to working India evening or USA shifts. The posting does not give a closing date or work mode, so check the JPMorganChase page before applying."
+      ],
+      "responsibilities": [
+        "Work with colleagues across lines of business to understand their challenges and turn them into high-quality reports.",
+        "Produce existing and ad hoc reports, and help identify and build new reporting capabilities.",
+        "Understand requirements and gaps, and influence stakeholders as a thought partner.",
+        "Handle ambiguity and help define or firm up processes and deliverables.",
+        "Manage multiple efforts with competing timelines and work independently.",
+        "Be open to working India evening or USA shifts."
+      ],
+      "requirements": [
+        "BS/BA degree or equivalent experience.",
+        "2 to 5 years of expertise in SQL, Alteryx, Python, AWS, SQL Server Management Studio, Azure Data Studio and MS Office applications.",
+        "Advanced data analysis skills and the ability to build complex data queries.",
+        "Working experience in business analysis, design thinking and statistical methods.",
+        "Experience in project management, including scheduling and resource planning.",
+        "Preferred: background in a global finance or banking institution.",
+        "Excellent verbal and written communication."
+      ],
+      "aboutCompany": "JPMorganChase is a leading global financial institution with a history of over 200 years. It offers investment banking, consumer and small business banking, commercial banking, payments and asset management services under the J.P. Morgan and Chase brands."
+    },
+    {
       "id": "amazon-business-intelligence-engineer-amazon-last-mile-hyderabad",
       "company": "Amazon",
       "role": "Business Intelligence Engineer, Amazon Last Mile",
